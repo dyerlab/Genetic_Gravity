@@ -4,7 +4,7 @@
 # (local/half_bandwidth_rerun_instructions.md). Run once at GAMMA = 1 and once at
 # GAMMA = 0.5 (the manuscript's bandwidth), with identical code, graphs, phases,
 # null adjacency and seeds, so the two differ only by bandwidth. Every gravity
-# quantity comes from stock gstudio (>= 1.15.0) with b_i = GAMMA * s_i / k_i; see
+# quantity comes from stock gstudio (>= 1.16.0) with b_i = GAMMA * s_i / k_i; see
 # R/common/gravity_convention.R for the notation.
 #
 # Parts (each cached; resumable):
@@ -33,6 +33,7 @@
 # Output: data/derived/half_bandwidth_<part>_g<tag>.rda (tag 1 or 05)
 
 suppressPackageStartupMessages({ library(igraph); library(gstudio); library(dplyr); library(parallel) })
+stopifnot(packageVersion("gstudio") >= "1.16.0")
 source("R/common/gravity_convention.R")
 GAMMA <- as.numeric(Sys.getenv("GAMMA", "1")); TAG <- gsub("\\.", "", format(GAMMA))
 PART  <- Sys.getenv("PART", "grid")
@@ -142,32 +143,14 @@ if (PART == "tests" && !file.exists(out_file("tests"))) {
 }
 
 ## ---- bandwidth tables relative to GAMMA ---------------------------------------------------------
-# Global bandwidth and perplexity are not gamma kernels, so their weights come from
-# graph_asymmetries(bandwidth =) and asymmetric_weights(), and their scores from the same
-# least squares as source_sink_scores() (checked against it at the reference bandwidth).
+# Global bandwidth and perplexity are not gamma kernels: their weights come from
+# neighbourhood_weights(bandwidth =) and neighbourhood_weights(perplexity =), and are passed
+# as weights = to gravity_edges() and source_sink_test().
 #' W[i, j] = w_{j|i} for one alternative bandwidth
 W_alt <- function(g, a) {
-  if (!is.null(a$gamma)) return(neighbourhood_weights(g, a$gamma))
-  nodes <- V(g)$name; W <- matrix(0, length(nodes), length(nodes), dimnames = list(nodes, nodes))
-  if (isTRUE(a$global)) {
-    ga <- graph_asymmetries(g, bandwidth = mean(E(g)$weight)); el <- as_edgelist(ga, names = TRUE)
-    W[el] <- E(ga)$w_away; W[el[, 2:1, drop = FALSE]] <- E(ga)$w_to          # w_{v|u} at [u, v]; w_{u|v} at [v, u]
-  } else {
-    aw <- asymmetric_weights(g, perplexity = a$perplexity)
-    W[cbind(aw$from, aw$to)] <- aw$pij; W[cbind(aw$to, aw$from)] <- aw$pji   # pij = w_{j|i}
-  }
-  diag(W) <- NA; W
-}
-#' Delta_{from->to} on gravity_edges()'s oriented edges, from a weight matrix
-delta_W <- function(W, ed) W[cbind(ed$to, ed$from)] - W[cbind(ed$from, ed$to)]
-#' Source-sink score S from Delta on oriented edges (least squares, centred within components)
-scores_from_delta <- function(g, ed, delta) {
-  nodes <- V(g)$name; B <- matrix(0, nrow(ed), length(nodes), dimnames = list(NULL, nodes))
-  B[cbind(seq_len(nrow(ed)), match(ed$from, nodes))] <- 1; B[cbind(seq_len(nrow(ed)), match(ed$to, nodes))] <- -1
-  L <- crossprod(B); bal <- as.numeric(crossprod(B, delta)); comp <- components(g)$membership[nodes]; S <- numeric(length(nodes))
-  for (cc in unique(comp)) { m <- comp == cc
-    if (sum(m) > 1) { s <- as.numeric(MASS::ginv(L[m, m, drop = FALSE]) %*% bal[m]); S[m] <- s - mean(s) } }
-  setNames(S, nodes)
+  if (!is.null(a$gamma)) neighbourhood_weights(g, a$gamma)
+  else if (isTRUE(a$global)) neighbourhood_weights(g, bandwidth = mean(E(g)$weight))
+  else neighbourhood_weights(g, perplexity = a$perplexity)
 }
 if (PART == "bw" && !file.exists(out_file("bw"))) {
   alts <- list(global = list(global = TRUE), `local x2` = list(gamma = 2 * GAMMA), `local x1/4`  = list(gamma = GAMMA / 2),
@@ -177,7 +160,7 @@ if (PART == "bw" && !file.exists(out_file("bw"))) {
     g <- load_g(ej$Replicate[i], ej$Scenario[i], ej$generation[i]); if (is.null(g)) return(NULL)
     ref <- gravity_edges(g, GAMMA, gc_xg(g)); d0 <- ref$Delta; out <- list()
     for (nm in names(alts)) { W <- tryCatch(W_alt(g, alts[[nm]]), error = function(e) NULL); if (is.null(W)) next
-      d1 <- delta_W(W, ref); nz <- d0 != 0 | d1 != 0
+      d1 <- gravity_edges(g, x = gc_xg(g), weights = W)$Delta; nz <- d0 != 0 | d1 != 0
       out[[nm]] <- data.frame(ej[i, ], bandwidth = nm, concord = mean(sign(d1[nz]) == sign(d0[nz])),
                               rho_signed = suppressWarnings(cor(d1, d0, method = "spearman")),
                               rho_abs = suppressWarnings(cor(abs(d1), abs(d0), method = "spearman")), dbar_kept = sign(mean(d1)) == sign(mean(d0))) }
@@ -186,15 +169,11 @@ if (PART == "bw" && !file.exists(out_file("bw"))) {
   ss_bw <- bind_rows(mclapply(seq_len(nrow(sj)), function(i) {
     set.seed(20260930L + i)
     g <- gc_load_graph(sj$Replicate[i], sj$generation[i], c(Isotropic = 1L, Redistributed = 2L, Obstructed = 3L)[[sj$scenario[i]]]); if (is.null(g)) return(NULL)
-    x <- gc_xg(g); ed <- gravity_edges(g, GAMMA, x); out <- list()
-    Aw <- as_adjacency_matrix(g, attr = "weight", sparse = FALSE); bbar <- mean(E(g)$weight)
-    Aw[Aw > 0] <- exp(-Aw[Aw > 0]^2 / (2 * bbar^2))                           # source_sink_test()'s null = "graph" kernel
+    x <- gc_xg(g); out <- list()
     for (nm in c("reference", names(alts))) {
       a <- if (nm == "reference") list(gamma = GAMMA) else alts[[nm]]
-      row <- tryCatch(if (!is.null(a$gamma)) { t <- source_sink_test(g, x, a$gamma); c(r_S = unname(t$statistic), p = t$p.value) } else {
-        S <- signif(scores_from_delta(g, ed, delta_W(W_alt(g, a), ed)), 12)
-        r_obs <- cor(S, x, method = "spearman"); r_null <- as.numeric(cor(msr_null(S, Aw, 999L), x, method = "spearman"))
-        c(r_S = r_obs, p = (1 + sum(abs(r_null) >= abs(r_obs) - 1e-12)) / 1000) }, error = function(e) NULL)
+      row <- tryCatch({ t <- if (!is.null(a$gamma)) source_sink_test(g, x, a$gamma) else source_sink_test(g, x, weights = W_alt(g, a))
+        c(r_S = unname(t$statistic), p = t$p.value) }, error = function(e) NULL)
       out[[nm]] <- if (is.null(row)) data.frame(sj[i, ], bandwidth = nm, r_S = NA, p = NA, failed = TRUE) else
         data.frame(sj[i, ], bandwidth = nm, r_S = row[["r_S"]], p = row[["p"]], failed = FALSE) }
     bind_rows(out) }, mc.cores = CORES, mc.preschedule = FALSE))
@@ -206,8 +185,8 @@ if (PART == "mirror" && !file.exists(out_file("mirror"))) {
   mirror <- bind_rows(mclapply(1:50, function(r) {
     e <- new.env(); load(sprintf("%s/replicate%d/rep%d-genotypes-1999.rda", GC_SIM_DIR, r, r), envir = e); gt <- e$genotypes
     rS <- function(pop) { gph <- popgraph(to_mv(gt[, setdiff(names(gt), c("ID", "Population"))]), groups = as.factor(pop))
-      x <- gc_xg(gph); sc <- source_sink_scores(gph, GAMMA)
-      c(r = cor(signif(sc$S, 12), x[sc$Stratum], method = "spearman"), dbar = mean(gravity_edges(gph, GAMMA, x)$Delta)) }
+      x <- gc_xg(gph)
+      c(r = unname(source_sink_test(gph, x, GAMMA, nperm = 0)$statistic), dbar = mean(gravity_edges(gph, GAMMA, x)$Delta)) }
     flip <- sprintf("Pop%02d", 26L - as.integer(sub("\\D+", "", gt$Population)))
     o <- rS(gt$Population); m <- rS(flip)
     data.frame(Replicate = r, r = o[["r"]], r_mirror = m[["r"]], dbar = o[["dbar"]], dbar_mirror = m[["dbar"]])

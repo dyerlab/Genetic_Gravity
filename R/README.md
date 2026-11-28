@@ -8,7 +8,7 @@ Every script here is run from the repository root, for example `Rscript R/figure
 - **The cached results themselves:** these are recomputed from the simulated Population Graphs and genotypes (about 50 lineages × 3,000 generations × several scenarios) and from the simulator that produced them. Neither is in this repository ==[simulation output and simulator: deposit location to be added]==. Point the scripts at a local copy with:
 
   ```sh
-  export GG_SIM_DIR=/path/to/simulations/data   # simulated graphs and genotypes (replicate<k>/...)
+  export GG_SIM_DIR=/path/to/simulations/data   # simulated genotypes (replicate<k>/...); graphs are rebuilt there
   export GG_SIM_REPO=/path/to/simulator         # contains R/simulate.R, for simulation/fresh_replicates.R
   ```
 
@@ -31,6 +31,7 @@ Reports that scripts write as they run go to `output/` (created on demand, not t
 
 ## Run order (from the raw simulations)
 
+0. `simulation/rebuild_graphs.R` rebuilds every simulated Population Graph from the deposited genotypes into `GG_SIM_DIR` (identical to the simulator's graphs). Run it once before anything else that reads `GG_SIM_DIR`.
 1. `simulation/extract_forward_scenarios.R` and `simulation/extract_information_null.R` produce `data/forward_scenarios*.csv` and `data/information_null*.csv`. Run each twice, once as is (γ = 1) and once with `GAMMA=0.5`.
 2. `simulation/he_gradient_boundary.R`, then `analysis/lineage_phase_windows.R` and `analysis/phase_boundaries.R`, produce the lineage phases (`data/derived/lineage_phases.csv`, read through `common/lineage_phases.R`).
 3. `simulation/half_bandwidth_compute.R` computes the per-census statistics at γ = ½ and γ = 1. `analysis/half_bandwidth_results.R` then summarizes them and writes the γ = ½ inputs of the figures.
@@ -42,7 +43,15 @@ Reports that scripts write as they run go to `output/` (created on demand, not t
    - `simulation/fresh_replicates.R`, then `analysis/fresh_replicates_report.R`
    - `simulation/permutation_nulls_1145.R`, then `analysis/permutation_nulls_1145_report.R`
    - `simulation/density_power_full.R` and `simulation/density_power_hs.R`, then `analysis/density_power_results.R`
-5. Case study (no simulations needed): start with `case_study/case_study_arapat.R`, then run the remaining `case_study/` scripts.
+5. Case study (no simulations needed, except as noted): run, in order,
+   - `case_study/case_study_arapat.R`
+   - `case_study/case_study_arapat_calibration.R`
+   - `case_study/araptus_calibration_gamma1.R`, `case_study/araptus_gamma_sweep.R`, `case_study/araptus_northern_calibration.R`
+   - `case_study/araptus_locus_jackknife.R`, then `case_study/araptus_degree_structure.R`
+   - `case_study/araptus_heteroNe_null.R`
+   - `case_study/araptus_design_calibration.R` (reads `GG_SIM_DIR` and the output of step 4's density panel)
+
+   Every null here is `gstudio::popgraph_null()`, with per-site effective sizes from `gstudio::tune_Ne()` where Table S21 calls for them. `analysis/popgraph_null_validation.R` checks the generator (`gstudio::wf_frequencies()`) against the individual-based simulations.
 6. Figures: run the scripts in `figures/` with `GG_TAG=g05`, which selects the γ = ½ inputs.
 
 ## Figures

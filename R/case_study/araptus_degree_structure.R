@@ -1,15 +1,15 @@
-# R/case_study/araptus_degree_structure.R  (2026-11-23)
-# Task C1 of local/araptus_degree_check_instructions.md: degree structure of the
-# Araptus components, and the central component's observed degree statistics against
-# the default (equal-Ne) design-matched null.  The saved default null
-# (data/case_study_arapat_calibration.rda) does not store per-graph cor(S, S0) or degree,
-# so the null is regenerated with the same settings (Ne = 100, 400 generations, the saved
-# tuned m = 0.0209, 999 data sets, seed 20261129) via R/case_study/araptus_null_ext_helpers.R.
-source("R/case_study/araptus_null_ext_helpers.R")
+# R/case_study/araptus_degree_structure.R
+# Degree structure of the Araptus components (Supplemental S10.8): per-site degree,
+# strength, Hs and scores with their rank correlations, and the central component's
+# observed degree statistics (degree share, cor(S, S0), variance and max/mean of degree)
+# against the default design-matched null of R/case_study/case_study_arapat_calibration.R
+# (gstudio::popgraph_null(): Ne = 100, 400 generations, 999 data sets, seed 20261129),
+# which records them for every null graph.
+# Needs data/case_study_arapat_calibration.rda and data/derived/araptus_locus_jackknife.rda.
+suppressPackageStartupMessages({ library(gstudio); library(igraph) })
+stopifnot(packageVersion("gstudio") >= "1.16.0")
 load("data/case_study_arapat.rda")
 load("data/derived/araptus_locus_jackknife.rda")      # info: per-site Hs (Table B1a/b)
-cores <- max(1L, parallel::detectCores() - 1L)
-RNGkind("L'Ecuyer-CMRG")
 
 ## 1-3. Per-site table and correlations ----------------------------------------------------------
 site_table <- function(h) {
@@ -33,21 +33,17 @@ rank_info <- lapply(tabs, function(t) { o <- t[order(-t$S), ]
   list(sources = head(o[, c("site", "k", "S")], 3), sinks = tail(o[, c("site", "k", "S")], 3),
        k_rank_desc = setNames(rank(-t$k, ties.method = "min"), t$site)) })
 
-## 4. Central null comparison (regenerated equal-Ne default null) --------------------------------
-load("data/case_study_arapat_calibration.rda")    # cal$default: saved tuning
-sub <- results$South$graph; nm <- V(sub)$name
-dd  <- droplevels(peninsula[peninsula$Population %in% nm, ])
-dk  <- d[nm]; sep <- abs(outer(dk, dk, "-")); fwd <- outer(dk, dk, function(di, dj) dj > di)
-des <- null_design(dd, dk)
-m0  <- cal$default$tuning[["m"]]
-M0  <- .pgn_mix(des$B, m0); Ne0 <- setNames(rep(100, length(des$strata)), des$strata)
-set.seed(20261129L)
-t_pilot <- system.time(run_null_ext(dd, des, sub, sep, fwd, M0, Ne0, 400L, 20L, cores = 1L))[["elapsed"]]
-cat(sprintf("pilot: 20 data sets, 1 core: %.1f s (999 on %d cores ~ %.0f s)\n", t_pilot, cores, t_pilot / 20 * 999 / cores))
-set.seed(20261129L)
-t_full <- system.time(null_eq <- run_null_ext(dd, des, sub, sep, fwd, M0, Ne0, 400L, 999L, cores = cores))[["elapsed"]]
-cat(sprintf("full: %.1f s\n", t_full))
-eq_summary <- summ_null(null_eq)
+## 4. Central null comparison (default design-matched null) -------------------------------------
+load("data/case_study_arapat_calibration.rda")    # cal$default
+null_eq <- cal$default
+eq_summary <- with(null_eq, c(
+  n_valid = sum(!is.na(null$dR2)), frag = mean(null$n_comp > 1, na.rm = TRUE),
+  ds_obs = observed[["degree_share"]], ds_med = median(null$degree_share, na.rm = TRUE), ds_pct = structure[["degree_share"]],
+  cSS0_obs = observed[["cor_S_S0"]], cSS0_med = median(null$cor_S_S0, na.rm = TRUE), cSS0_pct = structure[["cor_S_S0"]],
+  vark_obs = observed[["var_degree"]], vark_med = median(null$var_degree, na.rm = TRUE), vark_pct = structure[["var_degree"]],
+  vark_exceeded = mean(null$var_degree < observed[["var_degree"]], na.rm = TRUE),
+  mmk_obs = observed[["max_mean_degree"]], mmk_med = median(null$max_mean_degree, na.rm = TRUE),
+  mmk_pct = structure[["max_mean_degree"]]))
 
 options(width = 200)
 for (h in names(tabs)) { cat("\n==", h, "==\n"); print(tabs[[h]], digits = 3) }
@@ -55,7 +51,5 @@ cat("\n"); print(cors, digits = 3)
 for (h in names(rank_info)) { cat("\n--", h, "sources / sinks (k rank among sites, 1 = highest) --\n")
   r <- rank_info[[h]]; print(cbind(r$sources, k_rank = r$k_rank_desc[r$sources$site]), digits = 3)
   print(cbind(r$sinks, k_rank = r$k_rank_desc[r$sinks$site]), digits = 3) }
-cat("\n-- central, equal-Ne null (regenerated) --\n"); print(round(eq_summary, 4))
-cat("\nsaved default run for comparison: cutoff", cal$default$cutoff[["all"]], " p", cal$default$p.value[["dR2"]],
-    " ds median", median(cal$default$null$degree_share, na.rm = TRUE), "\n")
-save(tabs, cors, rank_info, null_eq, eq_summary, t_pilot, t_full, file = "data/derived/araptus_degree_structure.rda")
+cat("\n-- central, default design-matched null --\n"); print(round(eq_summary, 4))
+save(tabs, cors, rank_info, eq_summary, file = "data/derived/araptus_degree_structure.rda")

@@ -5,7 +5,7 @@
 # seed 20261129, gamma = 1/2, migration tuned to the component's own Gst).
 # Also the null degree-share summary for the central component from its saved run.
 suppressPackageStartupMessages({ library(gstudio); library(igraph) })
-stopifnot(packageVersion("gstudio") >= "1.15.8")
+stopifnot(packageVersion("gstudio") >= "1.16.0")
 load("data/case_study_arapat.rda")
 sub <- results$North$graph; nm <- V(sub)$name
 dd  <- droplevels(peninsula[peninsula$Population %in% nm, ])

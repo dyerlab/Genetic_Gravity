@@ -1,7 +1,7 @@
 #' Case study: design-specific calibration of the directional isolation comparison
 #' for the central component of Araptus attenuatus (R/case_study/case_study_arapat.R).
 #'
-#' gstudio::popgraph_null() (gstudio >= 1.15.8) simulates data sets with the
+#' gstudio::popgraph_null() (gstudio >= 1.16.0) simulates data sets with the
 #' central component's design -- its 14 sites, the number of genotyped beetles at
 #' each, and its 8 loci with their alleles -- under symmetric migration through a
 #' distance kernel along the expansion axis, tuned so that the simulated samples
@@ -14,7 +14,7 @@
 #'
 #' Output: data/case_study_arapat_calibration.rda and the summary printed below.
 suppressPackageStartupMessages({ library(gstudio); library(igraph); library(dplyr) })
-stopifnot(packageVersion("gstudio") >= "1.15.8")
+stopifnot(packageVersion("gstudio") >= "1.16.0")
 load("data/case_study_arapat.rda")
 sub <- results$South$graph; nm <- V(sub)$name
 dd  <- droplevels(peninsula[peninsula$Population %in% nm, ])

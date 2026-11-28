@@ -50,7 +50,7 @@ Winds, currents, river networks, source–sink gradients and range expansions al
 
 ## Software
 
-Every method here is implemented in the R package [**gstudio**](https://github.com/dyerlab/gstudio): Population Graph construction, neighborhood weights at a chosen bandwidth, gravity and the source–sink score, dcGD, both directional tests, gravity-field plots and source–sink surfaces (exportable as rasters in graph or geographic space), and a generator of design-matched symmetric-migration data sets with diagnostics of sampling intensity for calibrating the tests.
+Every method here is implemented in the R package [**gstudio**](https://github.com/dyerlab/gstudio) (version 1.16.0, archived at [https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)): Population Graph construction, neighborhood weights at a chosen bandwidth, gravity and the source–sink score, dcGD, both directional tests, gravity-field plots and source–sink surfaces (exportable as rasters in graph or geographic space), and a generator of design-matched symmetric-migration data sets with diagnostics of sampling intensity for calibrating the tests.
 
 ```r
 library(gstudio)
@@ -64,7 +64,7 @@ plot(gravity_field(gravity))
 
 ## Reproducing the analyses
 
-`R/README.md` lists the script behind every figure and table, and the order in which to run them. Every figure and table can be rebuilt from the cached results in `data/` and `data/derived/` with [gstudio](https://github.com/dyerlab/gstudio) ≥ 1.16.0. Recomputing those cached results needs the simulated Population Graphs and the simulator, which are not in this repository ==[deposit location to be added]==; set `GG_SIM_DIR` to a local copy. The *Araptus attenuatus* case study runs from the package data set `arapat` alone.
+`R/README.md` lists the script behind every figure and table, and the order in which to run them. Every figure and table can be rebuilt from the cached results in `data/` and `data/derived/` with [gstudio](https://github.com/dyerlab/gstudio) 1.16.0 ([https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)), the version used for every number in the manuscript. Recomputing those cached results needs the simulated Population Graphs and the simulator, which are not in this repository ==[deposit location to be added]==; set `GG_SIM_DIR` to a local copy. The *Araptus attenuatus* case study runs from the package data set `arapat` alone.
 
 ## Repository layout
 

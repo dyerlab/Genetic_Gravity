@@ -133,7 +133,7 @@ coords <- strata_coordinates(arapat)
 # Base map: a Natural Earth land outline when rnaturalearth and
 # rnaturalearthdata are installed (install.packages() both once), as in the
 # Visualization chapter of the documentation; otherwise the graphs are drawn
-# on plain longitude-latitude axes.  Needs gstudio >= 1.15.8 and ggplot2 >= 3.5.
+# on plain longitude-latitude axes.  Needs gstudio >= 1.16.0 and ggplot2 >= 3.5.
 base <- NULL
 if (requireNamespace("rnaturalearth", quietly = TRUE) &&
     requireNamespace("rnaturalearthdata", quietly = TRUE)) {

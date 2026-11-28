@@ -6,7 +6,7 @@
 # Construction, separation, forward rule and gamma = 1/2 follow
 # R/case_study/case_study_arapat.R and R/case_study/case_study_arapat_calibration.R.
 suppressPackageStartupMessages({ library(gstudio); library(igraph) })
-stopifnot(packageVersion("gstudio") >= "1.15.8")
+stopifnot(packageVersion("gstudio") >= "1.16.0")
 load("data/case_study_arapat.rda")
 loci  <- column_class(peninsula, "locus")
 cores <- max(1L, parallel::detectCores() - 1L)
@@ -14,24 +14,18 @@ comp_sites <- lapply(results, function(r) V(r$graph)$name)   # South = central, 
 t0 <- Sys.time()
 
 ## 1. Information content per site -------------------------------------------------------------
-info_table <- function(sites) {
-  x <- droplevels(peninsula[peninsula$Population %in% sites, ])
-  grp <- factor(as.character(x$Population))
-  per <- lapply(loci, function(l) {
-    m <- to_mv(x[[l]]); m[rowSums(m) == 0, ] <- NA
-    f <- gstudio:::.pgn_freqs(m, grp)
-    he <- (2 * f$n / pmax(2 * f$n - 1, 1)) * (1 - rowSums(f$p^2))
-    data.frame(site = levels(grp), locus = l, n = f$n, A = rowSums(f$p > 0, na.rm = TRUE), Hs = he, nHs = f$n * he)
-  })
-  per <- do.call(rbind, per)
-  out <- do.call(rbind, lapply(split(per, per$site), function(z) data.frame(
-    site = z$site[1], n = max(z$n), poly = sum(z$A > 1), A_mean = mean(z$A), Hs_mean = mean(z$Hs, na.rm = TRUE),
-    nHs_mean = mean(z$nHs, na.rm = TRUE), nHs_min = min(z$nHs, na.rm = TRUE))))
+# Per-site n, loci polymorphic within the site, alleles per locus, unbiased Hs and n*Hs (Table S17),
+# from gstudio::popgraph_diagnostics() on each component's sites.
+info_table <- function(h) {
+  x  <- droplevels(peninsula[peninsula$Population %in% comp_sites[[h]], ])
+  st <- popgraph_diagnostics(x, graph = results[[h]]$graph)$strata
+  out <- data.frame(site = st$Stratum, n = st$n, poly = st$polymorphic, A_mean = st$alleles, Hs_mean = st$Hs,
+                    nHs_mean = st$nHs_mean, nHs_min = st$nHs_min)
   out$d_km <- round(d[out$site]); out$lat <- V(graph)$Latitude[match(out$site, V(graph)$name)]
   out <- out[order(out$d_km), ]; rownames(out) <- NULL
-  list(sites = out, per_locus = per)
+  list(sites = out)
 }
-info <- lapply(comp_sites, info_table)
+info <- lapply(setNames(names(comp_sites), names(comp_sites)), info_table)
 
 ## 2-3. Rebuilds ---------------------------------------------------------------------------------
 component_stats <- function(g, sites, with_p) {
@@ -43,8 +37,9 @@ component_stats <- function(g, sites, with_p) {
   fp  <- tryCatch(ibgd(sub, mode = "dcGD", distance = sep, forward = fwd, gamma = 0.5), error = function(e) NULL)
   sc  <- tryCatch(source_sink_scores(sub, 0.5), error = function(e) NULL)
   ga  <- tryCatch(graph_asymmetries(sub, gamma = 0.5), error = function(e) NULL)
-  rS  <- if (is.null(sc)) NA else suppressWarnings(cor(gstudio:::.merge_ties(sc$S), dk[sc$Stratum], method = "spearman"))
-  pS  <- if (with_p) tryCatch(source_sink_test(sub, x = dk, gamma = 0.5, nperm = 999)$p.value, error = function(e) NA) else NA
+  st  <- tryCatch(source_sink_test(sub, x = dk, gamma = 0.5, nperm = if (with_p) 999L else 0L), error = function(e) NULL)
+  rS  <- if (is.null(st)) NA else unname(st$statistic)
+  pS  <- if (is.null(st)) NA else st$p.value
   o   <- if (is.null(sc)) NULL else sc[order(-sc$S), ]
   data.frame(same_component = same, sub_edges = ecount(sub), sub_components = components(sub)$no,
              dR2 = if (is.null(fp)) NA else unname(fp$statistic),
