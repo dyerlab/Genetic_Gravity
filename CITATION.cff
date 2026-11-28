@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript and this archive."
+title: "Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs (manuscript, analysis code and derived data)"
+type: software
+version: 1.0.0
+date-released: 2026-11-28
+license:
+  - GPL-3.0-or-later
+  - CC-BY-4.0
+repository-code: "https://github.com/dyerlab/Genetic_Gravity"
+url: "https://dyerlab.github.io/Genetic_Gravity/"
+authors:
+  - family-names: Dyer
+    given-names: Rodney J.
+    email: rjdyer@vcu.edu
+    orcid: "https://orcid.org/0000-0003-4707-3453"
+abstract: >-
+  Manuscript sources, analysis scripts and cached results for "Genetic Gravity:
+  Extracting the Direction of Gene Flow from Population Graphs", together with the
+  gstudio Computer Note. Every figure and table is rebuilt from the cached results
+  with gstudio 1.16.0; the simulated genotypes behind them are archived separately.
+keywords:
+  - population genetics
+  - landscape genetics
+  - Population Graphs
+  - genetic gravity
+  - gene flow
+  - R
+references:
+  - type: software
+    title: "gstudio: Tools Related to the Spatial Analysis of Genetic Marker Data"
+    version: 1.16.0
+    doi: 10.5281/zenodo.24635402
+    authors:
+      - family-names: Dyer
+        given-names: Rodney J.
+  - type: data
+    title: "Genetic Gravity: Simulated genotypes across 50 stepping-stone lineages"
+    version: "1.0"
+    doi: 10.5281/zenodo.24636326
+    authors:
+      - family-names: Dyer
+        given-names: Rodney J.

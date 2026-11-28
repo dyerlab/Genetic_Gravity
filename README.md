@@ -80,3 +80,10 @@ plot(gravity_field(gravity))
 | `computer_note/` | The gstudio Computer Note: manuscript, script, data and figures |
 | `Makefile`, `pdf/` | PDF build (pandoc filter and preamble) and built PDFs |
 | `.github/workflows/publish.yml` | Builds and deploys the manuscript site |
+
+## License
+
+- **Code** is licensed under the GNU General Public License, version 3 or later ([`LICENSE`](LICENSE)). This covers `R/`, `computer_note/R/`, the `Makefile`, the pandoc filters and LaTeX preambles in `pdf/`, and `.github/`.
+- **Everything else** is licensed under Creative Commons Attribution 4.0 International ([`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)). That includes the manuscript, supplement and Computer Note text, the figures in `media/` and `computer_note/media/`, the built PDFs, and the data in `data/` and `computer_note/data/`.
+
+The *Araptus attenuatus* genotypes come from Garrick et al. (2013) and are distributed with gstudio as `arapat`.
