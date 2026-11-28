@@ -99,7 +99,7 @@ To evaluate these effects, I rebuilt Population Graphs from subsets of the simul
 
 ## Comparison with a differentiation-based method
 
-To place genetic gravity alongside an existing method, simulated data were also analyzed with `divMigrate` (Sundqvist et al., 2016), a widely used estimator of directional relative migration from codominant genotypes. The two do not estimate the same quantity—`divMigrate` reads relative migration from pairwise differentiation, using the $Nm$ statistic of Alcalá et al. (2014), whereas gravity is read from conditional genetic structure—so the comparison is not between the two methods but the extent to which each recapitulates the underlying, simulation-defined migration matrix.  Agreement was summarized for each approach across all census data sets using Spearman's $\rho$. 
+To place genetic gravity alongside an existing method, simulated data were also analyzed with `divMigrate` (Sundqvist et al., 2016), a widely used estimator of directional relative migration from codominant genotypes. The two do not estimate the same quantity—`divMigrate` reads relative migration from pairwise differentiation, using the $Nm$ statistic of Alcalá et al. (2014), whereas gravity is read from conditional genetic structure—so the comparison is not between the two methods but the extent to which each recapitulates the underlying, simulation-defined migration matrix ==(behavior of its significance test outside its validated domain in Supplemental, S9.3)==.  Agreement was summarized for each approach across all census data sets using Spearman's $\rho$. 
 
 ## Case Study: Sonoran Desert Bark Beetle
 
