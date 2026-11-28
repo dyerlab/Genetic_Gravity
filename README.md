@@ -2,7 +2,7 @@
 
 **Rodney J. Dyer** · School of Life Sciences and Sustainability, Virginia Commonwealth University
 
-📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/)** · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/index.html)
+📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/)** · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.16.html)
 
 The site is rebuilt from `index.md` and `supplemental.md` on every push to `main`.
 
@@ -44,7 +44,7 @@ Winds, currents, river networks, source–sink gradients and range expansions al
 
    <p align="center"><img src="media/fig-sampling-intensity-v3.png" width="80%" alt="Power and false-positive rates of both tests by sampling design"></p>
 
-8. **Case study.** In *Araptus attenuatus*, the directional model recovered isolation by graph distance in the central component that the symmetric model missed (ΔR² = 0.20; significant against a cutoff calibrated for the study's design, one-sided p = 0.008). Its direction matched a southward expansion from the refugium, with the strongest sources beside it. The northern component showed strong isolation by distance but no directional signal.
+8. **Case study.** In *Araptus attenuatus*, the directional model recovered isolation by graph distance in the central component that the symmetric model missed (ΔR² = 0.20; significant against a cutoff calibrated for the study's design, one-sided p = 0.005). Its direction matched a southward expansion from the refugium, with the strongest sources beside it. The northern component showed strong isolation by distance but no directional signal.
 
    <p align="center"><img src="media/fig-case-study-arapat-v6.png" width="80%" alt="Source–sink surfaces for the Araptus attenuatus Population Graph"></p>
 

@@ -465,7 +465,7 @@ Differentiation in the simulations was high (median multilocus $F_{ST}$ 0.36 und
 
 The central *Araptus* component (14 sites, 5–10 beetles each, 8 loci with 2–9 alleles, $G_{ST}=0.14$) gave $\Delta R^2=0.196$ ($R^2_{cGD}=0.007$, $R^2_{dcGD}=0.203$). I simulated 999 data sets with its sites, sample sizes and loci, starting from the pooled allele frequencies, under Wright–Fisher drift and symmetric migration through a kernel $\exp(-d/s)$ on axis distance ($s$ the largest nearest-neighbor gap), with migration tuned to the observed $G_{ST}$. Five sensitivity runs varied effective size (50–200), duration (200–1,000 generations) and the kernel (two-dimensional great-circle distance); a subsampled stepping stone (1,500 *Symmetric* graphs) served as an illustration (Table S14).
 
-Without calibration, $\Delta R^2>0$ arose in 38% of the null data sets. The observed value exceeded every calibrated cutoff ($p=0.004$–0.008), supporting the southward expansion. The source–sink test was not significant against either the design-matched or the spectral null ($p=0.14$ and 0.44), in line with its expected power here (0.21 on the subsampled stepping stone, against 0.43 for the calibrated comparison). The high degree share (0.85) is examined in Section S10.8.
+Without calibration, $\Delta R^2>0$ arose in 34% of the null data sets. The observed value exceeded every calibrated cutoff ($p=0.002$–0.007), supporting the southward expansion. The source–sink test was not significant against either the design-matched or the spectral null ($p=0.15$ and 0.44), in line with its expected power here (0.21 on the subsampled stepping stone, against 0.43 for the calibrated comparison). The high degree share (0.85) is examined in Section S10.8.
 
 The generator matched the individual-based simulations: run on the *Symmetric* model and subsampled to three designs, including this one, its null distributions of $\Delta R^2$ did not differ (Kolmogorov–Smirnov $p=0.51$–0.96), and its 95th percentiles fell within the bootstrap intervals of the individual-based values.
 
@@ -475,16 +475,16 @@ The generator matched the individual-based simulations: run on the *Symmetric* m
 | :-- | :-: | :-: | :-: | :-: |
 | Simulated stepping stone, subsampled to the design (illustrative) | 1,500 | 0.18 | 0.069 (0.056–0.084) | 0.005 |
 | Same, strong drift (sym-low) | 1,000 | 0.27 | 0.117 | 0.007 |
-| Design-matched null ($N_e=100$, 400 generations) | 999 | 0.38 | 0.100 | 0.008 |
-| $N_e=50$, 200 generations | 999 | 0.37 | 0.087 | 0.004 |
-| $N_e=200$, 800 generations | 999 | 0.34 | 0.096 | 0.004 |
-| 200 generations | 999 | 0.41 | 0.097 | 0.005 |
-| 1,000 generations | 999 | 0.40 | 0.117 | 0.007 |
-| Two-dimensional great-circle kernel | 999 | 0.46 | 0.094 | 0.005 |
+| Design-matched null ($N_e=100$, 400 generations) | 999 | 0.34 | 0.083 | 0.005 |
+| $N_e=50$, 200 generations | 999 | 0.33 | 0.086 | 0.006 |
+| $N_e=200$, 800 generations | 999 | 0.37 | 0.083 | 0.006 |
+| 200 generations | 999 | 0.36 | 0.094 | 0.002 |
+| 1,000 generations | 999 | 0.34 | 0.093 | 0.005 |
+| Two-dimensional great-circle kernel | 999 | 0.45 | 0.100 | 0.002 |
 
 ### S10.7 Bandwidth sensitivity for *Araptus attenuatus*
 
-Recomputing both components from $\gamma=0.25$ to $\infty$ (Table S15) changed no conclusion: the central sources lay near the refuge at every multiplier, though the gradient test never rejected, and the northern component showed no direction at any bandwidth. The central component could not be made degree-neutral (degree share at least 0.70 even at $\gamma=0.25$), and the per-graph rule of Section S8.2 had no solution on either component. A $\Delta R^2$ must be judged against a cutoff calibrated at the same multiplier (Table S16): at the local mean the observed 0.086 looks small beside the $\gamma=\tfrac{1}{2}$ cutoff of 0.100, but against its own cutoff of 0.0085 it is significant ($p=0.001$ against $0.008$).
+Recomputing both components from $\gamma=0.25$ to $\infty$ (Table S15) changed no conclusion: the central sources lay near the refuge at every multiplier, though the gradient test never rejected, and the northern component showed no direction at any bandwidth. The central component could not be made degree-neutral (degree share at least 0.70 even at $\gamma=0.25$), and the per-graph rule of Section S8.2 had no solution on either component. A $\Delta R^2$ must be judged against a cutoff calibrated at the same multiplier (Table S16): at the local mean the observed 0.086 barely exceeds the $\gamma=\tfrac{1}{2}$ cutoff of 0.083, but against its own cutoff of 0.0074 it is clearly significant ($p=0.001$ against $0.005$).
 
 **Table S15.** Bandwidth sensitivity of the *Araptus* case study. Degree share, $R^2$ of $\Delta_{i\rightarrow j}$ on $\Delta^0_{i\rightarrow j}$; $S^0=-1/k_i$; $p$ for $r(S,d)$ from the spectral null (999 randomizations); $\Delta R^2$ uncalibrated; forward means away from the refuge.
 
@@ -512,23 +512,23 @@ Recomputing both components from $\gamma=0.25$ to $\infty$ (Table S15) changed n
 | | $\gamma=\tfrac{1}{2}$ (main text) | $\gamma=1$ |
 | :-- | :-: | :-: |
 | Observed $\Delta R^2$ | 0.196 | 0.086 |
-| Calibrated cutoff (95th percentile) | 0.100 | 0.0085 |
-| One-sided $p$ | 0.008 | 0.001 |
-| Null data sets with $\Delta R^2>0$ | 38% | 10.5% |
-| Fragmented null graphs | 14% | 16% |
-| $r(S,d)$, design-matched null $p$ | 0.139 | 0.126 |
+| Calibrated cutoff (95th percentile) | 0.083 | 0.0074 |
+| One-sided $p$ | 0.005 | 0.001 |
+| Null data sets with $\Delta R^2>0$ | 34% | 11.7% |
+| Fragmented null graphs | 17% | 17% |
+| $r(S,d)$, design-matched null $p$ | 0.154 | 0.110 |
 
 ### S10.8 Information content, consistency across loci and degree structure for *Araptus attenuatus*
 
 Every site in both components fell below about five expected heterozygotes per locus (mean $nH_S$ 1.3–4.4 central, 1.8–3.3 northern; Table S17).
 
-*Loci.* I rebuilt the whole-clade graph with each locus, and each pair, omitted, scoring the original components' sites (Tables S18–S19). In the central component the sources lay near the refuge in all 36 subsets ($r(S,d)$ −0.74 to −0.11), the forward slope was always the lower, and the directional comparison exceeded its recalibrated cutoff in all eight single-locus panels ($p=0.001$–$0.037$; Table S20). No locus carried the result, and omitting one never inflated the asymmetries (mean $|\Delta|$ 0.71–1.03 of its 8-locus value). In the northern component $\Delta R^2$ was negative in all 36 subsets; one significant positive gradient ($p=0.020$) did not recur among the pairs.
+*Loci.* I rebuilt the whole-clade graph with each locus, and each pair, omitted, scoring the original components' sites (Tables S18–S19). In the central component the sources lay near the refuge in all 36 subsets ($r(S,d)$ −0.74 to −0.11), the forward slope was always the lower, and the directional comparison exceeded its recalibrated cutoff in all eight single-locus panels ($p=0.001$–$0.049$; Table S20). No locus carried the result, and omitting one never inflated the asymmetries (mean $|\Delta|$ 0.71–1.03 of its 8-locus value). In the northern component $\Delta R^2$ was negative in all 36 subsets; one significant positive gradient ($p=0.020$) did not recur among the pairs.
 
-*Northern calibration.* Calibrated to the northern sites' own differentiation ($G_{ST}=0.196$), the northern null gave a cutoff of 0.130; the observed $\Delta R^2$ ($-0.110$) had $p=0.96$, the gradient $p=0.83$, and the degree share (0.36) sat at the 47th percentile. Under the null, $r(S,d)<0$ in 48% and $b_{fwd}/b_{rev}<1$ in 65% of data sets, so signs from nine sites say little.
+*Northern calibration.* Calibrated to the northern sites' own differentiation ($G_{ST}=0.196$), the northern null gave a cutoff of 0.121; the observed $\Delta R^2$ ($-0.110$) had $p=0.96$, the gradient $p=0.83$, and the degree share (0.36) sat at the 50th percentile. Under the null, $r(S,d)<0$ in 49% and $b_{fwd}/b_{rev}<1$ in 65% of data sets, so signs from nine sites say little.
 
-*Central degree structure.* The central degree share (0.85) and $\text{cor}(S,S^0)$ (0.94; null median 0.50) exceeded 99.7% and 99.8% of the design-matched null, and its variance in degree exceeded all 999 null graphs. The graph is nearly a star centered on the refuge sites (SFr, 161; secondary hubs 93 and the long-linked 164) with the strongest sinks as leaves, the reverse of the simulated pattern, where directional flow left sources sparsely connected (Section S8.2). Nulls with effective size declining from the refuge, or fitted to each site's $H_S$ ($r=0.95$), did not reproduce it (99.4th and 99.9th percentiles), and degree was unrelated to diversity (Spearman $\rho=0.12$). Directional isolation stayed significant under every null (cutoffs 0.084–0.098; $p=0.002$–0.005; Table S21). Here, then, $S$ largely restates which sites are hubs, and the calibrated directional comparison is the informative test. Whether several sites derive directly from refuge stock is not tested. The northern component showed no such excess (47th–50th percentiles).
+*Central degree structure.* The central degree share (0.85) and $\text{cor}(S,S^0)$ (0.94; null median 0.48) exceeded 99.4% and 99.6% of the design-matched null, and its variance in degree exceeded all 999 null graphs. The graph is nearly a star centered on the refuge sites (SFr, 161; secondary hubs 93 and the long-linked 164) with the strongest sinks as leaves, the reverse of the simulated pattern, where directional flow left sources sparsely connected (Section S8.2). Nulls with effective size declining from the refuge, or fitted to each site's $H_S$ ($r=0.96$), did not reproduce it (99.7th and 99.9th percentiles), and degree was unrelated to diversity (Spearman $\rho=0.12$). Directional isolation stayed significant under every null (cutoffs 0.083–0.090; $p=0.002$–0.005; Table S21). Here, then, $S$ largely restates which sites are hubs, and the calibrated directional comparison is the informative test. Whether several sites derive directly from refuge stock is not tested. The northern component showed no such excess (47th–50th percentiles).
 
-Cutoffs from 999 data sets carry Monte Carlo error (bootstrap interval 0.082–0.114 for the default central cutoff), which is why regenerated nulls give 0.084–0.098 rather than 0.100; no conclusion depends on it.
+Cutoffs from 999 data sets carry Monte Carlo error (bootstrap interval 0.068–0.104 for the default central cutoff), which is why regenerated nulls give slightly different cutoffs (0.083–0.090 in Table S21); no conclusion depends on it.
 
 **Table S17.** Information content per site in the two tested *Araptus* components, ordered by distance from the refuge $d$: genotyped beetles $n$, loci polymorphic within the site (of 8), mean alleles per locus, mean unbiased $H_S$, and mean expected heterozygotes per locus $nH_S$.
 
@@ -592,15 +592,15 @@ Cutoffs from 999 data sets carry Monte Carlo error (bootstrap interval 0.082–0
 
 | Locus omitted | $\Delta R^2$ | Cutoff (all / connected) | One-sided $p$ | Null $\Delta R^2>0$ | Fragmented null graphs | Target / null $G_{ST}$ | Design-null $p$, $r(S,d)$ |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| none (8 loci) | 0.196 | 0.100 / 0.100 | 0.008 | 38% | 14% | 0.140 / 0.135 | 0.14 |
-| LTRS | 0.169 | 0.084 / 0.086 | 0.006 | 36% | 14% | 0.137 / 0.140 | 0.44 |
-| WNT | 0.150 | 0.085 / 0.086 | 0.009 | 33% | 14% | 0.144 / 0.165 | 0.56 |
-| EN | 0.188 | 0.082 / 0.083 | 0.005 | 33% | 14% | 0.141 / 0.138 | 0.22 |
-| EF | 0.149 | 0.098 / 0.095 | 0.013 | 33% | 14% | 0.137 / 0.137 | 0.32 |
-| ZMP | 0.137 | 0.112 / 0.116 | 0.033 | 38% | 15% | 0.129 / 0.161 † | 0.17 |
-| AML | 0.299 | 0.101 / 0.101 | 0.001 | 37% | 11% | 0.160 / 0.165 | 0.054 |
-| ATPS | 0.186 | 0.097 / 0.101 | 0.006 | 36% | 17% | 0.140 / 0.149 | 0.50 |
-| MP20 | 0.120 | 0.108 / 0.108 | 0.037 | 36% | 11% | 0.131 / 0.132 | 0.34 |
+| none (8 loci) | 0.196 | 0.083 / 0.083 | 0.005 | 34% | 17% | 0.140 / 0.134 | 0.15 |
+| LTRS | 0.169 | 0.089 / 0.088 | 0.007 | 36% | 13% | 0.137 / 0.139 | 0.42 |
+| WNT | 0.150 | 0.097 / 0.092 | 0.018 | 36% | 16% | 0.144 / 0.160 | 0.59 |
+| EN | 0.188 | 0.080 / 0.077 | 0.005 | 35% | 17% | 0.141 / 0.138 | 0.22 |
+| EF | 0.149 | 0.088 / 0.090 | 0.012 | 33% | 16% | 0.137 / 0.135 | 0.33 |
+| ZMP | 0.137 | 0.099 / 0.100 | 0.025 | 39% | 16% | 0.129 / 0.164 † | 0.17 |
+| AML | 0.299 | 0.099 / 0.096 | 0.001 | 36% | 13% | 0.160 / 0.163 | 0.074 |
+| ATPS | 0.186 | 0.085 / 0.085 | 0.002 | 34% | 16% | 0.140 / 0.149 | 0.47 |
+| MP20 | 0.120 | 0.113 / 0.113 | 0.049 | 41% | 11% | 0.131 / 0.132 | 0.33 |
 
 **Table S21.** Symmetric nulls with and without diversity differences among sites (999 data sets each; migration tuned to the observed $G_{ST}$; mean $N_e=100$): equal $N_e$ (as in Section S10.6, regenerated), $N_e$ declining exponentially with distance from the refuge (tuned to the observed slope of $H_S$ on $d$), and $N_e$ fitted to each site's $H_S$. (A) Central and (B) northern component.
 
@@ -608,31 +608,31 @@ Cutoffs from 999 data sets carry Monte Carlo error (bootstrap interval 0.082–0
 
 | Central component (observed) | Equal $N_e$ | $N_e$ declining with distance | $N_e$ fitted per site |
 | :-- | :-: | :-: | :-: |
-| Fragmented null graphs | 17% | 19% | 17% |
-| $\Delta R^2$ cutoff, 95% (all / connected) | 0.088 / 0.093 | 0.098 / 0.101 | 0.084 / 0.084 |
-| Observed $\Delta R^2$ 0.196: one-sided $p$ | 0.005 | 0.004 | 0.002 |
-| $r(S,d)$ = −0.55: design-null $p$ | 0.17 | 0.15 | 0.15 |
-| Null data sets with $r(S,d)$ < 0 | 51% | 57% | 48% |
-| Null data sets with $b_{fwd}/b_{rev}$ < 1 | 55% | 60% | 56% |
-| Degree share: null median (5–95%) | 0.33 (0.01–0.74) | 0.32 (0.01–0.70) | 0.28 (0.01–0.65) |
-| Percentile of the observed degree share (0.85) | 99.2nd | 99.4th | 99.9th |
-| $\text{cor}(S,S^0)$: null median (5–95%) | 0.48 (−0.17 to 0.84) | 0.48 (−0.16 to 0.84) | 0.43 (−0.24 to 0.81) |
-| Percentile of the observed $\text{cor}(S,S^0)$ (0.94) | 99.8th | 99.9th | 99.9th |
+| Fragmented null graphs | 16% | 20% | 20% |
+| $\Delta R^2$ cutoff, 95% (all / connected) | 0.090 / 0.091 | 0.083 / 0.084 | 0.083 / 0.078 |
+| Observed $\Delta R^2$ 0.196: one-sided $p$ | 0.002 | 0.005 | 0.002 |
+| $r(S,d)$ = −0.55: design-null $p$ | 0.15 | 0.16 | 0.14 |
+| Null data sets with $r(S,d)$ < 0 | 51% | 56% | 47% |
+| Null data sets with $b_{fwd}/b_{rev}$ < 1 | 56% | 59% | 56% |
+| Degree share: null median (5–95%) | 0.33 (0.01–0.70) | 0.31 (0.01–0.69) | 0.30 (0.01–0.67) |
+| Percentile of the observed degree share (0.85) | 99.5th | 99.7th | 99.9th |
+| $\text{cor}(S,S^0)$: null median (5–95%) | 0.48 (−0.15 to 0.84) | 0.46 (−0.21 to 0.82) | 0.43 (−0.24 to 0.81) |
+| Percentile of the observed $\text{cor}(S,S^0)$ (0.94) | 99.8th | 100th | 100th |
 | Variance of degree: percentile of observed 2.53 | 100th | 100th | 100th |
 
 (B)
 
 | Northern component (observed) | Equal $N_e$ | $N_e$ declining with distance | $N_e$ fitted per site |
 | :-- | :-: | :-: | :-: |
-| Pearson $r$, observed vs null $H_S$ | 0.13 | 0.75 | 0.996 |
-| $m$ | 0.0092 | 0.0113 | 0.0111 |
-| Fragmented null graphs | 33% | 35% | 35% |
-| $\Delta R^2$ cutoff (all) | 0.121 | 0.135 | 0.127 |
-| Observed $\Delta R^2$ −0.110: one-sided $p$ | 0.95 | 0.96 | 0.95 |
-| $r(S,d)$ = 0.10: design-null $p$ | 0.85 | 0.85 | 0.83 |
-| Percentile of the observed degree share (0.36) | 48th | 50th | 47th |
-| Percentile of the observed $\text{cor}(S,S^0)$ (0.75) | 83rd | 83rd | 80th |
-| Percentile of the observed variance of degree | 25th | 28th | 26th |
+| Pearson $r$, observed vs null $H_S$ | −0.33 | 0.73 | 0.995 |
+| $m$ | 0.0092 | 0.0121 | 0.0113 |
+| Fragmented null graphs | 35% | 35% | 30% |
+| $\Delta R^2$ cutoff (all) | 0.126 | 0.147 | 0.135 |
+| Observed $\Delta R^2$ −0.110: one-sided $p$ | 0.96 | 0.96 | 0.97 |
+| $r(S,d)$ = 0.10: design-null $p$ | 0.83 | 0.86 | 0.83 |
+| Percentile of the observed degree share (0.36) | 47th | 48th | 47th |
+| Percentile of the observed $\text{cor}(S,S^0)$ (0.75) | 80th | 83rd | 81st |
+| Percentile of the observed variance of degree | 27th | 26th | 26th |
 
 ### S10.9 Summary of checks on the case study
 
@@ -642,18 +642,18 @@ The *Araptus attenuatus* data are a deliberately demanding test: eight loci, abo
 
 | Concern | Check | Result | Where |
 | :-- | :-- | :-- | :-- |
-| ΔR² > 0 is not calibrated in a 14-site graph | Cutoff from 999 design-matched symmetric data sets | ΔR² = 0.196 against cutoff 0.100, p = 0.008; uncalibrated rule fired in 38% of nulls | S10.6, Table S14 |
-| The calibration depends on the null's settings | Ne 50–200, 200–1,000 generations, two-dimensional great-circle kernel | Cutoffs 0.087–0.117, p = 0.004–0.008 | S10.6, Table S14 |
+| ΔR² > 0 is not calibrated in a 14-site graph | Cutoff from 999 design-matched symmetric data sets | ΔR² = 0.196 against cutoff 0.083, p = 0.005; uncalibrated rule fired in 34% of nulls | S10.6, Table S14 |
+| The calibration depends on the null's settings | Ne 50–200, 200–1,000 generations, two-dimensional great-circle kernel | Cutoffs 0.083–0.100, p = 0.002–0.006 | S10.6, Table S14 |
 | The generator does not reproduce the simulations | Generator run on the *Symmetric* model and compared with the individual-based simulations | Null distributions of ΔR² did not differ (Kolmogorov–Smirnov p = 0.51–0.96) for three designs, including the *Araptus* design | S10.6 |
 | The result depends on the bandwidth | γ from 0.25 to ∞; ΔR² recalibrated at the local mean | Sources near the refuge at every γ; p = 0.001 at γ = 1 against its own cutoff | S10.7, Tables S15–S16 |
-| Eight loci are too few; one locus drives the result | All 8 single-locus and 28 two-locus omissions; each single-locus panel recalibrated | Central: same direction in all 36 subsets, significant in all 8 recalibrated panels (p = 0.001–0.037) | S10.8, Tables S18–S20 |
+| Eight loci are too few; one locus drives the result | All 8 single-locus and 28 two-locus omissions; each single-locus panel recalibrated | Central: same direction in all 36 subsets, significant in all 8 recalibrated panels (p = 0.001–0.049) | S10.8, Tables S18–S20 |
 | Too few individuals per site | Expected heterozygotes per locus per site | All 23 sites below about five on average | S10.8, Table S17; S10.4 |
 | A diversity gradient alone, without directional gene flow, produces the result | Symmetric nulls with Ne declining from the refuge, and with Ne fitted to each site's H_S | ΔR² significant under each (p = 0.002–0.005) | S10.8, Table S21 |
 | The source–sink scores are an artifact of degree | Degree share and cor(S, S⁰) against design-matched nulls | Central graph is a star centred on the refuge (degree share above 99% of nulls), so S largely restates hubs; the directional comparison is the informative test | S10.8, Table S21 |
 | The degree structure is a thin-sampling artifact | The same nulls | No: thin sampling produced a median degree share of about 0.3 | S10.8, Table S21 |
 | Analysis within components rather than the whole graph | Simulated fragmented graphs, within the largest component against the whole graph | Within-component testing was more conservative (false positives 0.024 against 0.045) | S10.4 |
 | The northern absence of direction is evidence of symmetry | Design-matched northern null; power at nine sites | ΔR² p = 0.96, gradient p = 0.83; power low at nine sites, so the absence is weak evidence | S10.2, S10.8, Table S21 |
-| Signs alone are read as direction | Sign frequencies under the design-matched nulls | r(S,d) < 0 in 48–58% and b_fwd/b_rev < 1 in 55–65% of null data sets | S10.8 |
+| Signs alone are read as direction | Sign frequencies under the design-matched nulls | r(S,d) < 0 in 47–57% and b_fwd/b_rev < 1 in 55–66% of null data sets | S10.8 |
 | The position of the refugium was assumed | Taken from Garrick et al. (2013), who identified it from diverging diversity trends; compared with the graph's own partition | The central and northern components meet at the hypothesized refugium (27.4–27.5°N), an independent indication of its general location; its exact position is not critical to the hypotheses tested | Main text; Figure 6 |
 
 ## S11. Recommendations for practice

@@ -1,0 +1,25 @@
+% Molecular Ecology review copy: ragged right, double spacing (set by
+% linestretch), continuous line numbers, running title and page number
+% in the header.
+\usepackage{ragged2e}
+\AtBeginDocument{\RaggedRight}
+
+\usepackage[displaymath,mathlines]{lineno}
+\renewcommand\linenumberfont{\normalfont\footnotesize\color{gray}}
+\AtBeginDocument{\linenumbers}
+
+% Running title (< 45 characters, Molecular Ecology); also on the title page.
+\newcommand{\runningtitle}{Directional gene flow from Population Graphs}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textsc{\runningtitle}}
+\fancyhead[R]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[R]{\footnotesize\thepage}}
+
+% Tables in a smaller face (the Tables/Figures sections are single
+% spaced by pdf/me-layout.lua).
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\singlespacing\footnotesize}
