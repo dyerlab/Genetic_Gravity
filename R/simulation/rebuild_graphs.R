@@ -10,8 +10,8 @@
 #
 # Run once, before any other script that reads GG_SIM_DIR, from the repository root:
 #   GG_SIM_DIR=/path/to/simulations Rscript R/simulation/rebuild_graphs.R
-# Existing graph files are kept (the script resumes). About 110,000 graphs; with several
-# cores this takes minutes.
+# Existing graph files are kept (the script resumes). About 80,000 graphs; on 13 cores this
+# takes about 1.7 minutes per lineage, or 1.5 hours for all 50.
 suppressPackageStartupMessages({ library(gstudio); library(parallel) })
 stopifnot(packageVersion("gstudio") >= "1.16.0")
 SIM   <- Sys.getenv("GG_SIM_DIR", "/Users/rodney/Documents/Research/PopulationGenetics/AsymmetricPopGraphs/data")

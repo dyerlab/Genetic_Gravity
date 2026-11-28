@@ -8,8 +8,9 @@
 \renewcommand\linenumberfont{\normalfont\footnotesize\color{gray}}
 \AtBeginDocument{\linenumbers}
 
-% Running title (< 45 characters, Molecular Ecology); also on the title page.
-\newcommand{\runningtitle}{Directional gene flow from Population Graphs}
+% Running title (< 45 characters): set from the document's `runningtitle`
+% metadata by pdf/me-layout.lua.
+\providecommand{\runningtitle}{}
 
 \usepackage{fancyhdr}
 \pagestyle{fancy}
@@ -23,3 +24,7 @@
 % spaced by pdf/me-layout.lua).
 \usepackage{etoolbox}
 \AtBeginEnvironment{longtable}{\singlespacing\footnotesize}
+
+% Palatino has no arrow glyph; borrow it from the math font.
+\catcode`\→=\active
+\protected\def→{\ensuremath{\rightarrow}}

@@ -1,10 +1,10 @@
-# Genetic Gravity: Extracting Directional Gene Flow from Population Graphs
+# Genetic Gravity: Extracting The Direction of Gene Flow From Population Graphs
 
 **Rodney J. Dyer** · School of Life Sciences and Sustainability, Virginia Commonwealth University
 
-📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/)** · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.16.html)
+📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity.html)** · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.16.html)
 
-The site is rebuilt from `index.md` and `supplemental.md` on every push to `main`.
+The site is rebuilt on every push to `main`.
 
 ---
 
@@ -60,18 +60,18 @@ plot(gravity_field(gravity))
 
 ## Building the PDFs
 
-`make` builds `pdf/index.pdf` and `pdf/supplemental.pdf` with pandoc and XeLaTeX (`make index`, `make supplement`, `make clean`).
+`make` builds all three PDFs in `pdf/` with pandoc and XeLaTeX: [`pdf/Dyer_GeneticGravity.pdf`](pdf/Dyer_GeneticGravity.pdf) (`make manuscript`), [`pdf/Dyer_GeneticGravity_supplemental.pdf`](pdf/Dyer_GeneticGravity_supplemental.pdf) (`make supplement`) and the Computer Note [`pdf/gstudio_1.16.pdf`](pdf/gstudio_1.16.pdf) (`make note`). `make clean` removes them.
 
 ## Reproducing the analyses
 
-`R/README.md` lists the script behind every figure and table, and the order in which to run them. Every figure and table can be rebuilt from the cached results in `data/` and `data/derived/` with [gstudio](https://github.com/dyerlab/gstudio) 1.16.0 ([https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)), the version used for every number in the manuscript. Recomputing those cached results needs the simulated Population Graphs and the simulator, which are not in this repository ==[deposit location to be added]==; set `GG_SIM_DIR` to a local copy. The *Araptus attenuatus* case study runs from the package data set `arapat` alone.
+`R/README.md` lists the script behind every figure and table, and the order in which to run them. Every figure and table can be rebuilt from the cached results in `data/` and `data/derived/` with [gstudio](https://github.com/dyerlab/gstudio) 1.16.0 ([https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)), the version used for every number in the manuscript. Recomputing those cached results needs the simulated genotypes and the simulator, which are archived on Zenodo ([https://doi.org/10.5281/zenodo.24636326](https://doi.org/10.5281/zenodo.24636326)). Unpack them, set `GG_SIM_DIR` to that folder, and run `R/simulation/rebuild_graphs.R` to rebuild the Population Graphs from the genotypes. The *Araptus attenuatus* case study runs from the package data set `arapat` alone.
 
 ## Repository layout
 
 | Path | Contents |
 | :--- | :--- |
-| `index.md` | Main manuscript |
-| `supplemental.md` | Supplementary Materials |
+| `Dyer_GeneticGravity.md` | Main manuscript |
+| `Dyer_GeneticGravity_supplemental.md` | Supplementary Materials |
 | `*.meta.yml` | Title and author metadata for the site build |
 | `media/` | The figures used in the manuscript and supplement |
 | `R/` | Analysis code: `simulation/`, `analysis/`, `case_study/`, `figures/`, `common/` and `legacy/` (see `R/README.md`) |

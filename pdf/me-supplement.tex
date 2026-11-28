@@ -10,3 +10,7 @@
 \fancyhead[R]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \fancypagestyle{plain}{\fancyhf{}\fancyhead[R]{\footnotesize\thepage}}
+
+% Palatino has no arrow glyph; borrow it from the math font.
+\catcode`\→=\active
+\protected\def→{\ensuremath{\rightarrow}}

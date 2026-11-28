@@ -1,19 +1,22 @@
-# Build PDF versions of the manuscript and supplement, formatted for
-# submission to Molecular Ecology.
+# Build PDF versions of the manuscript, its supplement and the gstudio
+# Computer Note, formatted for submission to Molecular Ecology.
 #
-#   make            build pdf/index.pdf and pdf/supplemental.pdf
-#   make index      main text only
-#   make supplement supplement only
+#   make            build all three PDFs in pdf/
+#   make manuscript pdf/Dyer_GeneticGravity.pdf
+#   make supplement pdf/Dyer_GeneticGravity_supplemental.pdf
+#   make note       pdf/gstudio_1.16.pdf (from computer_note/)
 #   make clean      remove built PDFs
 #
 # Requires pandoc and a XeLaTeX install (TinyTeX works).
 #
-# Main text (review copy): 12 pt, double spaced, 1in margins, continuous
-# line numbers, running title and page numbers in the header; title page,
-# abstract and main text on separate pages; references with hanging
-# indent; each table and each figure (with its legend) on its own page.
-#   pdf/me-manuscript.tex   preamble (line numbers, header, running title)
-#   pdf/me-layout.lua       page breaks, hanging indent, one item per page
+# Manuscript and Computer Note (review copies): 12 pt, double spaced, 1in
+# margins, continuous line numbers, running title (`runningtitle` in the
+# .meta.yml) and page numbers in the header; title page, abstract and
+# main text on separate pages; references with hanging indent; each
+# table and each figure (with its legend) on its own page.
+#   pdf/me-manuscript.tex   preamble (line numbers, header)
+#   pdf/me-layout.lua       page breaks, hanging indent, one item per page,
+#                           running title from metadata
 #
 # Supporting Information: published as supplied, so 11 pt, 1.15 spacing,
 # no line numbers, page numbers and a short header.
@@ -39,20 +42,32 @@ COMMON_OPTS := --pdf-engine=xelatex \
 MS_OPTS := $(COMMON_OPTS) -V fontsize=12pt -V linestretch=2 -H $(MS_PRE)
 SI_OPTS := $(COMMON_OPTS) -V fontsize=11pt -V linestretch=1.15 -H $(SI_PRE)
 
-MEDIA := $(wildcard media/*)
+MS      := Dyer_GeneticGravity
+SI      := Dyer_GeneticGravity_supplemental
+NOTE    := gstudio_1.16
+NOTEDIR := computer_note
 
-.PHONY: all index supplement clean
+MEDIA      := $(wildcard media/*)
+NOTE_MEDIA := $(wildcard $(NOTEDIR)/media/*)
 
-all: index supplement
+.PHONY: all manuscript supplement note clean
 
-index: $(OUTDIR)/index.pdf
-supplement: $(OUTDIR)/supplemental.pdf
+all: manuscript supplement note
 
-$(OUTDIR)/index.pdf: index.md index.meta.yml $(FILTER) $(MS_PRE) $(MEDIA)
-	$(PANDOC) $< --metadata-file=index.meta.yml $(MS_OPTS) -o $@
+manuscript: $(OUTDIR)/$(MS).pdf
+supplement: $(OUTDIR)/$(SI).pdf
+note:       $(OUTDIR)/$(NOTE).pdf
 
-$(OUTDIR)/supplemental.pdf: supplemental.md supplemental.meta.yml $(FILTER) $(SI_PRE) $(MEDIA)
-	$(PANDOC) $< --metadata-file=supplemental.meta.yml $(SI_OPTS) -o $@
+$(OUTDIR)/$(MS).pdf: $(MS).md $(MS).meta.yml $(FILTER) $(MS_PRE) $(MEDIA)
+	$(PANDOC) $< --metadata-file=$(MS).meta.yml $(MS_OPTS) -o $@
+
+$(OUTDIR)/$(SI).pdf: $(SI).md $(SI).meta.yml $(FILTER) $(SI_PRE) $(MEDIA)
+	$(PANDOC) $< --metadata-file=$(SI).meta.yml $(SI_OPTS) -o $@
+
+# Images in the note are relative to computer_note/.
+$(OUTDIR)/$(NOTE).pdf: $(NOTEDIR)/$(NOTE).md $(NOTEDIR)/$(NOTE).meta.yml $(FILTER) $(MS_PRE) $(NOTE_MEDIA)
+	$(PANDOC) $< --metadata-file=$(NOTEDIR)/$(NOTE).meta.yml \
+	  --resource-path=$(NOTEDIR) $(MS_OPTS) -o $@
 
 clean:
-	rm -f $(OUTDIR)/index.pdf $(OUTDIR)/supplemental.pdf
+	rm -f $(OUTDIR)/$(MS).pdf $(OUTDIR)/$(SI).pdf $(OUTDIR)/$(NOTE).pdf

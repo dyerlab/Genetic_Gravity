@@ -126,7 +126,7 @@ Dyer, R. J. (2013). *popgraph: An R package for estimating conditional genetic c
 
 Dyer, R. J. (2015). Population graphs and landscape genetics. *Annual Review of Ecology, Evolution, and Systematics*, *46*, 327–342. https://doi.org/10.1146/annurev-ecolsys-112414-054150
 
-Dyer, R. J. (==[2026]==). Genetic gravity: extracting directional gene flow from Population Graphs. *bioRxiv*. ==[DOI]==
+Dyer, R. J. (==[2026]==). Genetic gravity: extracting the direction of gene flow from Population Graphs. *bioRxiv*. ==[DOI]==
 
 Dyer, R. J., & Nason, J. D. (2004). Population graphs: the graph theoretic shape of genetic structure. *Molecular Ecology*, *13*, 1713–1727.
 

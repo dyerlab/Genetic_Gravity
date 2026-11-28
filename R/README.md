@@ -5,7 +5,7 @@ Every script here is run from the repository root, for example `Rscript R/figure
 ## What can be rebuilt from this repository
 
 - **Every figure and table:** from the cached results in `data/derived/` and the summary tables in `data/`. These run in seconds to minutes and don't need the raw simulations.
-- **The cached results themselves:** these are recomputed from the simulated Population Graphs and genotypes (about 50 lineages × 3,000 generations × several scenarios) and from the simulator that produced them. Neither is in this repository ==[simulation output and simulator: deposit location to be added]==. Point the scripts at a local copy with:
+- **The cached results themselves:** these are recomputed from the simulated genotypes (50 lineages × 3,000 generations × six scenarios) and from the simulator that produced them. Both are archived on Zenodo ([https://doi.org/10.5281/zenodo.24636326](https://doi.org/10.5281/zenodo.24636326)), not in this repository; the Population Graphs are rebuilt from the genotypes (step 0 below). Point the scripts at a local copy with:
 
   ```sh
   export GG_SIM_DIR=/path/to/simulations/data   # simulated genotypes (replicate<k>/...); graphs are rebuilt there

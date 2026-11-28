@@ -1,6 +1,6 @@
 # Supplementary Materials
 
-**Genetic Gravity: Extracting Directional Gene Flow from Population Graphs**
+**Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs**
 
 Rodney J. Dyer
 

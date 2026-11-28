@@ -7,6 +7,7 @@
 --    sits on its own page
 --  * line numbers are switched off from the References onward, and
 --    Tables and Figures are single spaced
+--  * `runningtitle` metadata, if present, sets \runningtitle for the header
 
 local newpage = {
   Abstract = true, Introduction = true, References = true,
@@ -65,6 +66,10 @@ function Pandoc(doc)
     end
   end
   if in_refs then table.insert(out, latex('\\par\\endgroup')) end
+  if doc.meta.runningtitle then
+    local rt = pandoc.utils.stringify(doc.meta.runningtitle)
+    table.insert(out, 1, latex('\\renewcommand{\\runningtitle}{' .. rt .. '}'))
+  end
   doc.blocks = out
   return doc
 end

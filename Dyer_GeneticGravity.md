@@ -1,4 +1,4 @@
-# Genetic Gravity: Extracting Directional Gene Flow from Population Graphs
+# Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs
 
 Rodney J. Dyer  
 ORCID: [0000-0003-4707-3453](https://orcid.org/0000-0003-4707-3453)  
@@ -10,7 +10,7 @@ https://rodneydyer.com
 Richmond, Virginia 23284
 
 **Correspondence:** Rodney J. Dyer, rjdyer@vcu.edu  
-**Running title:** Directional gene flow from Population Graphs
+**Running title:** Direction of gene flow from Population Graphs
 
 # Abstract
 
@@ -192,7 +192,7 @@ R.J.D. conceived the study, developed the method and software, performed the sim
 
 # Data Accessibility and Benefit-Sharing
 
-**Data and software accessibility.** All methods described here are implemented in the open-source R package gstudio (Dyer, 2026; version 1.16.0), which also incorporates the conditional genetic-covariance routines of the former `popgraph` package: construction of Population Graphs, the neighborhood weights and gravity asymmetry at a chosen bandwidth multiplier, gravity and the source–sink score, directional conditional genetic distance, the source–sink gradient test, the directional isolation-by-graph-distance comparison, and the gravity-field plots and source–sink surfaces used here, together with a generator of design-matched data sets under symmetric migration, and diagnostics of sampling intensity, for calibrating both tests. The *Redistributed* census shown in Figure 1 is distributed with the package as the example data set `gravity`. The simulation code, analysis scripts and derived data that reproduce every figure and table are available on [GitHub](https://github.com/dyerlab/Genetic_Gravity). ==[Zenodo DOI for the analysis repository and simulated data to be added.]==
+**Data and software accessibility.** All methods described here are implemented in the open-source R package gstudio (Dyer, 2026a; version 1.16.0), which also incorporates the conditional genetic-covariance routines of the former `popgraph` package: construction of Population Graphs, the neighborhood weights and gravity asymmetry at a chosen bandwidth multiplier, gravity and the source–sink score, directional conditional genetic distance, the source–sink gradient test, the directional isolation-by-graph-distance comparison, and the gravity-field plots and source–sink surfaces used here, together with a generator of design-matched data sets under symmetric migration, and diagnostics of sampling intensity, for calibrating both tests. The *Redistributed* census shown in Figure 1 is distributed with the package as the example data set `gravity`. The simulation code, analysis scripts and derived data that reproduce every figure and table are available on [GitHub](https://github.com/dyerlab/Genetic_Gravity), and the simulated genotypes with the simulator that produced them are archived on Zenodo (Dyer, 2026b; [https://doi.org/10.5281/zenodo.24636326](https://doi.org/10.5281/zenodo.24636326)). 
 
 **Benefit-sharing.** The simulations generated no new samples. The *Araptus attenuatus* genotypes were previously published (Garrick et al., 2013) and are distributed with gstudio as the data set `arapat`; benefits from this research accrue from the sharing of the software, code and data in public repositories, as described above.
 
@@ -216,7 +216,9 @@ Dyer, R. J. (2007). The evolution of genetic topologies. *Theoretical Population
 
 Dyer, R. J. (2015). Population graphs and landscape genetics. *Annual Review of Ecology, Evolution, and Systematics*, *46*, 327–342. [https://doi.org/10.1146/annurev-ecolsys-112414-054150](https://doi.org/10.1146/annurev-ecolsys-112414-054150)
 
-Dyer, R. J. (2026). *gstudio: Tools related to the spatial analysis of genetic marker data* (R package version 1.16.0) [Computer software]. GitHub. [https://github.com/dyerlab/gstudio](https://github.com/dyerlab/gstudio). [https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)
+Dyer, R. J. (2026a). *gstudio: Tools related to the spatial analysis of genetic marker data* (R package version 1.16.0) [Computer software]. GitHub. [https://github.com/dyerlab/gstudio](https://github.com/dyerlab/gstudio). [https://doi.org/10.5281/zenodo.24635402](https://doi.org/10.5281/zenodo.24635402)
+
+Dyer, R. J. (2026b). *Genetic gravity: Simulated genotypes across 50 stepping-stone lineages* (Version 1.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24636326](https://doi.org/10.5281/zenodo.24636326)
 
 Dyer, R. J., & Nason, J. D. (2004). Population graphs: The graph theoretic shape of genetic structure. *Molecular Ecology*, *13*, 1713–1727. [http://www.ncbi.nlm.nih.gov/pubmed/15189198](http://www.ncbi.nlm.nih.gov/pubmed/15189198)
 

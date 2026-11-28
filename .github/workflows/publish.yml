@@ -2,13 +2,14 @@ name: Build and deploy manuscript site
 
 # Builds the site in this workflow, not with
 # dyerlab/manuscript-theme/.github/workflows/render.yml, so that pages in
-# subfolders keep their path.  The theme's renderer names each page after
-# its file's base name, which would send computer_note/index.md to the
-# site's index.html and overwrite the manuscript.
+# subfolders keep their path.
 #
-# Site layout:
-#   index.html, supplemental.html, media/        <- top-level *.md, media/
-#   computer_note/index.html, computer_note/media/ <- computer_note/
+# Site layout (each page named after its source; <name>.meta.yml beside
+# each source supplies its metadata):
+#   Dyer_GeneticGravity.html, Dyer_GeneticGravity_supplemental.html, media/
+#   computer_note/gstudio_1.16.html, computer_note/media/
+#   index.html -> redirect to Dyer_GeneticGravity.html (keeps the site
+#                 root and old links working)
 # The template and CSS still come from manuscript-theme at the pinned ref.
 
 on:
@@ -92,27 +93,35 @@ jobs:
           if [ -d media ]; then cp -r media/. "$OUT/media/"; fi
           cp "$THEME/theme/"*.css "$OUT/media/"
 
-          # Manuscript and supplement: same output as before.
-          render index.md        "$OUT/index.html"        ""
-          render supplemental.md "$OUT/supplemental.html" ""
+          MS=Dyer_GeneticGravity
+          SI=Dyer_GeneticGravity_supplemental
+          NOTE=computer_note/gstudio_1.16
+
+          # Manuscript and supplement.
+          render "$MS.md" "$OUT/$MS.html" ""
+          render "$SI.md" "$OUT/$SI.html" ""
 
           # Computer Note in its own folder, with its own figures; it uses
           # the root CSS one level up.
-          if [ -f computer_note/index.md ]; then
-            mkdir -p "$OUT/computer_note/media"
-            if [ -d computer_note/media ]; then
-              cp -r computer_note/media/. "$OUT/computer_note/media/"
-            fi
-            render computer_note/index.md "$OUT/computer_note/index.html" "../"
+          mkdir -p "$OUT/computer_note/media"
+          if [ -d computer_note/media ]; then
+            cp -r computer_note/media/. "$OUT/computer_note/media/"
           fi
+          render "$NOTE.md" "$OUT/$NOTE.html" "../"
+
+          # Redirects: the site root and the old page names.
+          redirect() {
+            mkdir -p "$(dirname "$1")"
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s"><a href="%s">Moved here</a>\n' "$2" "$2" "$2" > "$1"
+          }
+          redirect "$OUT/index.html"               "$MS.html"
+          redirect "$OUT/supplemental.html"        "$SI.html"
+          redirect "$OUT/computer_note/index.html" "gstudio_1.16.html"
 
           # Fail the build if a page is missing.
-          for f in index.html supplemental.html; do
+          for f in "$MS.html" "$SI.html" "$NOTE.html"; do
             test -s "$OUT/$f" || { echo "::error::$f was not built"; exit 1; }
           done
-          if [ -f computer_note/index.md ]; then
-            test -s "$OUT/computer_note/index.html" || { echo "::error::computer_note/index.html was not built"; exit 1; }
-          fi
           find "$OUT" -name '*.html' | sort
 
       - name: Upload artifact
