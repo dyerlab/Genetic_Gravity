@@ -4,9 +4,7 @@ title: "Genetic Gravity: Extracting the Direction of Gene Flow from Population G
 type: software
 version: 1.0.0
 date-released: 2026-11-28
-license:
-  - GPL-3.0-or-later
-  - CC-BY-4.0
+license: GPL-3.0-or-later
 repository-code: "https://github.com/dyerlab/Genetic_Gravity"
 url: "https://dyerlab.github.io/Genetic_Gravity/"
 authors:
@@ -26,18 +24,3 @@ keywords:
   - genetic gravity
   - gene flow
   - R
-references:
-  - type: software
-    title: "gstudio: Tools Related to the Spatial Analysis of Genetic Marker Data"
-    version: 1.16.0
-    doi: 10.5281/zenodo.24635402
-    authors:
-      - family-names: Dyer
-        given-names: Rodney J.
-  - type: data
-    title: "Genetic Gravity: Simulated genotypes across 50 stepping-stone lineages"
-    version: "1.0"
-    doi: 10.5281/zenodo.24636326
-    authors:
-      - family-names: Dyer
-        given-names: Rodney J.
