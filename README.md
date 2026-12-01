@@ -2,7 +2,7 @@
 
 **Rodney J. Dyer** · School of Life Sciences and Sustainability, Virginia Commonwealth University
 
-📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity.html)** · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.16.html)
+📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity.html)** · [bioRxiv preprint](https://doi.org/10.64898/2026.11.28.769910) · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.16.html)
 
 The site is rebuilt on every push to `main`.
 
