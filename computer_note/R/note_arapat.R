@@ -5,7 +5,7 @@
 #' script.  It uses all 363 beetles, 39 sites and three lineages (Cape,
 #' Mainland, Peninsula).  The directional analyses are shown descriptively on
 #' the full graph; the hypothesis tests for the peninsular expansions are those
-#' of Dyer (in review), R/case_study_arapat.R, and are not repeated here.
+#' of Dyer (2026, bioRxiv doi:10.64898/2026.11.28.769910), R/case_study_arapat.R, and are not repeated here.
 #'
 #' Output: computer_note/data/*.csv, computer_note/media/*.png and
 #' computer_note/data/note_arapat_log.txt (all values quoted in the text).
@@ -67,7 +67,9 @@ print(as.data.frame(div_tab), digits = 3, row.names = FALSE)
 write.csv(div, "data/table2_diversity_by_locus.csv", row.names = FALSE)
 write.csv(div_tab, "data/table2_diversity_by_lineage.csv", row.names = FALSE)
 
-# ---- 3. Differentiation among lineages (Table 3) ------------------------------
+# ---- 3. Differentiation among lineages, by locus ------------------------------
+# Gst is bounded by within-population heterozygosity, so each locus is shown
+# with its allele range and mean within-lineage He beside the three estimators.
 modes <- c("Gst", "Gst_prime", "Dest")
 str_tab <- lapply(modes, function(m) {
   s <- genetic_structure(arapat, stratum = "Species", mode = m)
@@ -75,9 +77,15 @@ str_tab <- lapply(modes, function(m) {
 }) |>
   bind_rows() |>
   tidyr::pivot_wider(names_from = mode, values_from = value)
-cat("\nTable 3: differentiation among the three lineages\n")
+loc_div <- div |>
+  group_by(Locus) |>
+  summarise(A_min = min(A), A_max = max(A), He_mean = mean(He))
+str_tab <- left_join(str_tab, loc_div, by = "Locus") |>
+  select(Locus, A_min, A_max, He_mean, all_of(modes))
+cat("\nDifferentiation among the three lineages by locus",
+    "(A range and mean He across lineages)\n")
 print(as.data.frame(str_tab), digits = 3, row.names = FALSE)
-write.csv(str_tab, "data/table3_structure.csv", row.names = FALSE)
+write.csv(str_tab, "data/structure_by_locus.csv", row.names = FALSE)
 
 pw <- genetic_structure(arapat, stratum = "Species", mode = "Gst",
                         pairwise = TRUE)

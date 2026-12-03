@@ -1,4 +1,4 @@
-gstudio 1.16.0 | igraph 2.3.4 | ggplot2 4.0.4 | R version 4.6.0 (2026-04-24) 
+gstudio 1.16.1 | igraph 2.3.4 | ggplot2 4.0.4 | R version 4.6.0 (2026-04-24) 
 
 arapat: 363 individuals, 39 sites, 8 loci (LTRS, WNT, EN, EF, ZMP, AML, ATPS, MP20)
 
@@ -22,28 +22,28 @@ Table 2: multilocus diversity by lineage (means over 8 loci; Fis from the means)
   Mainland     3  36           8 3.62 1.98 0.361 0.254 0.295
  Peninsula    34 252           8 4.88 2.21 0.494 0.273 0.447
 
-Table 3: differentiation among the three lineages
-      Locus   Gst Gst_prime  Dest
-       LTRS 0.354     0.607 0.392
-        WNT 0.603     0.920 0.798
-         EN 0.182     0.342 0.195
-         EF 0.365     0.576 0.331
-        ZMP 0.496     0.650 0.305
-        AML 0.272     0.897 0.858
-       ATPS 0.586     0.959 0.902
-       MP20 0.236     0.830 0.777
- Multilocus 0.384     0.650 0.426
+Differentiation among the three lineages by locus (A range and mean He across lineages)
+      Locus A_min A_max He_mean   Gst Gst_prime   Dest
+       LTRS     2     2   0.321 0.287     0.493 0.2882
+        WNT     2     4   0.258 0.591     0.902 0.7599
+         EN     2     5   0.365 0.439     0.822 0.6834
+         EF     2     2   0.275 0.160     0.252 0.1095
+        ZMP     1     2   0.170 0.155     0.204 0.0573
+        AML     3    10   0.600 0.295     0.978 0.9683
+       ATPS     4     6   0.296 0.604     0.990 0.9749
+       MP20     4    10   0.622 0.282     0.992 0.9889
+ Multilocus    NA    NA      NA 0.385     0.719 0.5426
 
 pairwise Gst between lineages
            Cape Mainland Peninsula
-Cape         NA    0.296     0.361
-Mainland  0.296       NA     0.202
-Peninsula 0.361    0.202        NA
+Cape         NA    0.375     0.346
+Mainland  0.375       NA     0.246
+Peninsula 0.346    0.246        NA
 
-multilocus Gst among lineages with 999 permutations: Gst = 0.384 , p = 0.001 
-multilocus Gst among peninsular sites: 0.417 
+multilocus Gst among lineages with 999 permutations: Gst = 0.385 , p = 0.001 
+multilocus Gst among peninsular sites: 0.428 
 
-Population Graph: 39 nodes, 71 edges, 4 components (sizes 25, 9, 3, 2), built in 0.06 s
+Population Graph: 39 nodes, 71 edges, 4 components (sizes 25, 9, 3, 2), built in 0.05 s
 mixed-lineage sites: 157, 163, 164, 166, 73, 75, 77, 98, Aqu, Const, ESan, Mat 
 component membership by majority lineage:
          Lineage
@@ -143,7 +143,7 @@ attached base packages:
 [1] stats     graphics  grDevices utils     datasets  methods   base     
 
 other attached packages:
-[1] ggplot2_4.0.4  igraph_2.3.4   dplyr_1.2.1    gstudio_1.16.0
+[1] ggplot2_4.0.4  igraph_2.3.4   dplyr_1.2.1    gstudio_1.16.1
 
 loaded via a namespace (and not attached):
  [1] utf8_1.2.6              generics_0.1.4          tidyr_1.3.2            
