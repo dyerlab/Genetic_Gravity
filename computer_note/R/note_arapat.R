@@ -69,7 +69,9 @@ write.csv(div_tab, "data/table2_diversity_by_lineage.csv", row.names = FALSE)
 
 # ---- 3. Differentiation among lineages, by locus ------------------------------
 # Gst is bounded by within-population heterozygosity, so each locus is shown
-# with its allele range and mean within-lineage He beside the three estimators.
+# with its allele range and mean within-lineage He beside the three estimators,
+# and with the largest Gst possible at that He for k lineages (Hedrick 2005):
+# Gst_max = (k - 1)(1 - Hs) / (k - 1 + Hs).
 modes <- c("Gst", "Gst_prime", "Dest")
 str_tab <- lapply(modes, function(m) {
   s <- genetic_structure(arapat, stratum = "Species", mode = m)
@@ -80,10 +82,12 @@ str_tab <- lapply(modes, function(m) {
 loc_div <- div |>
   group_by(Locus) |>
   summarise(A_min = min(A), A_max = max(A), He_mean = mean(He))
+k_lin <- length(unique(arapat$Species))
+loc_div <- mutate(loc_div, Gst_max = (k_lin - 1) * (1 - He_mean) / (k_lin - 1 + He_mean))
 str_tab <- left_join(str_tab, loc_div, by = "Locus") |>
-  select(Locus, A_min, A_max, He_mean, all_of(modes))
+  select(Locus, A_min, A_max, He_mean, Gst_max, all_of(modes))
 cat("\nDifferentiation among the three lineages by locus",
-    "(A range and mean He across lineages)\n")
+    "(A range, mean He across lineages and the Gst ceiling at that He)\n")
 print(as.data.frame(str_tab), digits = 3, row.names = FALSE)
 write.csv(str_tab, "data/structure_by_locus.csv", row.names = FALSE)
 

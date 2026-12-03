@@ -22,17 +22,17 @@ Table 2: multilocus diversity by lineage (means over 8 loci; Fis from the means)
   Mainland     3  36           8 3.62 1.98 0.361 0.254 0.295
  Peninsula    34 252           8 4.88 2.21 0.494 0.273 0.447
 
-Differentiation among the three lineages by locus (A range and mean He across lineages)
-      Locus A_min A_max He_mean   Gst Gst_prime   Dest
-       LTRS     2     2   0.321 0.287     0.493 0.2882
-        WNT     2     4   0.258 0.591     0.902 0.7599
-         EN     2     5   0.365 0.439     0.822 0.6834
-         EF     2     2   0.275 0.160     0.252 0.1095
-        ZMP     1     2   0.170 0.155     0.204 0.0573
-        AML     3    10   0.600 0.295     0.978 0.9683
-       ATPS     4     6   0.296 0.604     0.990 0.9749
-       MP20     4    10   0.622 0.282     0.992 0.9889
- Multilocus    NA    NA      NA 0.385     0.719 0.5426
+Differentiation among the three lineages by locus (A range, mean He across lineages and the Gst ceiling at that He)
+      Locus A_min A_max He_mean Gst_max   Gst Gst_prime   Dest
+       LTRS     2     2   0.321   0.586 0.287     0.493 0.2882
+        WNT     2     4   0.258   0.658 0.591     0.902 0.7599
+         EN     2     5   0.365   0.537 0.439     0.822 0.6834
+         EF     2     2   0.275   0.637 0.160     0.252 0.1095
+        ZMP     1     2   0.170   0.765 0.155     0.204 0.0573
+        AML     3    10   0.600   0.308 0.295     0.978 0.9683
+       ATPS     4     6   0.296   0.613 0.604     0.990 0.9749
+       MP20     4    10   0.622   0.288 0.282     0.992 0.9889
+ Multilocus    NA    NA      NA      NA 0.385     0.719 0.5426
 
 pairwise Gst between lineages
            Cape Mainland Peninsula
@@ -43,7 +43,7 @@ Peninsula 0.346    0.246        NA
 multilocus Gst among lineages with 999 permutations: Gst = 0.385 , p = 0.001 
 multilocus Gst among peninsular sites: 0.428 
 
-Population Graph: 39 nodes, 71 edges, 4 components (sizes 25, 9, 3, 2), built in 0.05 s
+Population Graph: 39 nodes, 71 edges, 4 components (sizes 25, 9, 3, 2), built in 0.07 s
 mixed-lineage sites: 157, 163, 164, 166, 73, 75, 77, 98, Aqu, Const, ESan, Mat 
 component membership by majority lineage:
          Lineage
