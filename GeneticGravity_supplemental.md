@@ -28,7 +28,9 @@ Populations are centroids in multivariate genetic space. The $K\times K$ Euclide
 | Symbol                   | Description                                                  |
 |:------------------------:|--------------------------------------------------------------|
 |  $K$                     | Number of populations (strata)                               |
-|  $N$                     | Number of individuals per population                         |
+|  $N$                     | ==Census number of diploid individuals in a deme (simulations) or population== |
+|  ==$N_e$==               | ==Size parameter of the Wright–Fisher generator used for the design-matched nulls: the number of diploids whose $2N_e$ gene copies are drawn each generation. Used only for those nulls and for the island-model expression $F_{ST}\approx1/(4N_em+1)$== |
+|  ==$m$==                 | ==Per-generation migration rate; on the stepping stone, the fraction of a deme's individuals moving to a given neighbor. Migrants per deme per generation are $N\times m$, with census $N$== |
 |  $L$                     | Number of loci                                               |
 |  $D$                     | $K\times K$ matrix of inter-centroid Euclidean distances in genetic space  |
 |  $C$                     | Double-centered covariance matrix derived from $D$           |
@@ -51,7 +53,7 @@ Populations are centroids in multivariate genetic space. The $K\times K$ Euclide
 | $s_{i}$                  | Strength (weighted degree) of node $i$, $\sum_{j\in N(i)}e_{ij}$ |
 | $\gamma$                 | Bandwidth multiplier, $b_i=\gamma s_i/k_i$; $\tfrac{1}{2}$ degree-neutral, $1$ local mean |
 | Degree share             | $R^2$ of $\Delta_{i\rightarrow j}$ on $\Delta^{0}_{i\rightarrow j}$: the share of the index set by node degree |
-| $Nm$                     | `divMigrate`'s relative migration statistic (Alcalá et al., 2014; Sundqvist et al., 2016) |
+| $Nm$                     | `divMigrate`'s relative migration statistic (Alcalá et al., 2014; Sundqvist et al., 2016)==; an estimate from differentiation, not the product $N\times m$== |
 | $D_G$                    | Graph diameter: longest shortest-path distance between any two nodes in the Population Graph |
 
 ## S2. The model
@@ -117,7 +119,7 @@ In graph or geographic space, the surface is a Gaussian kernel-weighted (Nadaray
 
 ### S3.1 Simulation design
 
-The simulations are individual-based and follow Dyer (2007). Each replicate tracks $K=25$ demes of $N=100$ diploid individuals scored at $L=20$ independently segregating, codominant, biallelic loci, intended to mimic SNP data sets increasingly found in population and landscape genetic studies. Replicates start from random allele frequencies; generations are discrete, mating is random within demes, migrants are drawn each generation from the migration matrix, and there is no mutation, so only migration and drift act. Every replicate first runs a 2,000-generation *burn-in* of symmetric stepping-stone migration ($m_{i\rightarrow i+1}=m_{i\leftarrow i+1}=0.025$; pairs are ordered $(i,i{+}1)$ and the arrow gives forward or reverse flow). Graph summaries such as mean degree centrality ($\bar{C}_D$) and diameter ($D_G$) stabilize sooner than $\Phi_{ST}$ or isolation by distance ($\hat{M}$; Dyer, 2007). Both were checked for stability at the end of the *burn-in*, and $\bar{C}_D$ and $D_G$ are reported with $\Delta_{i\rightarrow j}$ and $S$ for comparison. Fifty replicates give 50 independent *burn-in* histories (lineages). Genotypes were saved every five generations, and each census was converted into a Population Graph (Dyer & Nason, 2004), from which the neighborhood weights, asymmetries, source–sink scores, edge density, diameter and mean cGD were recorded.
+The simulations are individual-based and follow Dyer (2007). Each replicate tracks $K=25$ demes of $N=100$ diploid individuals ==(census size)== scored at $L=20$ independently segregating, codominant, biallelic loci, intended to mimic SNP data sets increasingly found in population and landscape genetic studies. Replicates start from random allele frequencies; generations are discrete, mating is random within demes, migrants are drawn each generation from the migration matrix, and there is no mutation, so only migration and drift act. Every replicate first runs a 2,000-generation *burn-in* of symmetric stepping-stone migration ($m_{i\rightarrow i+1}=m_{i\leftarrow i+1}=0.025$; pairs are ordered $(i,i{+}1)$ and the arrow gives forward or reverse flow). Graph summaries such as mean degree centrality ($\bar{C}_D$) and diameter ($D_G$) stabilize sooner than $\Phi_{ST}$ or isolation by distance ($\hat{M}$; Dyer, 2007). Both were checked for stability at the end of the *burn-in*, and $\bar{C}_D$ and $D_G$ are reported with $\Delta_{i\rightarrow j}$ and $S$ for comparison. Fifty replicates give 50 independent *burn-in* histories (lineages). Genotypes were saved every five generations, and each census was converted into a Population Graph (Dyer & Nason, 2004), from which the neighborhood weights, asymmetries, source–sink scores, edge density, diameter and mean cGD were recorded.
 
 ### S3.2 Trend fitting for forward-phase metrics
 

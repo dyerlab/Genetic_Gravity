@@ -12,7 +12,7 @@ Please consider the enclosed Computer Note, "gstudio 1.16.1: Population Graphs, 
 
 The note meets the requirements for a Computer Note.  The package is open source (GPL ≥ 2), written entirely in R, and available at ~[https://github.com/dyerlab/gstudio](https://github.com/dyerlab/gstudio)~. This release is archived on Zenodo at ~[https://doi.org/10.5281/zenodo.24780545](https://doi.org/10.5281/zenodo.24780545)~.  The package contains full documentation, vignettes, and a full website (~[https://dyerlab.github.io/gstudio/](https://dyerlab.github.io/gstudio/)~).  The package includes several datasets to demonstrate the analyses. The script that produces every number, table and figure in the worked example is in the `computer_note/` folder of ~[https://github.com/dyerlab/Genetic_Gravity](https://github.com/dyerlab/Genetic_Gravity)~. 
 
-I would like to post this manuscript on the journal's preprint service. If the companion paper is useful in review, the bioRxiv version above is the text submitted to *Molecular Ecology*.  This manuscript has not been published and is not under consideration elsewhere. I am the sole author, the work received no specific funding, and I declare no conflict of interest.
+I would like to post this manuscript on the journal's preprint service.  This manuscript has not been published and is not under consideration elsewhere. I am the sole author, the work received no specific funding, and I declare no conflict of interest.
 
 Sincerely,
 
