@@ -2,8 +2,8 @@
 # Computer Note, formatted for submission to Molecular Ecology.
 #
 #   make            build all three PDFs in pdf/
-#   make manuscript pdf/Dyer_GeneticGravity.pdf
-#   make supplement pdf/Dyer_GeneticGravity_supplemental.pdf
+#   make manuscript pdf/GeneticGravity.pdf
+#   make supplement pdf/GeneticGravity_supplemental.pdf
 #   make note       pdf/gstudio_1.17.pdf (from computer_note/)
 #   make clean      remove built PDFs
 #
@@ -22,9 +22,8 @@
 # no line numbers, page numbers and a short header.
 #   pdf/me-supplement.tex   preamble
 #
-# Sources are GeneticGravity.md and GeneticGravity_supplemental.md; the
-# metadata files and the PDFs carry the Dyer_ prefix.  Every source is passed
-# through pdf/code-cells.pl, which turns code boxes exported from a word
+# Each source <name>.md has its metadata in <name>.meta.yml and builds
+# pdf/<name>.pdf.  Every source is passed through pdf/code-cells.pl, which turns code boxes exported from a word
 # processor (one-cell tables with vertical-tab line breaks, which XeLaTeX
 # rejects) into fenced R code blocks.
 #
@@ -54,10 +53,8 @@ SI_OPTS := $(COMMON_OPTS) -V fontsize=11pt -V linestretch=1.15 -H $(SI_PRE)
 PERL    ?= perl
 PREP    := $(OUTDIR)/code-cells.pl
 
-MS      := Dyer_GeneticGravity
-SI      := Dyer_GeneticGravity_supplemental
-MS_SRC  := GeneticGravity.md
-SI_SRC  := GeneticGravity_supplemental.md
+MS      := GeneticGravity
+SI      := GeneticGravity_supplemental
 NOTE    := gstudio_1.17
 NOTEDIR := computer_note
 
@@ -72,10 +69,10 @@ manuscript: $(OUTDIR)/$(MS).pdf
 supplement: $(OUTDIR)/$(SI).pdf
 note:       $(OUTDIR)/$(NOTE).pdf
 
-$(OUTDIR)/$(MS).pdf: $(MS_SRC) $(MS).meta.yml $(FILTER) $(PREP) $(MS_PRE) $(MEDIA)
+$(OUTDIR)/$(MS).pdf: $(MS).md $(MS).meta.yml $(FILTER) $(PREP) $(MS_PRE) $(MEDIA)
 	$(PERL) $(PREP) < $< | $(PANDOC) -f markdown --metadata-file=$(MS).meta.yml $(MS_OPTS) -o $@
 
-$(OUTDIR)/$(SI).pdf: $(SI_SRC) $(SI).meta.yml $(FILTER) $(PREP) $(SI_PRE) $(MEDIA)
+$(OUTDIR)/$(SI).pdf: $(SI).md $(SI).meta.yml $(FILTER) $(PREP) $(SI_PRE) $(MEDIA)
 	$(PERL) $(PREP) < $< | $(PANDOC) -f markdown --metadata-file=$(SI).meta.yml $(SI_OPTS) -o $@
 
 # Images in the note are relative to computer_note/.

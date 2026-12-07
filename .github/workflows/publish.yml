@@ -6,10 +6,11 @@ name: Build and deploy manuscript site
 #
 # Site layout (each page named after its source; <name>.meta.yml beside
 # each source supplies its metadata):
-#   Dyer_GeneticGravity.html, Dyer_GeneticGravity_supplemental.html, media/
+#   GeneticGravity.html, GeneticGravity_supplemental.html, media/
 #   computer_note/gstudio_1.17.html, computer_note/media/
-#   index.html -> redirect to Dyer_GeneticGravity.html (keeps the site
-#                 root and old links working)
+#   index.html -> redirect to GeneticGravity.html (keeps the site root
+#                 working); the earlier page names (Dyer_GeneticGravity*.html,
+#                 supplemental.html) redirect to the current pages
 # The template and CSS still come from manuscript-theme at the pinned ref.
 
 on:
@@ -93,8 +94,8 @@ jobs:
           if [ -d media ]; then cp -r media/. "$OUT/media/"; fi
           cp "$THEME/theme/"*.css "$OUT/media/"
 
-          MS=Dyer_GeneticGravity
-          SI=Dyer_GeneticGravity_supplemental
+          MS=GeneticGravity
+          SI=GeneticGravity_supplemental
           NOTE=computer_note/gstudio_1.17
 
           # Manuscript and supplement.
@@ -116,6 +117,8 @@ jobs:
           }
           redirect "$OUT/index.html"               "$MS.html"
           redirect "$OUT/supplemental.html"        "$SI.html"
+          redirect "$OUT/Dyer_$MS.html"            "$MS.html"
+          redirect "$OUT/Dyer_$SI.html"            "$SI.html"
           redirect "$OUT/computer_note/index.html" "gstudio_1.17.html"
 
           # Fail the build if a page is missing.

@@ -2,7 +2,7 @@
 
 **Rodney J. Dyer** · School of Life Sciences and Sustainability, Virginia Commonwealth University
 
-📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity.html)** · [bioRxiv preprint](https://doi.org/10.64898/2026.11.28.769910) · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/Dyer_GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.17.html)
+📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity.html)** · [bioRxiv preprint](https://doi.org/10.64898/2026.11.28.769910) · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.17.html)
 
 The site is rebuilt on every push to `main`.
 
@@ -60,7 +60,7 @@ plot(gravity_field(gravity))
 
 ## Building the PDFs
 
-`make` builds all three PDFs in `pdf/` with pandoc and XeLaTeX: [`pdf/Dyer_GeneticGravity.pdf`](pdf/Dyer_GeneticGravity.pdf) (`make manuscript`), [`pdf/Dyer_GeneticGravity_supplemental.pdf`](pdf/Dyer_GeneticGravity_supplemental.pdf) (`make supplement`) and the Computer Note [`pdf/gstudio_1.17.pdf`](pdf/gstudio_1.17.pdf) (`make note`). `make clean` removes them.
+`make` builds all three PDFs in `pdf/` with pandoc and XeLaTeX: [`pdf/GeneticGravity.pdf`](pdf/GeneticGravity.pdf) (`make manuscript`), [`pdf/GeneticGravity_supplemental.pdf`](pdf/GeneticGravity_supplemental.pdf) (`make supplement`) and the Computer Note [`pdf/gstudio_1.17.pdf`](pdf/gstudio_1.17.pdf) (`make note`). `make clean` removes them.
 
 ## Reproducing the analyses
 
