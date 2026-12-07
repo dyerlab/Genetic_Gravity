@@ -1,22 +1,66 @@
-gstudio 1.16.1 | ggplot2 4.0.4 | R version 4.6.0 (2026-04-24) 
+gstudio 1.17.0 | ggplot2 4.0.4 | R version 4.6.0 (2026-04-24) 
 
-A. Drift: 40 isolated demes of 50 diploids, 20 biallelic loci, 100 generations
-  Equal family sizes (selfing_rate = 0)    H_100/H_0 = 0.617; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 102.0
-  Wright-Fisher (selfing_rate = 1e-6)      H_100/H_0 = 0.355; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 48.6
+A. Drift: 40 isolated demes of 50 diploids, 20 biallelic loci, 100 generations, censuses every 10; 10 replicates per arm
+  Equal family sizes   data.frame H_100/H_0 = 0.597; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 97.7 (SE 1.5) against N = 50 and 2N - 1 = 99
+  Equal family sizes   matrix     H_100/H_0 = 0.601; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 98.6 (SE 1.3) against N = 50 and 2N - 1 = 99
+  Wright-Fisher        data.frame H_100/H_0 = 0.375; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 50.7 (SE 0.7) against N = 50 and 2N - 1 = 99
+  Wright-Fisher        matrix     H_100/H_0 = 0.376; expected 0.366 (Ne = N) or 0.603 (Ne = 2N - 1); implied Ne = 51.0 (SE 0.3) against N = 50 and 2N - 1 = 99
 
-B. Finite island: 20 demes of 50 diploids, 20 biallelic loci; 300 generations to equilibrium, then F_ST every 20 generations (10 samples)
-  Equal family sizes (selfing_rate = 0)    Nm = 0.5: F_ST = 0.343 (sd 0.014); expected 0.311 (Ne = N) or 0.186 (Ne = 2N - 1); implied Ne = 43.3
-  Equal family sizes (selfing_rate = 0)    Nm = 1.0: F_ST = 0.231 (sd 0.022); expected 0.184 (Ne = N) or 0.102 (Ne = 2N - 1); implied Ne = 37.5
-  Equal family sizes (selfing_rate = 0)    Nm = 2.0: F_ST = 0.134 (sd 0.013); expected 0.101 (Ne = N) or 0.054 (Ne = 2N - 1); implied Ne = 36.5
-  Equal family sizes (selfing_rate = 0)    Nm = 4.0: F_ST = 0.086 (sd 0.008); expected 0.053 (Ne = N) or 0.028 (Ne = 2N - 1); implied Ne = 30.1
-  Wright-Fisher (selfing_rate = 1e-6)      Nm = 0.5: F_ST = 0.431 (sd 0.021); expected 0.311 (Ne = N) or 0.186 (Ne = 2N - 1); implied Ne = 29.8
-  Wright-Fisher (selfing_rate = 1e-6)      Nm = 1.0: F_ST = 0.291 (sd 0.021); expected 0.184 (Ne = N) or 0.102 (Ne = 2N - 1); implied Ne = 27.5
-  Wright-Fisher (selfing_rate = 1e-6)      Nm = 2.0: F_ST = 0.193 (sd 0.007); expected 0.101 (Ne = N) or 0.054 (Ne = 2N - 1); implied Ne = 23.6
-  Wright-Fisher (selfing_rate = 1e-6)      Nm = 4.0: F_ST = 0.109 (sd 0.009); expected 0.053 (Ne = N) or 0.028 (Ne = 2N - 1); implied Ne = 22.9
+B. Finite island: 20 demes of 50 diploids, 20 biallelic loci; 300 generations to equilibrium, then F_ST every 20 generations (10 samples); 10 replicates per arm and Nm
+   Expectation: exact finite-island recursion with Ne = N (wright_fisher) or 2N - 1 (equal_family), averaged over the census generations.
+  Equal family sizes   individual data.frame Nm = 0.5: F_ST = 0.1988; exact 0.1886; ratio 1.054 (SE 0.014); realized m 0.0103 (SE 0.0009) against 0.0100
+  Equal family sizes   individual data.frame Nm = 1.0: F_ST = 0.1188; exact 0.1042; ratio 1.140 (SE 0.009); realized m 0.0193 (SE 0.0011) against 0.0200
+  Equal family sizes   individual data.frame Nm = 2.0: F_ST = 0.0693; exact 0.0554; ratio 1.250 (SE 0.012); realized m 0.0394 (SE 0.0016) against 0.0400
+  Equal family sizes   individual data.frame Nm = 4.0: F_ST = 0.0415; exact 0.0291; ratio 1.427 (SE 0.009); realized m 0.0755 (SE 0.0021) against 0.0800
+  Equal family sizes   individual matrix     Nm = 0.5: F_ST = 0.2041; exact 0.1886; ratio 1.082 (SE 0.011); realized m 0.0103 (SE 0.0009) against 0.0100
+  Equal family sizes   individual matrix     Nm = 1.0: F_ST = 0.1185; exact 0.1042; ratio 1.137 (SE 0.010); realized m 0.0209 (SE 0.0011) against 0.0200
+  Equal family sizes   individual matrix     Nm = 2.0: F_ST = 0.0688; exact 0.0554; ratio 1.242 (SE 0.007); realized m 0.0382 (SE 0.0014) against 0.0400
+  Equal family sizes   individual matrix     Nm = 4.0: F_ST = 0.0418; exact 0.0291; ratio 1.440 (SE 0.011); realized m 0.0798 (SE 0.0016) against 0.0800
+  Equal family sizes   parental   data.frame Nm = 0.5: F_ST = 0.2068; exact 0.1886; ratio 1.096 (SE 0.008); realized m 0.0091 (SE 0.0007) against 0.0100
+  Equal family sizes   parental   data.frame Nm = 1.0: F_ST = 0.1238; exact 0.1042; ratio 1.188 (SE 0.011); realized m 0.0190 (SE 0.0009) against 0.0200
+  Equal family sizes   parental   data.frame Nm = 2.0: F_ST = 0.0722; exact 0.0554; ratio 1.304 (SE 0.014); realized m 0.0386 (SE 0.0016) against 0.0400
+  Equal family sizes   parental   data.frame Nm = 4.0: F_ST = 0.0409; exact 0.0291; ratio 1.406 (SE 0.010); realized m 0.0794 (SE 0.0017) against 0.0800
+  Equal family sizes   parental   matrix     Nm = 0.5: F_ST = 0.2154; exact 0.1886; ratio 1.142 (SE 0.012); realized m 0.0094 (SE 0.0007) against 0.0100
+  Equal family sizes   parental   matrix     Nm = 1.0: F_ST = 0.1249; exact 0.1042; ratio 1.198 (SE 0.010); realized m 0.0190 (SE 0.0008) against 0.0200
+  Equal family sizes   parental   matrix     Nm = 2.0: F_ST = 0.0716; exact 0.0554; ratio 1.293 (SE 0.010); realized m 0.0381 (SE 0.0010) against 0.0400
+  Equal family sizes   parental   matrix     Nm = 4.0: F_ST = 0.0404; exact 0.0291; ratio 1.390 (SE 0.009); realized m 0.0836 (SE 0.0019) against 0.0800
+  Wright-Fisher        individual data.frame Nm = 0.5: F_ST = 0.3227; exact 0.3177; ratio 1.016 (SE 0.007); realized m 0.0099 (SE 0.0007) against 0.0100
+  Wright-Fisher        individual data.frame Nm = 1.0: F_ST = 0.1987; exact 0.1887; ratio 1.053 (SE 0.010); realized m 0.0215 (SE 0.0014) against 0.0200
+  Wright-Fisher        individual data.frame Nm = 2.0: F_ST = 0.1127; exact 0.1047; ratio 1.076 (SE 0.007); realized m 0.0371 (SE 0.0011) against 0.0400
+  Wright-Fisher        individual data.frame Nm = 4.0: F_ST = 0.0655; exact 0.0563; ratio 1.164 (SE 0.008); realized m 0.0777 (SE 0.0018) against 0.0800
+  Wright-Fisher        individual matrix     Nm = 0.5: F_ST = 0.3289; exact 0.3177; ratio 1.035 (SE 0.006); realized m 0.0095 (SE 0.0005) against 0.0100
+  Wright-Fisher        individual matrix     Nm = 1.0: F_ST = 0.1979; exact 0.1887; ratio 1.049 (SE 0.010); realized m 0.0197 (SE 0.0014) against 0.0200
+  Wright-Fisher        individual matrix     Nm = 2.0: F_ST = 0.1136; exact 0.1047; ratio 1.084 (SE 0.010); realized m 0.0369 (SE 0.0017) against 0.0400
+  Wright-Fisher        individual matrix     Nm = 4.0: F_ST = 0.0664; exact 0.0563; ratio 1.181 (SE 0.008); realized m 0.0768 (SE 0.0025) against 0.0800
+  Wright-Fisher        parental   data.frame Nm = 0.5: F_ST = 0.3197; exact 0.3177; ratio 1.006 (SE 0.011); realized m 0.0118 (SE 0.0005) against 0.0100
+  Wright-Fisher        parental   data.frame Nm = 1.0: F_ST = 0.1882; exact 0.1887; ratio 0.997 (SE 0.010); realized m 0.0206 (SE 0.0008) against 0.0200
+  Wright-Fisher        parental   data.frame Nm = 2.0: F_ST = 0.1029; exact 0.1047; ratio 0.982 (SE 0.010); realized m 0.0408 (SE 0.0012) against 0.0400
+  Wright-Fisher        parental   data.frame Nm = 4.0: F_ST = 0.0561; exact 0.0563; ratio 0.998 (SE 0.009); realized m 0.0808 (SE 0.0020) against 0.0800
+  Wright-Fisher        parental   matrix     Nm = 0.5: F_ST = 0.3159; exact 0.3177; ratio 0.994 (SE 0.011); realized m 0.0101 (SE 0.0006) against 0.0100
+  Wright-Fisher        parental   matrix     Nm = 1.0: F_ST = 0.1906; exact 0.1887; ratio 1.011 (SE 0.011); realized m 0.0191 (SE 0.0009) against 0.0200
+  Wright-Fisher        parental   matrix     Nm = 2.0: F_ST = 0.1045; exact 0.1047; ratio 0.998 (SE 0.008); realized m 0.0401 (SE 0.0016) against 0.0400
+  Wright-Fisher        parental   matrix     Nm = 4.0: F_ST = 0.0564; exact 0.0563; ratio 1.002 (SE 0.006); realized m 0.0810 (SE 0.0024) against 0.0800
 
-C. Speed: 25 demes of 100 diploids, 20 biallelic loci, 1-D stepping stone (m = 0.025), 50 generations
-  Equal family sizes (selfing_rate = 0)    0.062 s per generation (3.1 s for 50 generations)
-  Wright-Fisher (selfing_rate = 1e-6)      0.062 s per generation (3.1 s for 50 generations)
+  Mean F_ST ratio by arm (over Nm and replicates) and mean realized / nominal m:
+  Equal family sizes   individual data.frame ratio 1.218 (SE 0.023)  [> 5% from 1]; realized/nominal m 0.982
+  Equal family sizes   individual matrix     ratio 1.225 (SE 0.022)  [> 5% from 1]; realized/nominal m 1.007
+  Equal family sizes   parental   data.frame ratio 1.248 (SE 0.019)  [> 5% from 1]; realized/nominal m 0.953
+  Equal family sizes   parental   matrix     ratio 1.256 (SE 0.016)  [> 5% from 1]; realized/nominal m 0.972
+  Wright-Fisher        individual data.frame ratio 1.077 (SE 0.010)  [> 5% from 1]; realized/nominal m 0.992
+  Wright-Fisher        individual matrix     ratio 1.087 (SE 0.010)  [> 5% from 1]; realized/nominal m 0.953
+  Wright-Fisher        parental   data.frame ratio 0.996 (SE 0.005); realized/nominal m 1.060
+  Wright-Fisher        parental   matrix     ratio 1.001 (SE 0.004); realized/nominal m 0.996
+
+C. Speed: 25 demes of 100 diploids, 20 biallelic loci, wright_fisher, stepping stone m = 0.025 each way; median of 5 runs of 100 generations
+  Simulate one generation      data.frame individual 0.0758 s
+  Simulate one generation      data.frame parental   0.0710 s
+  Simulate one generation      matrix     individual 0.0018 s
+  Simulate one generation      matrix     parental   0.0018 s
+  Build one Population Graph   data.frame            0.5470 s
+  Build one Population Graph   matrix                0.0190 s
+  speed-up of the matrix engine, Build one Population Graph: 29x
+  speed-up of the matrix engine, Simulate one generation (individual): 42x
+  speed-up of the matrix engine, Simulate one generation (parental): 39x
 
 R version 4.6.0 (2026-04-24)
 Platform: aarch64-apple-darwin23
@@ -33,10 +77,11 @@ time zone: America/New_York
 tzcode source: internal
 
 attached base packages:
-[1] stats     graphics  grDevices utils     datasets  methods   base     
+[1] parallel  stats     graphics  grDevices utils     datasets  methods  
+[8] base     
 
 other attached packages:
-[1] ggplot2_4.0.4  tidyr_1.3.2    dplyr_1.2.1    gstudio_1.16.1
+[1] ggplot2_4.0.4  tidyr_1.3.2    dplyr_1.2.1    gstudio_1.17.0
 
 loaded via a namespace (and not attached):
  [1] gtable_0.3.6       compiler_4.6.0     tidyselect_1.2.1   Rcpp_1.1.2        

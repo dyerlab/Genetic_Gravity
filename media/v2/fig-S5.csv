@@ -1,0 +1,199 @@
+"group","setting","xpos","est","lo","hi","panel","scen","sample","core","n"
+"Burn-in","0.25",-2,0.0109090909090909,0.00545454545454545,0.0172727272727273,"a",NA,NA,NA,NA
+"Burn-in","0.35",-1.5,0.01,0.00454545454545455,0.0163636363636364,"a",NA,NA,NA,NA
+"Burn-in","0.50",-1,0.0190909090909091,0.0109090909090909,0.0281818181818182,"a",NA,NA,NA,NA
+"Burn-in","0.71",-0.5,0.0254545454545455,0.0145454545454545,0.0372727272727273,"a",NA,NA,NA,NA
+"Burn-in","1.00",0,0.0354545454545455,0.0227272727272727,0.0509090909090909,"a",NA,NA,NA,NA
+"Burn-in","1.41",0.5,0.0372727272727273,0.0245454545454545,0.0509090909090909,"a",NA,NA,NA,NA
+"Burn-in","2.00",1,0.0381818181818182,0.0263636363636364,0.0509090909090909,"a",NA,NA,NA,NA
+"Burn-in","NN",-2.6,0.05,0.0381818181818182,0.0627272727272727,"a",NA,NA,NA,NA
+"Burn-in","flat",1.6,0.0336363636363636,0.0236363636363636,0.0445454545454545,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.25",-2,0.0115,0.007,0.0165,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.35",-1.5,0.0155,0.0105,0.021,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.50",-1,0.0305,0.022,0.0395,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.71",-0.5,0.0505,0.0385,0.0635,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.00",0,0.0435,0.034,0.054,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.41",0.5,0.04,0.031,0.049,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","2.00",1,0.039,0.0305,0.0475,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","NN",-2.6,0.027,0.0205,0.0335,"a",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","flat",1.6,0.041,0.0325,0.05,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.25",-2,0.019,0.013,0.0255,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.35",-1.5,0.0165,0.011,0.023,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.50",-1,0.0345,0.025,0.044,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.71",-0.5,0.0475,0.0375,0.0585,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.00",0,0.049,0.0385,0.0605,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.41",0.5,0.0455,0.0365,0.055,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","2.00",1,0.0385,0.029,0.0485,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","NN",-2.6,0.034,0.026,0.0425,"a",NA,NA,NA,NA
+"Symmetric (m = 0.005)","flat",1.6,0.036,0.027,0.0455,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.25",-2,0.0095,0.0055,0.0135,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.35",-1.5,0.0195,0.013,0.0265,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.50",-1,0.0215,0.0155,0.028,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.71",-0.5,0.0385,0.029,0.0485,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.00",0,0.0485,0.0395,0.0575,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.41",0.5,0.047,0.0375,0.057,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","2.00",1,0.0435,0.0345,0.0525,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","NN",-2.6,0.0375,0.0295,0.046,"a",NA,NA,NA,NA
+"Symmetric (m = 0.025)","flat",1.6,0.0345,0.0265,0.0435,"a",NA,NA,NA,NA
+"Obstructed, plateau core","0.25",-2,0.29421768707483,0.25085175253264,0.338799323732754,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.35",-1.5,0.38265306122449,0.332214623629141,0.435295795124133,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.50",-1,0.562925170068027,0.505668661812375,0.621342930668583,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.71",-0.5,0.58843537414966,0.535134683178161,0.641914191419142,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","1.00",0,0.44047619047619,0.392294220665499,0.489130970757225,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","1.41",0.5,0.181972789115646,0.150197440598747,0.213501343597937,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","2.00",1,0.086734693877551,0.062156962992801,0.111531755774633,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","NN",-2.6,0.185374149659864,0.15435113173776,0.218691671199459,"b","Obstructed",NA,NA,NA
+"Obstructed, plateau core","flat",1.6,0.105442176870748,0.0752670967741935,0.139967116357504,"b","Obstructed",NA,NA,NA
+"Redistributed, plateau core","0.25",-2,0.230958230958231,0.183131681656202,0.281081703823639,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.35",-1.5,0.368550368550369,0.30424308967425,0.431635388739946,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.50",-1,0.552825552825553,0.491879350348028,0.614429313711815,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.71",-0.5,0.587223587223587,0.521443842361731,0.653543307086614,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","1.00",0,0.43980343980344,0.380487804878049,0.49894251626898,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","1.41",0.5,0.206388206388206,0.168316831683168,0.246153846153846,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","2.00",1,0.103194103194103,0.07242713892838,0.13488512188288,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","NN",-2.6,0.186732186732187,0.150462962962963,0.224940403422983,"b","Redistributed",NA,NA,NA
+"Redistributed, plateau core","flat",1.6,0.0638820638820639,0.0395778364116095,0.0924584854014598,"b","Redistributed",NA,NA,NA
+"Burn-in","0.25",-2,0.269080318053494,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","0.35",-1.5,0.195455224721139,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","0.50",-1,0.170938121276146,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","0.71",-0.5,0.491623495108239,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","1.00",0,0.772446207107445,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","1.41",0.5,0.919722836154843,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","2.00",1,0.972265410533544,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","NN",-2.6,0.22087936315742,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","0.25",-2,0.327379277497812,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","0.35",-1.5,0.296725100590926,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","0.50",-1,0.26648853942558,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","0.71",-0.5,0.299053768688017,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","1.00",0,0.352566505758293,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","1.41",0.5,0.622736179774374,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","2.00",1,0.851820430829202,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","NN",-2.6,0.293014471757598,NA,NA,"c",NA,NA,NA,NA
+"Obstructed, plateau core","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","0.25",-2,0.292234072436909,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","0.35",-1.5,0.243966916117944,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","0.50",-1,0.235331508101227,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","0.71",-0.5,0.300558519151904,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","1.00",0,0.432333245694901,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","1.41",0.5,0.676560647931114,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","2.00",1,0.861317734677679,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","NN",-2.6,0.259398493998667,NA,NA,"c",NA,NA,NA,NA
+"Redistributed, plateau core","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.25",-2,0.34008615365977,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.35",-1.5,0.270102795464029,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.50",-1,0.203792714773718,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.71",-0.5,0.444671384491545,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.00",0,0.776373735366428,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.41",0.5,0.927154615628525,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","2.00",1,0.977080259077674,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","NN",-2.6,0.269606303849999,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.25",-2,0.322860528119315,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.35",-1.5,0.260661563285928,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.50",-1,0.173139480257188,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.71",-0.5,0.407030167635532,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.00",0,0.746333024430742,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.41",0.5,0.918718471215753,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","2.00",1,0.972686034469361,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","NN",-2.6,0.260271942690813,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.005)","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.25",-2,0.270721717909047,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.35",-1.5,0.210331632108219,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.50",-1,0.164036584324723,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.71",-0.5,0.413549414927956,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.00",0,0.730318030550154,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.41",0.5,0.904846650250196,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","2.00",1,0.967600520875907,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","NN",-2.6,0.223015932642113,NA,NA,"c",NA,NA,NA,NA
+"Symmetric (m = 0.025)","flat",1.6,1,NA,NA,"c",NA,NA,NA,NA
+"Burn-in","0.25",-2,0.00727272727272727,0.00272727272727273,0.0127272727272727,"d",NA,NA,NA,NA
+"Burn-in","0.35",-1.5,0.0145454545454545,0.00727272727272727,0.0218181818181818,"d",NA,NA,NA,NA
+"Burn-in","0.50",-1,0.0272727272727273,0.0154545454545455,0.04,"d",NA,NA,NA,NA
+"Burn-in","0.71",-0.5,0.0272727272727273,0.0163636363636364,0.04,"d",NA,NA,NA,NA
+"Burn-in","1.00",0,0.0163636363636364,0.00818181818181818,0.0254545454545455,"d",NA,NA,NA,NA
+"Burn-in","1.41",0.5,0.00636363636363636,0.00181818181818182,0.0127272727272727,"d",NA,NA,NA,NA
+"Burn-in","2.00",1,0.00363636363636364,0.000909090909090909,0.00727272727272727,"d",NA,NA,NA,NA
+"Burn-in","NN",-2.6,0.166363636363636,0.141818181818182,0.190909090909091,"d",NA,NA,NA,NA
+"Burn-in","flat",1.6,0,0,0,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.25",-2,0.0995,0.074,0.127,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.35",-1.5,0.123,0.093,0.155,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.50",-1,0.15,0.1155,0.1865,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","0.71",-0.5,0.15,0.118,0.1845,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.00",0,0.1135,0.0874875,0.141,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","1.41",0.5,0.0885,0.07,0.1085,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","2.00",1,0.0505,0.0395,0.062,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","NN",-2.6,0.1825,0.1625,0.203,"d",NA,NA,NA,NA
+"Symmetric (m = 0.0025)","flat",1.6,0.0315,0.0225,0.042,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.25",-2,0.0565,0.036,0.08,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.35",-1.5,0.076,0.053,0.1025,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.50",-1,0.0945,0.07,0.123,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","0.71",-0.5,0.0885,0.0645,0.1165,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.00",0,0.0695,0.05,0.0935,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","1.41",0.5,0.0425,0.03,0.0565,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","2.00",1,0.0305,0.022,0.0395124999999998,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","NN",-2.6,0.181,0.1625,0.2,"d",NA,NA,NA,NA
+"Symmetric (m = 0.005)","flat",1.6,0.018,0.0125,0.0245,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.25",-2,0.0075,0.0025,0.015,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.35",-1.5,0.014,0.007,0.023,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.50",-1,0.027,0.016,0.04,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","0.71",-0.5,0.029,0.0175,0.043,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.00",0,0.025,0.015,0.036,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","1.41",0.5,0.0155,0.0095,0.0225,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","2.00",1,0.0115,0.0065,0.017,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","NN",-2.6,0.1475,0.1305,0.1645,"d",NA,NA,NA,NA
+"Symmetric (m = 0.025)","flat",1.6,0.0045,0.002,0.0075,"d",NA,NA,NA,NA
+"Obstructed, plateau core","0.25",-2,0.746598639455782,0.685816724489301,0.80698908252328,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.35",-1.5,0.804421768707483,0.752901205918037,0.855025144324616,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.50",-1,0.821428571428571,0.772725527161011,0.868853106466734,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","0.71",-0.5,0.819727891156463,0.772511221444871,0.866312524295305,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","1.00",0,0.664965986394558,0.599337610144944,0.731821282649934,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","1.41",0.5,0.45578231292517,0.39062368476431,0.522594524965711,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","2.00",1,0.25,0.196367803447011,0.307574011162339,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","NN",-2.6,0.348639455782313,0.306337235122446,0.39344262295082,"d","Obstructed",NA,NA,NA
+"Obstructed, plateau core","flat",1.6,0.0425170068027211,0.0210355987055016,0.0684479387567868,"d","Obstructed",NA,NA,NA
+"Redistributed, plateau core","0.25",-2,0.815724815724816,0.757574007978165,0.871392013498313,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.35",-1.5,0.84029484029484,0.785714285714286,0.891820580474934,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.50",-1,0.862407862407862,0.810621756636261,0.910412525748979,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","0.71",-0.5,0.852579852579853,0.804452755058115,0.897905759162304,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","1.00",0,0.742014742014742,0.683167760596284,0.800469911928995,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","1.41",0.5,0.471744471744472,0.403986428160368,0.539847266978047,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","2.00",1,0.233415233415233,0.179241762883695,0.29016960574021,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","NN",-2.6,0.373464373464373,0.322966507177034,0.424479166666667,"d","Redistributed",NA,NA,NA
+"Redistributed, plateau core","flat",1.6,0.0466830466830467,0.0235594394825993,0.0732265446224256,"d","Redistributed",NA,NA,NA
+NA,"0.25",-2,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"0.35",-1.5,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"0.50",-1,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"0.71",-0.5,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"1.00",0,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"1.41",0.5,1,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"2.00",1,0.927536231884058,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"NN",-2.6,0.971014492753623,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"flat",1.6,0.260869565217391,NA,NA,"e",NA,"Obstructed","plateau",69
+NA,"0.25",-2,0.810526315789474,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"0.35",-1.5,0.88421052631579,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"0.50",-1,0.936842105263158,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"0.71",-0.5,0.936842105263158,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"1.00",0,0.842105263157895,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"1.41",0.5,0.642105263157895,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"2.00",1,0.273684210526316,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"NN",-2.6,0.873684210526316,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"flat",1.6,0.0315789473684211,NA,NA,"e",NA,"Obstructed","decay",95
+NA,"0.25",-2,0.986842105263158,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"0.35",-1.5,0.986842105263158,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"0.50",-1,1,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"0.71",-0.5,1,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"1.00",0,1,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"1.41",0.5,1,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"2.00",1,0.960526315789474,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"NN",-2.6,0.986842105263158,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"flat",1.6,0.421052631578947,NA,NA,"e",NA,"Redistributed","plateau",76
+NA,"0.25",-2,0.24,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"0.35",-1.5,0.28,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"0.50",-1,0.36,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"0.71",-0.5,0.39,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"1.00",0,0.36,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"1.41",0.5,0.21,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"2.00",1,0.05,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"NN",-2.6,0.29,NA,NA,"e",NA,"Redistributed","decay",100
+NA,"flat",1.6,0,NA,NA,"e",NA,"Redistributed","decay",100

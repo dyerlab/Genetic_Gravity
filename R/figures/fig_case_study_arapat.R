@@ -15,9 +15,13 @@
 # and nodes coloured by component again (current gstudio); no component legend.
 # v7: Natural Earth 1:10m coastline (rnaturalearthhires), surface masked to each component's hull and
 # clipped to land (plot.gravity_field(mask = "hull", clip_to_base = TRUE)).
-# Three versions of the map panel: with the graph (-graph), the graph faded
-# (-faded: nodes, edges and arrows faded, labels at full strength) and the
-# surface alone (-surface).
+# v8: v7 '-graph' (map panel with the graph at full opacity), with the graph
+# panel's surface masked to a disc around each population (mask = "nodes")
+# rather than each component's hull.  This is the manuscript figure; it is now
+# the only figure the script draws, written as media/fig-case-study-arapat.png
+# (identical in content to media/fig-case-study-arapat-v8.png).
+#
+# Run from the repository root:  Rscript R/figures/fig_case_study_arapat.R
 
 library( tidyverse )
 library( gstudio )
@@ -25,13 +29,7 @@ library( igraph )
 library( patchwork )
 library( sf )
 
-FIG <- c( graph   = "media/fig-case-study-arapat-v7-graph.png",
-          faded   = "media/fig-case-study-arapat-v7-faded.png",
-          surface = "media/fig-case-study-arapat-v7-surface.png" )
-# Opacity of each part of the map panel's graph; labels are drawn here (ggrepel).
-graph_alpha <- list( graph   = c( nodes = 1,   edges = 1,    arrows = 1,    labels = 1 ),
-                     faded   = c( nodes = 0.5, edges = 0.35, arrows = 0.35, labels = 1 ),
-                     surface = c( nodes = 0,   edges = 0,    arrows = 0,    labels = 0 ) )
+FIG <- "media/fig-case-study-arapat.png"
 refuge_lat <- 27.5
 
 load( "data/case_study_arapat.rda" )
@@ -77,25 +75,20 @@ repel_labels <- function( p, alpha = 1 ) {
 }
 
 p_graph <- plot( field, layout = "kk", node_fill = "Component", node_labels = "none",
-                 subtitle_stats = FALSE ) |>
+                 subtitle_stats = FALSE, mask = "nodes" ) |>
   repel_labels() +
   scale_colour_manual( values = component_colours ) +
   labs( title = "A" ) +
   theme( legend.position = "none" )
-map_panel <- function( a ) {
+map_panel <- function() {
   p_map <- plot( field_map, base = baja, node_fill = "Component", node_labels = "none",
-                 subtitle_stats = FALSE, mask = "hull", clip_to_base = TRUE,
-                 graph_alpha = a[ c( "nodes", "edges", "arrows" ) ] )
-  if( a[[ "labels" ]] > 0 )
-    p_map <- repel_labels( p_map, alpha = a[[ "labels" ]] )
-  if( a[[ "nodes" ]] > 0 ) {
-    p_map <- p_map +
-      scale_colour_manual( values = component_colours, guide = "none" )
-    # Keep node sizes on the graph panel's scale (the map has fewer sites).
-    size_scale <- p_map$scales$get_scales( "size" )$clone()
-    size_scale$limits <- range( V( graph )$size )
-    p_map <- p_map + size_scale
-  }
+                 subtitle_stats = FALSE, mask = "hull", clip_to_base = TRUE ) |>
+    repel_labels() +
+    scale_colour_manual( values = component_colours, guide = "none" )
+  # Keep node sizes on the graph panel's scale (the map has fewer sites).
+  size_scale <- p_map$scales$get_scales( "size" )$clone()
+  size_scale$limits <- range( V( graph )$size )
+  p_map <- p_map + size_scale
   p_map +
     geom_hline( yintercept = refuge_lat, linetype = "dashed", colour = "grey20" ) +
     annotate( "text", x = -110.4, y = refuge_lat + 0.12, label = "refuge, 27.5°N",
@@ -103,8 +96,6 @@ map_panel <- function( a ) {
     labs( title = "B" )
 }
 
-for( v in names( FIG ) ) {
-  p <- p_graph + map_panel( graph_alpha[[ v ]] ) + plot_layout( widths = c(1, 1) )
-  ggsave( FIG[[ v ]], p, width = 13, height = 6.5, dpi = 200, bg = "white" )
-  cat( "Wrote", FIG[[ v ]], "\n" )
-}
+p <- p_graph + map_panel() + plot_layout( widths = c(1, 1) )
+ggsave( FIG, p, width = 13, height = 6.5, dpi = 200, bg = "white" )
+cat( "Wrote", FIG, "\n" )

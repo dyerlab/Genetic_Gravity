@@ -16,7 +16,7 @@ abstract: >-
   Manuscript sources, analysis scripts and cached results for "Genetic Gravity:
   Extracting the Direction of Gene Flow from Population Graphs", together with the
   gstudio Computer Note. Every figure and table is rebuilt from the cached results
-  with gstudio 1.16.0; the simulated genotypes behind them are archived separately.
+  with gstudio 1.17.0; the simulated genotypes behind them are regenerated from stored seeds.
 keywords:
   - population genetics
   - landscape genetics

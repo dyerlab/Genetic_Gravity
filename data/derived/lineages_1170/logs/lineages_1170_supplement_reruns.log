@@ -1,0 +1,63 @@
+=== 20:31:23 R/simulation/information_null_1170.R
+information null: 4800 graphs, 0.1 min
+=== 20:31:33 R/simulation/sampling_intensity_1170.R
+[20:37:22] census 400
+[20:38:06] census 450
+[20:38:51] census 500
+[20:39:35] census 550
+[20:40:18] census 600
+[20:40:47] census 650
+[20:41:22] census 700
+[20:41:56] census 750
+[20:42:31] census 800
+[20:43:06] census 850
+[20:43:40] census 900
+[20:44:15] census 950
+[20:44:46] census 1000
+[20:45:29] census 1050
+[20:46:13] census 1100
+[20:46:57] census 1150
+[20:47:39] census 1200
+[20:48:23] census 1250
+[20:49:03] census 1300
+[20:49:45] census 1350
+[20:50:28] census 1400
+[20:51:12] census 1450
+[20:51:55] census 1500
+[20:52:39] census 1550
+wrote sampling_intensity.rda: 234720 graphs, 1572 censuses, 0 errors, 21.3 min
+=== 20:52:56 R/case_study/araptus_design_calibration_1170.R
+Araptus central component: K = 14, n = 9,10,10,10,10,10,10,8,10,5,7,10,8,9, L = 8; observed Delta R^2 = 0.1963
+wrote data/derived/lineages_1170/araptus_design_calibration.rda: 7860 graphs in 2.4 min
+=== 20:55:22 R/analysis/popgraph_null_validation_1170.R
+wrote data/derived/lineages_1170/popgraph_null_validation.rda in 1.2 min
+=== 20:56:36 R/simulation/bandwidth_sweep_1170.R
+[21:15:23] lineage 76 ok
+[21:15:26] lineage 78 ok
+[21:18:02] lineage 79 ok
+[21:18:07] lineage 80 ok
+[21:18:12] lineage 81 ok
+[21:18:12] lineage 84 ok
+[21:18:16] lineage 82 ok
+[21:18:19] lineage 83 ok
+[21:18:20] lineage 87 ok
+[21:18:22] lineage 86 ok
+[21:18:23] lineage 85 ok
+[21:18:29] lineage 88 ok
+[21:18:30] lineage 90 ok
+[21:18:30] lineage 91 ok
+[21:18:30] lineage 89 ok
+[21:20:41] lineage 92 ok
+[21:20:41] lineage 94 ok
+[21:20:42] lineage 95 ok
+[21:20:44] lineage 96 ok
+[21:20:49] lineage 93 ok
+[21:20:50] lineage 97 ok
+[21:20:58] lineage 98 ok
+[21:21:01] lineage 99 ok
+[21:21:02] lineage 100 ok
+wrote bandwidth_sweep.rda: 187386 rows, 24.4 min
+=== 21:21:03 R/simulation/permutation_nulls_1170.R
+rewiring: 3886 rows, 52.1 min
+label: 47706 rows, 61.9 min
+=== 23:15:04 all done

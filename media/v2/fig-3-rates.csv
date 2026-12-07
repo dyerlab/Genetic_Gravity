@@ -1,0 +1,121 @@
+"scenario","gb","series","est","lo","hi","n","na"
+"Obstructed",2050,"Source–sink test, p < 0.05",0.0175,0.005,0.03,400,0
+"Obstructed",2050,"r(S,x) < 0 (sources upstream)",0.61,0.545,0.675,400,0
+"Redistributed",2050,"Source–sink test, p < 0.05",0.0225,0.0075,0.04,400,0
+"Redistributed",2050,"r(S,x) < 0 (sources upstream)",0.7325,0.6775,0.785,400,0
+"Symmetric (m = 0.025)",2050,"Source–sink test, p < 0.05",0.0175,0.005,0.03,400,0
+"Symmetric (m = 0.025)",2050,"r(S,x) < 0 (sources upstream)",0.5225,0.46,0.585,400,0
+"Obstructed",2150,"Source–sink test, p < 0.05",0.0275,0.0125,0.045,400,0
+"Obstructed",2150,"r(S,x) < 0 (sources upstream)",0.7525,0.6975,0.8075,400,0
+"Redistributed",2150,"Source–sink test, p < 0.05",0.0575,0.0325,0.085,400,0
+"Redistributed",2150,"r(S,x) < 0 (sources upstream)",0.8825,0.8475,0.915,400,0
+"Symmetric (m = 0.025)",2150,"Source–sink test, p < 0.05",0.015,0.0025,0.03,400,0
+"Symmetric (m = 0.025)",2150,"r(S,x) < 0 (sources upstream)",0.545,0.4775,0.61,400,0
+"Obstructed",2250,"Source–sink test, p < 0.05",0.05,0.03,0.0725,400,0
+"Obstructed",2250,"r(S,x) < 0 (sources upstream)",0.83,0.775,0.88,400,0
+"Redistributed",2250,"Source–sink test, p < 0.05",0.1175,0.085,0.1525,400,0
+"Redistributed",2250,"r(S,x) < 0 (sources upstream)",0.94,0.9075,0.97,400,0
+"Symmetric (m = 0.025)",2250,"Source–sink test, p < 0.05",0.02,0.0075,0.035,400,0
+"Symmetric (m = 0.025)",2250,"r(S,x) < 0 (sources upstream)",0.5125,0.4475,0.58,400,0
+"Obstructed",2350,"Source–sink test, p < 0.05",0.1,0.0675,0.135,400,0
+"Obstructed",2350,"r(S,x) < 0 (sources upstream)",0.8825,0.835,0.925,400,0
+"Redistributed",2350,"Source–sink test, p < 0.05",0.205,0.1575,0.255,400,0
+"Redistributed",2350,"r(S,x) < 0 (sources upstream)",0.97,0.9475,0.9875,400,0
+"Symmetric (m = 0.025)",2350,"Source–sink test, p < 0.05",0.01,0.0025,0.02,400,0
+"Symmetric (m = 0.025)",2350,"r(S,x) < 0 (sources upstream)",0.48,0.41,0.5525,400,0
+"Obstructed",2450,"Source–sink test, p < 0.05",0.1775,0.13,0.2275,400,0
+"Obstructed",2450,"r(S,x) < 0 (sources upstream)",0.955,0.93,0.9775,400,0
+"Redistributed",2450,"Source–sink test, p < 0.05",0.375,0.3125,0.4425,400,0
+"Redistributed",2450,"r(S,x) < 0 (sources upstream)",0.99,0.9775,1,400,0
+"Symmetric (m = 0.025)",2450,"Source–sink test, p < 0.05",0.01,0.0025,0.02,400,0
+"Symmetric (m = 0.025)",2450,"r(S,x) < 0 (sources upstream)",0.5125,0.445,0.5775,400,0
+"Obstructed",2550,"Source–sink test, p < 0.05",0.175,0.13,0.2225,400,0
+"Obstructed",2550,"r(S,x) < 0 (sources upstream)",0.9775,0.96,0.9925,400,0
+"Redistributed",2550,"Source–sink test, p < 0.05",0.45,0.3899375,0.5125,400,0
+"Redistributed",2550,"r(S,x) < 0 (sources upstream)",0.99,0.9775,1,400,0
+"Symmetric (m = 0.025)",2550,"Source–sink test, p < 0.05",0.0225,0.01,0.0375,400,0
+"Symmetric (m = 0.025)",2550,"r(S,x) < 0 (sources upstream)",0.5575,0.495,0.62,400,0
+"Obstructed",2650,"Source–sink test, p < 0.05",0.2175,0.1675,0.2725,400,0
+"Obstructed",2650,"r(S,x) < 0 (sources upstream)",0.9775,0.96,0.9925,400,0
+"Redistributed",2650,"Source–sink test, p < 0.05",0.5675,0.505,0.6325,400,0
+"Redistributed",2650,"r(S,x) < 0 (sources upstream)",0.9825,0.9625,0.9975,400,0
+"Symmetric (m = 0.025)",2650,"Source–sink test, p < 0.05",0.0225,0.0075,0.04,400,0
+"Symmetric (m = 0.025)",2650,"r(S,x) < 0 (sources upstream)",0.5575,0.4975,0.6175,400,0
+"Obstructed",2750,"Source–sink test, p < 0.05",0.3125,0.2525,0.375,400,0
+"Obstructed",2750,"r(S,x) < 0 (sources upstream)",0.9875,0.975,0.9975,400,0
+"Redistributed",2750,"Source–sink test, p < 0.05",0.545,0.48,0.61,400,0
+"Redistributed",2750,"r(S,x) < 0 (sources upstream)",0.9625,0.9325,0.9875,400,0
+"Symmetric (m = 0.025)",2750,"Source–sink test, p < 0.05",0.0275,0.0125,0.045,400,0
+"Symmetric (m = 0.025)",2750,"r(S,x) < 0 (sources upstream)",0.56,0.4975,0.6225,400,0
+"Obstructed",2850,"Source–sink test, p < 0.05",0.3875,0.33,0.4475,400,0
+"Obstructed",2850,"r(S,x) < 0 (sources upstream)",0.995,0.9875,1,400,0
+"Redistributed",2850,"Source–sink test, p < 0.05",0.52,0.46,0.5775,400,0
+"Redistributed",2850,"r(S,x) < 0 (sources upstream)",0.965,0.9425,0.985,400,0
+"Symmetric (m = 0.025)",2850,"Source–sink test, p < 0.05",0.0325,0.0175,0.05,400,0
+"Symmetric (m = 0.025)",2850,"r(S,x) < 0 (sources upstream)",0.52,0.455,0.5825,400,0
+"Obstructed",2950,"Source–sink test, p < 0.05",0.4825,0.42,0.545,400,0
+"Obstructed",2950,"r(S,x) < 0 (sources upstream)",0.995,0.9875,1,400,0
+"Redistributed",2950,"Source–sink test, p < 0.05",0.375,0.3125,0.4375,400,0
+"Redistributed",2950,"r(S,x) < 0 (sources upstream)",0.8825,0.8325,0.9275,400,0
+"Symmetric (m = 0.025)",2950,"Source–sink test, p < 0.05",0.035,0.02,0.0525,400,0
+"Symmetric (m = 0.025)",2950,"r(S,x) < 0 (sources upstream)",0.535,0.4675,0.6025,400,0
+"Obstructed",3050,"Source–sink test, p < 0.05",0.475,0.415,0.535,400,0
+"Obstructed",3050,"r(S,x) < 0 (sources upstream)",0.985,0.97,0.9975,400,0
+"Redistributed",3050,"Source–sink test, p < 0.05",0.3475,0.29,0.405,400,0
+"Redistributed",3050,"r(S,x) < 0 (sources upstream)",0.8575,0.81,0.9025,400,0
+"Symmetric (m = 0.025)",3050,"Source–sink test, p < 0.05",0.0225,0.01,0.0375,400,0
+"Symmetric (m = 0.025)",3050,"r(S,x) < 0 (sources upstream)",0.52,0.455,0.585,400,0
+"Obstructed",3150,"Source–sink test, p < 0.05",0.545,0.485,0.605,400,0
+"Obstructed",3150,"r(S,x) < 0 (sources upstream)",0.975,0.9525,0.9925,400,0
+"Redistributed",3150,"Source–sink test, p < 0.05",0.225,0.1725,0.28,400,0
+"Redistributed",3150,"r(S,x) < 0 (sources upstream)",0.765,0.7025,0.825,400,0
+"Symmetric (m = 0.025)",3150,"Source–sink test, p < 0.05",0.045,0.025,0.065,400,0
+"Symmetric (m = 0.025)",3150,"r(S,x) < 0 (sources upstream)",0.495,0.43,0.56,400,0
+"Obstructed",3250,"Source–sink test, p < 0.05",0.5525,0.495,0.61,400,0
+"Obstructed",3250,"r(S,x) < 0 (sources upstream)",0.965,0.935,0.9875,400,0
+"Redistributed",3250,"Source–sink test, p < 0.05",0.148241206030151,0.105527638190955,0.1925,398,1
+"Redistributed",3250,"r(S,x) < 0 (sources upstream)",0.663316582914573,0.5975,0.727272727272727,398,1
+"Symmetric (m = 0.025)",3250,"Source–sink test, p < 0.05",0.035,0.0175,0.055,400,0
+"Symmetric (m = 0.025)",3250,"r(S,x) < 0 (sources upstream)",0.5325,0.4625,0.6025,400,0
+"Obstructed",3350,"Source–sink test, p < 0.05",0.54,0.4775,0.6025,400,0
+"Obstructed",3350,"r(S,x) < 0 (sources upstream)",0.96,0.93,0.985,400,0
+"Redistributed",3350,"Source–sink test, p < 0.05",0.11340206185567,0.0757180156657963,0.153645833333333,388,4
+"Redistributed",3350,"r(S,x) < 0 (sources upstream)",0.518041237113402,0.453164556962025,0.581456766917293,388,4
+"Symmetric (m = 0.025)",3350,"Source–sink test, p < 0.05",0.015,0.005,0.0275,400,0
+"Symmetric (m = 0.025)",3350,"r(S,x) < 0 (sources upstream)",0.515,0.45,0.58,400,0
+"Obstructed",3450,"Source–sink test, p < 0.05",0.5475,0.485,0.61,400,0
+"Obstructed",3450,"r(S,x) < 0 (sources upstream)",0.9425,0.91,0.97,400,0
+"Redistributed",3450,"Source–sink test, p < 0.05",0.101876675603217,0.0687810493154005,0.138123792840138,373,4
+"Redistributed",3450,"r(S,x) < 0 (sources upstream)",0.458445040214477,0.394664864864865,0.523288381006459,373,4
+"Symmetric (m = 0.025)",3450,"Source–sink test, p < 0.05",0.0175,0.005,0.03,400,0
+"Symmetric (m = 0.025)",3450,"r(S,x) < 0 (sources upstream)",0.525,0.46,0.59,400,0
+"Obstructed",3550,"Source–sink test, p < 0.05",0.5075,0.445,0.5725,400,0
+"Obstructed",3550,"r(S,x) < 0 (sources upstream)",0.9225,0.88,0.9575,400,0
+"Redistributed",3550,"Source–sink test, p < 0.05",0.079646017699115,0.0458715596330275,0.117647058823529,339,9
+"Redistributed",3550,"r(S,x) < 0 (sources upstream)",0.348082595870207,0.282484247545548,0.412652896906184,339,9
+"Symmetric (m = 0.025)",3550,"Source–sink test, p < 0.05",0.025,0.01,0.045,400,0
+"Symmetric (m = 0.025)",3550,"r(S,x) < 0 (sources upstream)",0.4925,0.425,0.56,400,0
+"Obstructed",3650,"Source–sink test, p < 0.05",0.4,0.34,0.46,400,0
+"Obstructed",3650,"r(S,x) < 0 (sources upstream)",0.9075,0.87,0.94,400,0
+"Redistributed",3650,"Source–sink test, p < 0.05",0.0749185667752443,0.0437950060212834,0.110726933884489,307,9
+"Redistributed",3650,"r(S,x) < 0 (sources upstream)",0.322475570032573,0.255450035945363,0.391304347826087,307,9
+"Symmetric (m = 0.025)",3650,"Source–sink test, p < 0.05",0.0175,0.0075,0.03,400,0
+"Symmetric (m = 0.025)",3650,"r(S,x) < 0 (sources upstream)",0.475,0.415,0.5375,400,0
+"Obstructed",3750,"Source–sink test, p < 0.05",0.385,0.32,0.45,400,0
+"Obstructed",3750,"r(S,x) < 0 (sources upstream)",0.8825,0.8375,0.9225,400,0
+"Redistributed",3750,"Source–sink test, p < 0.05",0.0760456273764259,0.0428015564202335,0.114288740920097,263,10
+"Redistributed",3750,"r(S,x) < 0 (sources upstream)",0.304182509505703,0.233962264150943,0.376924603174603,263,10
+"Symmetric (m = 0.025)",3750,"Source–sink test, p < 0.05",0.02,0.0075,0.035,400,0
+"Symmetric (m = 0.025)",3750,"r(S,x) < 0 (sources upstream)",0.5,0.4325,0.5675,400,0
+"Obstructed",3850,"Source–sink test, p < 0.05",0.3025,0.235,0.37,400,0
+"Obstructed",3850,"r(S,x) < 0 (sources upstream)",0.81,0.7525,0.865,400,0
+"Redistributed",3850,"Source–sink test, p < 0.05",0.0171673819742489,0.00396786184829663,0.0350194552529183,233,7
+"Redistributed",3850,"r(S,x) < 0 (sources upstream)",0.266094420600858,0.203980099502488,0.331914893617021,233,7
+"Symmetric (m = 0.025)",3850,"Source–sink test, p < 0.05",0.035,0.0175,0.055,400,0
+"Symmetric (m = 0.025)",3850,"r(S,x) < 0 (sources upstream)",0.555,0.485,0.625,400,0
+"Obstructed",3950,"Source–sink test, p < 0.05",0.2575,0.2025,0.315,400,0
+"Obstructed",3950,"r(S,x) < 0 (sources upstream)",0.7375,0.68,0.792562499999999,400,0
+"Redistributed",3950,"Source–sink test, p < 0.05",0.0101522842639594,0,0.0260442197712418,197,10
+"Redistributed",3950,"r(S,x) < 0 (sources upstream)",0.218274111675127,0.163791843113531,0.27319587628866,197,10
+"Symmetric (m = 0.025)",3950,"Source–sink test, p < 0.05",0.0225,0.01,0.0375,400,0
+"Symmetric (m = 0.025)",3950,"r(S,x) < 0 (sources upstream)",0.5275,0.4625,0.595,400,0

@@ -7,7 +7,7 @@ name: Build and deploy manuscript site
 # Site layout (each page named after its source; <name>.meta.yml beside
 # each source supplies its metadata):
 #   Dyer_GeneticGravity.html, Dyer_GeneticGravity_supplemental.html, media/
-#   computer_note/gstudio_1.16.html, computer_note/media/
+#   computer_note/gstudio_1.17.html, computer_note/media/
 #   index.html -> redirect to Dyer_GeneticGravity.html (keeps the site
 #                 root and old links working)
 # The template and CSS still come from manuscript-theme at the pinned ref.
@@ -95,7 +95,7 @@ jobs:
 
           MS=Dyer_GeneticGravity
           SI=Dyer_GeneticGravity_supplemental
-          NOTE=computer_note/gstudio_1.16
+          NOTE=computer_note/gstudio_1.17
 
           # Manuscript and supplement.
           render "$MS.md" "$OUT/$MS.html" ""
@@ -116,7 +116,7 @@ jobs:
           }
           redirect "$OUT/index.html"               "$MS.html"
           redirect "$OUT/supplemental.html"        "$SI.html"
-          redirect "$OUT/computer_note/index.html" "gstudio_1.16.html"
+          redirect "$OUT/computer_note/index.html" "gstudio_1.17.html"
 
           # Fail the build if a page is missing.
           for f in "$MS.html" "$SI.html" "$NOTE.html"; do
