@@ -1,0 +1,1680 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.57436, 27.90509]
+    },
+    "properties": {
+     "name": "101",
+     "size": 10.9490045955937,
+     "Lineage": "Mainland"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-109.12633, 26.38014]
+    },
+    "properties": {
+     "name": "102",
+     "size": 9.6814501454861,
+     "Lineage": "Mainland"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.66552, 27.18232]
+    },
+    "properties": {
+     "name": "12",
+     "size": 12.3260340244982,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.46236, 24.13389]
+    },
+    "properties": {
+     "name": "153",
+     "size": 5,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-109.989, 24.0438]
+    },
+    "properties": {
+     "name": "156",
+     "size": 15.773952133215,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.096, 24.0195]
+    },
+    "properties": {
+     "name": "157",
+     "size": 9.1248898147313,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.31609, 27.52944]
+    },
+    "properties": {
+     "name": "159",
+     "size": 9.24628269169598,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.52959, 27.40498]
+    },
+    "properties": {
+     "name": "160",
+     "size": 13.304878114408,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.986, 27.0367]
+    },
+    "properties": {
+     "name": "161",
+     "size": 7.79266120077634,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.408, 27.2028]
+    },
+    "properties": {
+     "name": "162",
+     "size": 13.6130742119043,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.951, 24.2115]
+    },
+    "properties": {
+     "name": "163",
+     "size": 7.22574979122061,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.5441, 24.74642]
+    },
+    "properties": {
+     "name": "164",
+     "size": 8.50475107418203,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.40948, 26.24905]
+    },
+    "properties": {
+     "name": "165",
+     "size": 8.72623273027708,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.08062, 25.91409]
+    },
+    "properties": {
+     "name": "166",
+     "size": 9.93759174921716,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.21563, 25.55757]
+    },
+    "properties": {
+     "name": "168",
+     "size": 7.38729491413727,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.37833, 26.20876]
+    },
+    "properties": {
+     "name": "169",
+     "size": 6.31310815833131,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.18263, 28.22308]
+    },
+    "properties": {
+     "name": "171",
+     "size": 6.5430694612574,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.86985, 28.40846]
+    },
+    "properties": {
+     "name": "173",
+     "size": 9.10239582312499,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.48973, 28.72796]
+    },
+    "properties": {
+     "name": "175",
+     "size": 6.32305924218924,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.99141, 28.66056]
+    },
+    "properties": {
+     "name": "177",
+     "size": 6.81042761896269,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-109.327, 26.63783]
+    },
+    "properties": {
+     "name": "32",
+     "size": 8.68353222841994,
+     "Lineage": "Mainland"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.27252, 24.21441]
+    },
+    "properties": {
+     "name": "48",
+     "size": 8.24885884064512,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.60056, 25.34819]
+    },
+    "properties": {
+     "name": "51",
+     "size": 12.8358470535089,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.35475, 26.0155]
+    },
+    "properties": {
+     "name": "58",
+     "size": 5.27092245836431,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.32638, 25.60521]
+    },
+    "properties": {
+     "name": "64",
+     "size": 6.56370519542057,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-109.85071, 24.00789]
+    },
+    "properties": {
+     "name": "73",
+     "size": 7.10527775393008,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.74599, 24.58843]
+    },
+    "properties": {
+     "name": "75",
+     "size": 10.970792357213,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.69175, 24.87611]
+    },
+    "properties": {
+     "name": "77",
+     "size": 6.73709195620796,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.66787, 28.96651]
+    },
+    "properties": {
+     "name": "84",
+     "size": 12.9735260593506,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-114.29353, 29.32541]
+    },
+    "properties": {
+     "name": "88",
+     "size": 7.08939629053168,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.39991, 28.03661]
+    },
+    "properties": {
+     "name": "89",
+     "size": 10.9184471869574,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-113.94486, 29.01457]
+    },
+    "properties": {
+     "name": "9",
+     "size": 7.32844226695142,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.04613, 26.94589]
+    },
+    "properties": {
+     "name": "93",
+     "size": 7.77340539043297,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-109.64869, 23.0757]
+    },
+    "properties": {
+     "name": "98",
+     "size": 8.84132371819749,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.10429, 23.2855]
+    },
+    "properties": {
+     "name": "Aqu",
+     "size": 13.2675676109436,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-111.675, 25.0247]
+    },
+    "properties": {
+     "name": "Const",
+     "size": 12.1937472191309,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.36857, 24.45879]
+    },
+    "properties": {
+     "name": "ESan",
+     "size": 8.14010246388221,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-110.1091, 23.08984]
+    },
+    "properties": {
+     "name": "Mat",
+     "size": 12.5451639866387,
+     "Lineage": "Cape"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "Point",
+     "coordinates": [-112.964, 27.3632]
+    },
+    "properties": {
+     "name": "SFr",
+     "size": 5.95123204751839,
+     "Lineage": "Peninsula"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.57436, 27.90509], [-109.12633, 26.38014]]
+    },
+    "properties": {
+     "from": "101",
+     "to": "102",
+     "weight": 8.45324671861478,
+     "support": 0.98998998998999,
+     "contortion": -0.090208594972765,
+     "contortion_low": -0.591509735412476,
+     "contortion_high": 0.478975200520373,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.57436, 27.90509], [-109.327, 26.63783]]
+    },
+    "properties": {
+     "from": "101",
+     "to": "32",
+     "weight": 11.3392934536415,
+     "support": 0.970970970970971,
+     "contortion": 0.373832006228263,
+     "contortion_low": -0.157196711446565,
+     "contortion_high": 1.24537890711908,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.12633, 26.38014], [-109.327, 26.63783]]
+    },
+    "properties": {
+     "from": "102",
+     "to": "32",
+     "weight": 12.362907286415,
+     "support": 0.973973973973974,
+     "contortion": 2.13938190729304,
+     "contortion_low": 1.63036542965244,
+     "contortion_high": 2.89638516574014,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.66552, 27.18232], [-112.986, 27.0367]]
+    },
+    "properties": {
+     "from": "12",
+     "to": "161",
+     "weight": 2.90432059242197,
+     "support": 0.701701701701702,
+     "contortion": 0.671326965493364,
+     "contortion_low": 0.0402526742213684,
+     "contortion_high": 1.52468423044139,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.66552, 27.18232], [-112.40948, 26.24905]]
+    },
+    "properties": {
+     "from": "12",
+     "to": "165",
+     "weight": 3.53104375426366,
+     "support": 0.39039039039039,
+     "contortion": -0.231910572168332,
+     "contortion_low": -0.854651978995124,
+     "contortion_high": 0.623853120503451,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.66552, 27.18232], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "12",
+     "to": "93",
+     "weight": 2.95907651440433,
+     "support": 0.541541541541542,
+     "contortion": 0.0621271997661103,
+     "contortion_low": -0.609491800636459,
+     "contortion_high": 1.0064160919021,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.46236, 24.13389], [-112.40948, 26.24905]]
+    },
+    "properties": {
+     "from": "153",
+     "to": "165",
+     "weight": 4.01936959972293,
+     "support": 0.369369369369369,
+     "contortion": -1.15488286840898,
+     "contortion_low": -1.72706166957077,
+     "contortion_high": -0.379883648990415,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.46236, 24.13389], [-111.35475, 26.0155]]
+    },
+    "properties": {
+     "from": "153",
+     "to": "58",
+     "weight": 1.22917316036238,
+     "support": 1,
+     "contortion": -2.04385401773546,
+     "contortion_low": -2.52020028048498,
+     "contortion_high": -1.55912354040376,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.989, 24.0438], [-110.096, 24.0195]]
+    },
+    "properties": {
+     "from": "156",
+     "to": "157",
+     "weight": 4.03245913683025,
+     "support": 0.852852852852853,
+     "contortion": 2.15656851253186,
+     "contortion_low": 1.22504173122136,
+     "contortion_high": 2.95949400161278,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.989, 24.0438], [-110.27252, 24.21441]]
+    },
+    "properties": {
+     "from": "156",
+     "to": "48",
+     "weight": 5.12419089808696,
+     "support": 0.813813813813814,
+     "contortion": 1.27196765345554,
+     "contortion_low": 0.205038491103129,
+     "contortion_high": 1.90294507135044,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.989, 24.0438], [-109.85071, 24.00789]]
+    },
+    "properties": {
+     "from": "156",
+     "to": "73",
+     "weight": 5.02121609605313,
+     "support": 0.498498498498498,
+     "contortion": 2.11042804715798,
+     "contortion_low": 1.38853947999351,
+     "contortion_high": 2.83473141143343,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.989, 24.0438], [-110.74599, 24.58843]]
+    },
+    "properties": {
+     "from": "156",
+     "to": "75",
+     "weight": 5.78348393054996,
+     "support": 0.517517517517518,
+     "contortion": 0.350669934290831,
+     "contortion_low": -0.327563743278846,
+     "contortion_high": 1.03361542279785,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.096, 24.0195], [-110.27252, 24.21441]]
+    },
+    "properties": {
+     "from": "157",
+     "to": "48",
+     "weight": 4.35040106460888,
+     "support": 0.763763763763764,
+     "contortion": 1.31171268012557,
+     "contortion_low": 0.56417726060419,
+     "contortion_high": 1.82592315881302,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.096, 24.0195], [-110.10429, 23.2855]]
+    },
+    "properties": {
+     "from": "157",
+     "to": "Aqu",
+     "weight": 4.73488748210722,
+     "support": 0.487487487487487,
+     "contortion": 0.330744935310267,
+     "contortion_low": -0.321658207318289,
+     "contortion_high": 1.03915619620609,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.096, 24.0195], [-110.36857, 24.45879]]
+    },
+    "properties": {
+     "from": "157",
+     "to": "ESan",
+     "weight": 3.76005223133308,
+     "support": 0.646646646646647,
+     "contortion": 0.474768445257994,
+     "contortion_low": -0.18532267111906,
+     "contortion_high": 1.23382542126805,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.31609, 27.52944], [-113.18263, 28.22308]]
+    },
+    "properties": {
+     "from": "159",
+     "to": "171",
+     "weight": 2.84376688249322,
+     "support": 0.95995995995996,
+     "contortion": -0.136731827415267,
+     "contortion_low": -0.719453222203534,
+     "contortion_high": 0.354405988522678,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.31609, 27.52944], [-112.86985, 28.40846]]
+    },
+    "properties": {
+     "from": "159",
+     "to": "173",
+     "weight": 2.89614187678504,
+     "support": 0.965965965965966,
+     "contortion": -0.432665039256946,
+     "contortion_low": -0.986771240144127,
+     "contortion_high": 0.129369839626694,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.31609, 27.52944], [-113.39991, 28.03661]]
+    },
+    "properties": {
+     "from": "159",
+     "to": "89",
+     "weight": 4.16572420527594,
+     "support": 0.887887887887888,
+     "contortion": 0.561816405387671,
+     "contortion_low": 0.00212757356710395,
+     "contortion_high": 0.944150353718332,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.52959, 27.40498], [-111.21563, 25.55757]]
+    },
+    "properties": {
+     "from": "160",
+     "to": "168",
+     "weight": 3.85617041124065,
+     "support": 0.435435435435435,
+     "contortion": -0.967613205934717,
+     "contortion_low": -1.67195078567705,
+     "contortion_high": -0.147316293354836,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.52959, 27.40498], [-111.37833, 26.20876]]
+    },
+    "properties": {
+     "from": "160",
+     "to": "169",
+     "weight": 2.70207873507271,
+     "support": 0.598598598598599,
+     "contortion": -0.994862206819322,
+     "contortion_low": -1.742099344754,
+     "contortion_high": 0.0488273382763149,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.52959, 27.40498], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "160",
+     "to": "93",
+     "weight": 2.91697233762107,
+     "support": 0.426426426426426,
+     "contortion": 0.000638467746344779,
+     "contortion_low": -0.59588184667836,
+     "contortion_high": 1.00011404684868,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.52959, 27.40498], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "160",
+     "to": "SFr",
+     "weight": 2.93265079330762,
+     "support": 0.601601601601602,
+     "contortion": 0.489283765831989,
+     "contortion_low": -0.150988222415296,
+     "contortion_high": 1.43276296411406,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.986, 27.0367], [-112.408, 27.2028]]
+    },
+    "properties": {
+     "from": "161",
+     "to": "162",
+     "weight": 3.31649675878596,
+     "support": 0.848848848848849,
+     "contortion": 0.280576981478793,
+     "contortion_low": -0.450611300889201,
+     "contortion_high": 1.04544051518255,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.986, 27.0367], [-112.40948, 26.24905]]
+    },
+    "properties": {
+     "from": "161",
+     "to": "165",
+     "weight": 3.11692197360928,
+     "support": 0.724724724724725,
+     "contortion": -0.335997431417536,
+     "contortion_low": -0.8790099000853,
+     "contortion_high": 0.558862305878936,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.986, 27.0367], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "161",
+     "to": "93",
+     "weight": 2.50373688639928,
+     "support": 0.658658658658659,
+     "contortion": -0.444123383865523,
+     "contortion_low": -1.05690608497976,
+     "contortion_high": 0.400748271360841,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.986, 27.0367], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "161",
+     "to": "SFr",
+     "weight": 2.78976954662207,
+     "support": 0.683683683683684,
+     "contortion": 0.610085974317072,
+     "contortion_low": -0.0886427664132077,
+     "contortion_high": 1.40713915217807,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.408, 27.2028], [-111.32638, 25.60521]]
+    },
+    "properties": {
+     "from": "162",
+     "to": "64",
+     "weight": 6.19795399169884,
+     "support": 0.268268268268268,
+     "contortion": -0.334241842812614,
+     "contortion_low": -0.962087012582719,
+     "contortion_high": 0.219407700386558,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.408, 27.2028], [-110.69175, 24.87611]]
+    },
+    "properties": {
+     "from": "162",
+     "to": "77",
+     "weight": 4.93245306852763,
+     "support": 0.419419419419419,
+     "contortion": -0.964039099047014,
+     "contortion_low": -1.47067856064808,
+     "contortion_high": -0.399509547228812,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.408, 27.2028], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "162",
+     "to": "93",
+     "weight": 3.29009085293473,
+     "support": 0.742742742742743,
+     "contortion": 0.544003011237358,
+     "contortion_low": -0.0866728702340997,
+     "contortion_high": 1.3048396827804,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.951, 24.2115], [-110.74599, 24.58843]]
+    },
+    "properties": {
+     "from": "163",
+     "to": "75",
+     "weight": 9.51832446611553,
+     "support": 0.361361361361361,
+     "contortion": 1.58580613568303,
+     "contortion_low": 0.989698408905145,
+     "contortion_high": 2.24463941351916,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.951, 24.2115], [-111.675, 25.0247]]
+    },
+    "properties": {
+     "from": "163",
+     "to": "Const",
+     "weight": 8.24035213457149,
+     "support": 0.736736736736737,
+     "contortion": 0.530489541386603,
+     "contortion_low": -0.204039173677772,
+     "contortion_high": 1.36225071298757,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.951, 24.2115], [-110.36857, 24.45879]]
+    },
+    "properties": {
+     "from": "163",
+     "to": "ESan",
+     "weight": 8.36864126827798,
+     "support": 0.55955955955956,
+     "contortion": 1.12642763314736,
+     "contortion_low": 0.354372903300338,
+     "contortion_high": 1.87840033647094,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.5441, 24.74642], [-112.40948, 26.24905]]
+    },
+    "properties": {
+     "from": "164",
+     "to": "165",
+     "weight": 4.24795854776905,
+     "support": 0.628628628628629,
+     "contortion": -0.613764894986358,
+     "contortion_low": -1.20634251878522,
+     "contortion_high": 0.166783505158667,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.5441, 24.74642], [-111.37833, 26.20876]]
+    },
+    "properties": {
+     "from": "164",
+     "to": "169",
+     "weight": 3.71002063341606,
+     "support": 0.7997997997998,
+     "contortion": -0.607614808655457,
+     "contortion_low": -1.19473283970639,
+     "contortion_high": 0.164482896217724,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.5441, 24.74642], [-111.60056, 25.34819]]
+    },
+    "properties": {
+     "from": "164",
+     "to": "51",
+     "weight": 5.87479501991043,
+     "support": 0.698698698698699,
+     "contortion": 0.74154591450767,
+     "contortion_low": -0.0607705770716978,
+     "contortion_high": 1.34558183433788,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.5441, 24.74642], [-111.675, 25.0247]]
+    },
+    "properties": {
+     "from": "164",
+     "to": "Const",
+     "weight": 4.67765457155976,
+     "support": 0.903903903903904,
+     "contortion": 1.20487897551807,
+     "contortion_low": 0.393587291371771,
+     "contortion_high": 2.0285822530447,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.5441, 24.74642], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "164",
+     "to": "SFr",
+     "weight": 5.81109654957985,
+     "support": 0.362362362362362,
+     "contortion": -0.84214933140383,
+     "contortion_low": -1.37294034342205,
+     "contortion_high": -0.410400037873546,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.40948, 26.24905], [-111.21563, 25.55757]]
+    },
+    "properties": {
+     "from": "165",
+     "to": "168",
+     "weight": 3.33489401772703,
+     "support": 0.805805805805806,
+     "contortion": -0.573680709463642,
+     "contortion_low": -1.17736065050323,
+     "contortion_high": 0.287567310182918,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.40948, 26.24905], [-111.37833, 26.20876]]
+    },
+    "properties": {
+     "from": "165",
+     "to": "169",
+     "weight": 2.85506964665014,
+     "support": 0.459459459459459,
+     "contortion": -0.407269471805343,
+     "contortion_low": -0.902931071291293,
+     "contortion_high": 0.505732410553881,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.40948, 26.24905], [-110.69175, 24.87611]]
+    },
+    "properties": {
+     "from": "165",
+     "to": "77",
+     "weight": 4.37837128931742,
+     "support": 0.48948948948949,
+     "contortion": -0.784401672340457,
+     "contortion_low": -1.44628834729377,
+     "contortion_high": -0.0847957545522067,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.08062, 25.91409], [-111.21563, 25.55757]]
+    },
+    "properties": {
+     "from": "166",
+     "to": "168",
+     "weight": 4.00335783307894,
+     "support": 0.376376376376376,
+     "contortion": 0.00819092493855224,
+     "contortion_low": -0.642350914420888,
+     "contortion_high": 1.15902044229001,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.21563, 25.55757], [-111.60056, 25.34819]]
+    },
+    "properties": {
+     "from": "168",
+     "to": "51",
+     "weight": 5.89050582196516,
+     "support": 0.580580580580581,
+     "contortion": 1.14192274420953,
+     "contortion_low": 0.330694879009734,
+     "contortion_high": 1.79791669371024,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.21563, 25.55757], [-111.35475, 26.0155]]
+    },
+    "properties": {
+     "from": "168",
+     "to": "58",
+     "weight": 3.98073711030734,
+     "support": 0.35035035035035,
+     "contortion": 0.593019530361892,
+     "contortion_low": -0.0891379527446336,
+     "contortion_high": 1.32843112389804,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.21563, 25.55757], [-111.32638, 25.60521]]
+    },
+    "properties": {
+     "from": "168",
+     "to": "64",
+     "weight": 4.40361382730535,
+     "support": 0.968968968968969,
+     "contortion": 2.15020474591437,
+     "contortion_low": 1.53790685977017,
+     "contortion_high": 2.38307319674201,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.21563, 25.55757], [-110.69175, 24.87611]]
+    },
+    "properties": {
+     "from": "168",
+     "to": "77",
+     "weight": 5.05214719304512,
+     "support": 0.42042042042042,
+     "contortion": 0.272652540834191,
+     "contortion_low": -0.306252116095643,
+     "contortion_high": 0.853422589872483,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.37833, 26.20876], [-111.35475, 26.0155]]
+    },
+    "properties": {
+     "from": "169",
+     "to": "58",
+     "weight": 2.93645031235043,
+     "support": 0.441441441441441,
+     "contortion": 1.1815487538774,
+     "contortion_low": 0.541403043191417,
+     "contortion_high": 2.12890341081858,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.37833, 26.20876], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "169",
+     "to": "93",
+     "weight": 2.6340580477165,
+     "support": 0.375375375375375,
+     "contortion": -0.512222228805323,
+     "contortion_low": -1.05591066353179,
+     "contortion_high": 0.405936487879576,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.37833, 26.20876], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "169",
+     "to": "SFr",
+     "weight": 2.63342673975013,
+     "support": 0.646646646646647,
+     "contortion": -1.16754909927426,
+     "contortion_low": -1.76881794136056,
+     "contortion_high": -0.396006631483073,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.18263, 28.22308], [-112.86985, 28.40846]]
+    },
+    "properties": {
+     "from": "171",
+     "to": "173",
+     "weight": 2.72117328085347,
+     "support": 0.935935935935936,
+     "contortion": 0.570450590191171,
+     "contortion_low": -0.0556867903331396,
+     "contortion_high": 1.20055794621891,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.18263, 28.22308], [-113.48973, 28.72796]]
+    },
+    "properties": {
+     "from": "171",
+     "to": "175",
+     "weight": 3.18304152193125,
+     "support": 0.897897897897898,
+     "contortion": 0.182146217435142,
+     "contortion_low": -0.469082633706072,
+     "contortion_high": 0.726800542193753,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.86985, 28.40846], [-113.39991, 28.03661]]
+    },
+    "properties": {
+     "from": "173",
+     "to": "89",
+     "weight": 3.23348171031955,
+     "support": 0.932932932932933,
+     "contortion": 0.156001950164377,
+     "contortion_low": -0.430093176228422,
+     "contortion_high": 0.863777054220238,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.48973, 28.72796], [-113.99141, 28.66056]]
+    },
+    "properties": {
+     "from": "175",
+     "to": "177",
+     "weight": 1.84258746362757,
+     "support": 0.996996996996997,
+     "contortion": -0.113007632351733,
+     "contortion_low": -0.717433019744482,
+     "contortion_high": 0.382355014075614,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.48973, 28.72796], [-114.29353, 29.32541]]
+    },
+    "properties": {
+     "from": "175",
+     "to": "88",
+     "weight": 3.63957775022367,
+     "support": 0.614614614614615,
+     "contortion": -0.160817684983998,
+     "contortion_low": -0.835103522016895,
+     "contortion_high": 0.265420420687638,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.99141, 28.66056], [-114.29353, 29.32541]]
+    },
+    "properties": {
+     "from": "177",
+     "to": "88",
+     "weight": 2.99650028760203,
+     "support": 0.807807807807808,
+     "contortion": -0.101105041498126,
+     "contortion_low": -0.758156675307507,
+     "contortion_high": 0.486944018668052,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.99141, 28.66056], [-113.94486, 29.01457]]
+    },
+    "properties": {
+     "from": "177",
+     "to": "9",
+     "weight": 3.1763401621417,
+     "support": 0.917917917917918,
+     "contortion": 0.654163629182144,
+     "contortion_low": 0.047348298541611,
+     "contortion_high": 1.07117353442667,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.27252, 24.21441], [-110.36857, 24.45879]]
+    },
+    "properties": {
+     "from": "48",
+     "to": "ESan",
+     "weight": 3.48492608276231,
+     "support": 0.901901901901902,
+     "contortion": 1.06374129389399,
+     "contortion_low": 0.2708589183667,
+     "contortion_high": 1.77139057660533,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.60056, 25.34819], [-111.35475, 26.0155]]
+    },
+    "properties": {
+     "from": "51",
+     "to": "58",
+     "weight": 4.98332507330648,
+     "support": 0.68968968968969,
+     "contortion": 0.424920924059558,
+     "contortion_low": -0.584285391088443,
+     "contortion_high": 1.18158281207865,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.35475, 26.0155], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "58",
+     "to": "SFr",
+     "weight": 3.56433514791232,
+     "support": 0.423423423423423,
+     "contortion": -0.940776923136081,
+     "contortion_low": -1.53525922739574,
+     "contortion_high": -0.185173804857033,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.32638, 25.60521], [-110.69175, 24.87611]]
+    },
+    "properties": {
+     "from": "64",
+     "to": "77",
+     "weight": 7.35584476681317,
+     "support": 0.274274274274274,
+     "contortion": 0.536862349466613,
+     "contortion_low": 0.0228345283455082,
+     "contortion_high": 0.856996764725732,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-111.32638, 25.60521], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "64",
+     "to": "SFr",
+     "weight": 4.4480950761091,
+     "support": 0.900900900900901,
+     "contortion": -0.868963578937376,
+     "contortion_low": -1.52810400795077,
+     "contortion_high": -0.321806513403894,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.85071, 24.00789], [-110.74599, 24.58843]]
+    },
+    "properties": {
+     "from": "73",
+     "to": "75",
+     "weight": 3.65872754021918,
+     "support": 0.978978978978979,
+     "contortion": -0.237701894962386,
+     "contortion_low": -0.951890283340639,
+     "contortion_high": 0.114024061395016,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.85071, 24.00789], [-110.10429, 23.2855]]
+    },
+    "properties": {
+     "from": "73",
+     "to": "Aqu",
+     "weight": 3.69526146781118,
+     "support": 0.88988988988989,
+     "contortion": 0.0496394418757228,
+     "contortion_low": -0.646982787387392,
+     "contortion_high": 0.865591595981265,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.85071, 24.00789], [-110.36857, 24.45879]]
+    },
+    "properties": {
+     "from": "73",
+     "to": "ESan",
+     "weight": 3.62837887224329,
+     "support": 0.623623623623624,
+     "contortion": 0.181677997147633,
+     "contortion_low": -0.405903088257715,
+     "contortion_high": 0.963053030895974,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.69175, 24.87611], [-112.04613, 26.94589]]
+    },
+    "properties": {
+     "from": "77",
+     "to": "93",
+     "weight": 3.93301088197976,
+     "support": 0.557557557557558,
+     "contortion": -1.04014443081818,
+     "contortion_low": -1.76026031817429,
+     "contortion_high": -0.398322718010606,
+     "stretch": "Extended"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.66787, 28.96651], [-114.29353, 29.32541]]
+    },
+    "properties": {
+     "from": "84",
+     "to": "88",
+     "weight": 4.49124569905757,
+     "support": 0.963963963963964,
+     "contortion": 0.393737856363572,
+     "contortion_low": -0.333903704360804,
+     "contortion_high": 0.70484649463175,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.66787, 28.96651], [-113.39991, 28.03661]]
+    },
+    "properties": {
+     "from": "84",
+     "to": "89",
+     "weight": 7.54705626431275,
+     "support": 0.449449449449449,
+     "contortion": 0.529353191332865,
+     "contortion_low": 0.0183235491706753,
+     "contortion_high": 1.11107273542903,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-113.66787, 28.96651], [-113.94486, 29.01457]]
+    },
+    "properties": {
+     "from": "84",
+     "to": "9",
+     "weight": 4.40780576409764,
+     "support": 0.998998998998999,
+     "contortion": 1.34832325222354,
+     "contortion_low": 0.571420909494435,
+     "contortion_high": 1.54245314063079,
+     "stretch": "Compressed"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-114.29353, 29.32541], [-113.94486, 29.01457]]
+    },
+    "properties": {
+     "from": "88",
+     "to": "9",
+     "weight": 3.33802592490648,
+     "support": 0.968968968968969,
+     "contortion": 0.504155131791561,
+     "contortion_low": -0.166852232645738,
+     "contortion_high": 0.710649336483333,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-112.04613, 26.94589], [-112.964, 27.3632]]
+    },
+    "properties": {
+     "from": "93",
+     "to": "SFr",
+     "weight": 2.38236384351171,
+     "support": 0.805805805805806,
+     "contortion": -0.578814121445289,
+     "contortion_low": -1.16764019787172,
+     "contortion_high": 0.186971854066018,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-109.64869, 23.0757], [-110.1091, 23.08984]]
+    },
+    "properties": {
+     "from": "98",
+     "to": "Mat",
+     "weight": 4.19608147299158,
+     "support": 0.998998998998999,
+     "contortion": 0.75927412296237,
+     "contortion_low": -0.118585149351331,
+     "contortion_high": 1.36559229963934,
+     "stretch": "Neither"
+    }
+  },
+  {
+    "type": "Feature",
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [[-110.10429, 23.2855], [-110.36857, 24.45879]]
+    },
+    "properties": {
+     "from": "Aqu",
+     "to": "ESan",
+     "weight": 3.80626949664508,
+     "support": 0.608608608608609,
+     "contortion": -0.377342474078098,
+     "contortion_low": -1.03379718537213,
+     "contortion_high": 0.48067339331766,
+     "stretch": "Neither"
+    }
+  }
+ ]
+}

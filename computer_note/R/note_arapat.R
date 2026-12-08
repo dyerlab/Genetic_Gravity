@@ -1,4 +1,4 @@
-#' Computer Note (Heredity, gstudio 1.16): worked example with the Araptus attenuatus data
+#' gstudio 1.17 software paper (Molecular Ecology Resources): worked example with the Araptus attenuatus data
 #' distributed with gstudio as `arapat` (Garrick et al. 2013).
 #'
 #' Every number, table and figure in the note's worked example comes from this

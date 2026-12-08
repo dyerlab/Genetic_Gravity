@@ -1,0 +1,156 @@
+gstudio 1.17.0 | mmod 1.3.3 | hierfstat 0.5.11 | adegenet 2.1.11 | R version 4.6.0 (2026-04-24) 
+
+SNP panel: 500 individuals, 25 demes, 1000 loci, 5.0% missing genotypes
+monomorphic SNPs after drift: 5 
+
+==== arapat (sites) | stratum = Population | 363 individuals, 39 strata, 8 loci
+monomorphic loci (mmod D = 0, gstudio NA): 0 
+
+==== arapat (lineages) | stratum = Species | 363 individuals, 3 strata, 8 loci
+monomorphic loci (mmod D = 0, gstudio NA): 0 
+
+==== gravity | stratum = Population | 2500 individuals, 25 strata, 20 loci
+monomorphic loci (mmod D = 0, gstudio NA): 3 
+
+==== SNP panel | stratum = Population | 500 individuals, 25 strata, 1000 loci
+monomorphic loci (mmod D = 0, gstudio NA): 5 
+
+              Data                                      Statistic               Reference           Level Compared MaxAbsDiff NAMismatch
+    arapat (sites)                        A (alleles per stratum)  hierfstat nb.alleles() stratum x locus      311   0.00e+00          0
+    arapat (sites)                                             Ho hierfstat basic.stats() stratum x locus      311   4.44e-13          0
+    arapat (sites)                            He vs Hs (Nei 1987) hierfstat basic.stats() stratum x locus      309   5.00e-01          2
+    arapat (sites)         Hs (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus      309   4.76e-13          0
+    arapat (sites)                           Fis vs hierfstat Fis hierfstat basic.stats() stratum x locus      233   1.43e-01          0
+    arapat (sites)        Fis (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus      233   4.95e-13          0
+    arapat (sites)                        Hs (Nei & Chesser 1983)       mmod diff_stats()           locus        8   2.78e-17          0
+    arapat (sites)                        Ht (Nei & Chesser 1983)       mmod diff_stats()           locus        8   3.33e-16          0
+    arapat (sites)                                            Gst       mmod diff_stats()           locus        8   4.44e-16          0
+    arapat (sites)                                           Dest       mmod diff_stats()           locus        8   3.89e-16          0
+    arapat (sites)                                            Gst       mmod diff_stats()      multilocus        1   1.11e-16          0
+    arapat (sites)                                           Dest           mmod D_Jost()      multilocus        1   1.67e-16          0
+    arapat (sites)                   Dest (harmonic mean of loci)           mmod D_Jost()      multilocus        1   1.11e-16          0
+    arapat (sites)                   G'st (Hedrick 2005) vs G''st      mmod Gst_Hedrick()           locus        8   5.14e-03          0
+    arapat (sites)                      G''st from gstudio Hs, Ht      mmod Gst_Hedrick()           locus        8   4.44e-16          0
+    arapat (sites)                           Gst vs hierfstat Fst hierfstat basic.stats()           locus        8   2.68e-02          0
+    arapat (sites)                         Dest vs hierfstat Dest hierfstat basic.stats()           locus        8   2.32e-02          0
+    arapat (sites)                      Fst mode vs hierfstat Fst hierfstat basic.stats()           locus        8   1.06e-01          0
+    arapat (sites) Hs (Nei 1987, pooled) from gstudio frequencies hierfstat basic.stats()           locus        8   4.98e-13          0
+    arapat (sites)         Ht (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   2.41e-13          0
+    arapat (sites)        Fst (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   3.05e-13          0
+    arapat (sites)       Dest (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   4.11e-13          0
+ arapat (lineages)                        A (alleles per stratum)  hierfstat nb.alleles() stratum x locus       24   0.00e+00          0
+ arapat (lineages)                                             Ho hierfstat basic.stats() stratum x locus       24   4.92e-13          0
+ arapat (lineages)                            He vs Hs (Nei 1987) hierfstat basic.stats() stratum x locus       24   2.34e-02          0
+ arapat (lineages)         Hs (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus       24   4.68e-13          0
+ arapat (lineages)                           Fis vs hierfstat Fis hierfstat basic.stats() stratum x locus       23   1.69e-02          0
+ arapat (lineages)        Fis (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus       23   4.93e-13          0
+ arapat (lineages)                        Hs (Nei & Chesser 1983)       mmod diff_stats()           locus        8   2.22e-16          0
+ arapat (lineages)                        Ht (Nei & Chesser 1983)       mmod diff_stats()           locus        8   3.33e-16          0
+ arapat (lineages)                                            Gst       mmod diff_stats()           locus        8   9.44e-16          0
+ arapat (lineages)                                           Dest       mmod diff_stats()           locus        8   1.05e-15          0
+ arapat (lineages)                                            Gst       mmod diff_stats()      multilocus        1   0.00e+00          0
+ arapat (lineages)                                           Dest           mmod D_Jost()      multilocus        1   0.00e+00          0
+ arapat (lineages)                   Dest (harmonic mean of loci)           mmod D_Jost()      multilocus        1   1.67e-16          0
+ arapat (lineages)                   G'st (Hedrick 2005) vs G''st      mmod Gst_Hedrick()           locus        8   6.37e-02          0
+ arapat (lineages)                      G''st from gstudio Hs, Ht      mmod Gst_Hedrick()           locus        8   1.22e-15          0
+ arapat (lineages)                           Gst vs hierfstat Fst hierfstat basic.stats()           locus        8   4.16e-03          0
+ arapat (lineages)                         Dest vs hierfstat Dest hierfstat basic.stats()           locus        8   1.35e-03          0
+ arapat (lineages)                      Fst mode vs hierfstat Fst hierfstat basic.stats()           locus        8   4.77e-13          0
+ arapat (lineages) Hs (Nei 1987, pooled) from gstudio frequencies hierfstat basic.stats()           locus        8   3.47e-13          0
+ arapat (lineages)         Ht (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   4.99e-13          0
+ arapat (lineages)        Fst (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   4.77e-13          0
+ arapat (lineages)       Dest (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus        8   4.77e-13          0
+           gravity                        A (alleles per stratum)  hierfstat nb.alleles() stratum x locus      500   0.00e+00          0
+           gravity                                             Ho hierfstat basic.stats() stratum x locus      500   0.00e+00          0
+           gravity                            He vs Hs (Nei 1987) hierfstat basic.stats() stratum x locus      500   3.28e-03          0
+           gravity         Hs (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus      500   4.95e-13          0
+           gravity                           Fis vs hierfstat Fis hierfstat basic.stats() stratum x locus      195   5.03e-03          0
+           gravity        Fis (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus      195   4.95e-13          0
+           gravity                        Hs (Nei & Chesser 1983)       mmod diff_stats()           locus       20   5.55e-17          0
+           gravity                        Ht (Nei & Chesser 1983)       mmod diff_stats()           locus       20   1.11e-16          0
+           gravity                                            Gst       mmod diff_stats()           locus       17   3.89e-16          0
+           gravity                                           Dest       mmod diff_stats()           locus       17   1.25e-16          3
+           gravity                                            Gst       mmod diff_stats()      multilocus        1   5.55e-17          0
+           gravity                                           Dest           mmod D_Jost()      multilocus        1   1.39e-17          0
+           gravity                   Dest (harmonic mean of loci)           mmod D_Jost()      multilocus        1   6.73e-04          0
+           gravity         Dest (harmonic mean, polymorphic loci) mmod D_Jost() per locus      multilocus        1   0.00e+00          0
+           gravity                   G'st (Hedrick 2005) vs G''st      mmod Gst_Hedrick()           locus       17   9.78e-03          0
+           gravity                      G''st from gstudio Hs, Ht      mmod Gst_Hedrick()           locus       17   5.00e-16          0
+           gravity                           Gst vs hierfstat Fst hierfstat basic.stats()           locus       17   5.00e-04          0
+           gravity                         Dest vs hierfstat Dest hierfstat basic.stats()           locus       17   7.52e-05          3
+           gravity                      Fst mode vs hierfstat Fst hierfstat basic.stats()           locus       17   6.53e-13          0
+           gravity Hs (Nei 1987, pooled) from gstudio frequencies hierfstat basic.stats()           locus       20   4.95e-13          0
+           gravity         Ht (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus       20   4.85e-13          0
+           gravity        Fst (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus       17   6.04e-13          0
+           gravity       Dest (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus       20   4.55e-13          0
+         SNP panel                        A (alleles per stratum)  hierfstat nb.alleles() stratum x locus    25000   0.00e+00          0
+         SNP panel                                             Ho hierfstat basic.stats() stratum x locus    25000   4.74e-13          0
+         SNP panel                            He vs Hs (Nei 1987) hierfstat basic.stats() stratum x locus    25000   2.70e-02          0
+         SNP panel         Hs (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus    25000   4.97e-13          0
+         SNP panel                           Fis vs hierfstat Fis hierfstat basic.stats() stratum x locus    21010   3.81e-02          0
+         SNP panel        Fis (Nei 1987) from gstudio frequencies hierfstat basic.stats() stratum x locus    21010   4.97e-13          0
+         SNP panel                        Hs (Nei & Chesser 1983)       mmod diff_stats()           locus     1000   1.11e-16          0
+         SNP panel                        Ht (Nei & Chesser 1983)       mmod diff_stats()           locus     1000   3.33e-16          0
+         SNP panel                                            Gst       mmod diff_stats()           locus      995   6.66e-16          0
+         SNP panel                                           Dest       mmod diff_stats()           locus      995   4.72e-16          5
+         SNP panel                                            Gst       mmod diff_stats()      multilocus        1   0.00e+00          0
+         SNP panel                                           Dest           mmod D_Jost()      multilocus        1   0.00e+00          0
+         SNP panel                   Dest (harmonic mean of loci)           mmod D_Jost()      multilocus        1   2.22e-02          0
+         SNP panel         Dest (harmonic mean, polymorphic loci) mmod D_Jost() per locus      multilocus        1   0.00e+00          0
+         SNP panel                   G'st (Hedrick 2005) vs G''st      mmod Gst_Hedrick()           locus      995   9.17e-03          0
+         SNP panel                      G''st from gstudio Hs, Ht      mmod Gst_Hedrick()           locus      995   9.44e-16          0
+         SNP panel                           Gst vs hierfstat Fst hierfstat basic.stats()           locus      995   7.02e-03          0
+         SNP panel                         Dest vs hierfstat Dest hierfstat basic.stats()           locus      995   2.90e-03          5
+         SNP panel                      Fst mode vs hierfstat Fst hierfstat basic.stats()           locus      995   5.00e-13          0
+         SNP panel Hs (Nei 1987, pooled) from gstudio frequencies hierfstat basic.stats()           locus     1000   5.00e-13          0
+         SNP panel         Ht (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus     1000   5.00e-13          0
+         SNP panel        Fst (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus      995   5.00e-13          0
+         SNP panel       Dest (Nei 1987) from gstudio frequencies hierfstat basic.stats()           locus     1000   5.00e-13          0
+
+Summary across data sets (largest absolute difference):
+                                      Statistic               Reference
+                        A (alleles per stratum)  hierfstat nb.alleles()
+                                           Dest           mmod D_Jost()
+                                           Dest       mmod diff_stats()
+       Dest (Nei 1987) from gstudio frequencies hierfstat basic.stats()
+                   Dest (harmonic mean of loci)           mmod D_Jost()
+         Dest (harmonic mean, polymorphic loci) mmod D_Jost() per locus
+                         Dest vs hierfstat Dest hierfstat basic.stats()
+        Fis (Nei 1987) from gstudio frequencies hierfstat basic.stats()
+                           Fis vs hierfstat Fis hierfstat basic.stats()
+        Fst (Nei 1987) from gstudio frequencies hierfstat basic.stats()
+                      Fst mode vs hierfstat Fst hierfstat basic.stats()
+                      G''st from gstudio Hs, Ht      mmod Gst_Hedrick()
+                   G'st (Hedrick 2005) vs G''st      mmod Gst_Hedrick()
+                                            Gst       mmod diff_stats()
+                           Gst vs hierfstat Fst hierfstat basic.stats()
+                            He vs Hs (Nei 1987) hierfstat basic.stats()
+                                             Ho hierfstat basic.stats()
+                        Hs (Nei & Chesser 1983)       mmod diff_stats()
+         Hs (Nei 1987) from gstudio frequencies hierfstat basic.stats()
+ Hs (Nei 1987, pooled) from gstudio frequencies hierfstat basic.stats()
+                        Ht (Nei & Chesser 1983)       mmod diff_stats()
+         Ht (Nei 1987) from gstudio frequencies hierfstat basic.stats()
+ Compared MaxAbsDiff NAMismatch
+    25835   0.00e+00          0
+        4   1.67e-16          0
+     1028   1.05e-15          8
+     1036   5.00e-13          0
+        4   2.22e-02          0
+        2   0.00e+00          0
+     1028   2.32e-02          8
+    21461   4.97e-13          0
+    21461   1.43e-01          0
+     1028   6.04e-13          0
+     1028   1.06e-01          0
+     1028   1.22e-15          0
+     1028   6.37e-02          0
+     1032   9.44e-16          0
+     1028   2.68e-02          0
+    25833   5.00e-01          2
+    25835   4.92e-13          0
+     1036   2.22e-16          0
+    25833   4.97e-13          0
+     1036   5.00e-13          0
+     1036   3.33e-16          0
+     1036   5.00e-13          0

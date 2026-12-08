@@ -18,6 +18,7 @@
 #   lineage in data/derived/lineages_1170/permutation_nulls_cache/
 
 source("R/simulation/lineages_1170.R")
+source("R/simulation/asymmetry_nulls.R")   # asymmetry_network(), asymmetry_permutation(): removed from gstudio 1.17.0
 suppressPackageStartupMessages(library(dplyr))
 SNAP <- file.path(CFG$out, "snapshots")
 FULL <- identical(Sys.getenv("SAMPLE"), "full")     # SAMPLE=full: every 50 (burn-in) / 100 (branches) generations

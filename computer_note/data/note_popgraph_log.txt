@@ -1,0 +1,130 @@
+gstudio 1.17.0 | igraph 2.3.4 | sf 1.1.3 | R version 4.6.0 (2026-04-24) 
+
+Exports: popgraph 1.4 24 | popgraph 1.6.1 32 | gstudio 1.17.0 113 
+
+      carried over from popgraph 1.4 carried over from popgraph 1.5-1.6.1 
+                                  15                                    9 
+                      new in gstudio                     not carried over 
+                                  20                                    9 
+             renamed (read_popgraph) 
+                                   1 
+
+Not carried over: for_leaflet, geom_edgelabels, geom_edgeset, geom_nodeset, overlay_popgraph, theme_empty, to_html, to_SpatialLines, to_SpatialPoints 
+Carried over from 1.5-1.6.1: asymmetric_popgraph, asymmetric_weights, edge_contortion, randomize_graph, read_popgraph, shannon_entropy, to_df, to_geojson, to_sf 
+
+New in gstudio, by task:
+  Task            n
+1 Construction    1
+2 Display         3
+3 Export          1
+4 Genetic gravity 9
+5 Isolation       2
+6 Study design    4
+  Functions                                                                                                                                     
+1 population_graph                                                                                                                              
+2 animate_popgraphs, plot_nodes, plot.popgraph                                                                                                  
+3 to_jgf                                                                                                                                        
+4 dcgd, gravity_congruence, gravity_edges, gravity_field, gravity_surface, msr_null, neighbourhood_weights, source_sink_scores, source_sink_test
+5 genetic_isolation, ibgd                                                                                                                       
+6 locus_subsample_null, popgraph_diagnostics, popgraph_null, tune_Ne                                                                            
+New relative to CRAN popgraph 1.4 only: 29 
+
+1. Graph: 39 nodes, 71 edges, 4 components; node attributes: name, size, Latitude, Longitude, Lineage
+
+2. Bootstrap (999 resamples, 18 s): support median 0.69 (range 0.27-1.00); 51 of 71 edges >= 0.50, 13 >= 0.95
+   edges between lineages:
+ from    to       lineages support
+  163    75 Peninsula-Cape   0.361
+  163 Const Peninsula-Cape   0.737
+  163  ESan Peninsula-Cape   0.560
+  164 Const Peninsula-Cape   0.904
+   median support: between lineages 0.65, within 0.69
+
+   Peninsula: 27 sites with >= 4 peninsular beetles (240 beetles); dropped 7 sites (157, 73, 75, 98, Const, ESan, Mat)
+
+3. Isolation by distance (Nei) and by graph distance (cGD), Mantel 999 permutations
+      Data Mode     r pairs     R2   slope     p
+ All sites  IBD 0.566   741 0.3203 0.00133 0.001
+ All sites IBGD 0.546   340 0.2986 0.05017 0.001
+ Peninsula  IBD 0.717   351 0.5146 0.00133 0.001
+ Peninsula IBGD 0.175   129 0.0307 0.00735 0.081
+
+4. Edge contortion (999 bootstrap replicates, 18 s): median 0.18, range -2.04 to 2.16
+   labels: Compressed 18; Extended 10; Neither 43 
+   labelled edges by lineage pair:
+                     
+                      Compressed Extended Neither
+  Cape-Cape                    5        0       8
+  Mainland-Mainland            1        0       2
+  Peninsula-Cape               3        0       1
+  Peninsula-Peninsula          9       10      32
+   five most compressed and five most extended edges:
+ from  to   cGD     km contortion   low  high    stretch support
+  156 157  4.03  11.20       2.16  1.23  2.96 Compressed    0.85
+  168  64  4.40  12.31       2.15  1.54  2.38 Compressed    0.97
+  102  32 12.36  34.92       2.14  1.63  2.90 Compressed    0.97
+  156  73  5.02  14.60       2.11  1.39  2.83 Compressed    0.50
+  163  75  9.52  46.77       1.59  0.99  2.24 Compressed    0.36
+  153  58  1.23 227.71      -2.04 -2.52 -1.56   Extended    1.00
+  169 SFr  2.63 203.10      -1.17 -1.77 -0.40   Extended    0.65
+  153 165  4.02 306.09      -1.15 -1.73 -0.38   Extended    0.37
+   77  93  3.93 267.05      -1.04 -1.76 -0.40   Extended    0.56
+  160 169  2.70 175.35      -0.99 -1.74  0.05    Neither    0.60
+            lineages
+           Cape-Cape
+ Peninsula-Peninsula
+   Mainland-Mainland
+           Cape-Cape
+      Peninsula-Cape
+ Peninsula-Peninsula
+ Peninsula-Peninsula
+ Peninsula-Peninsula
+ Peninsula-Peninsula
+ Peninsula-Peninsula
+   Spearman rho(|contortion|, support) = 0.01; median support: labelled 0.61, Neither 0.70
+
+5. Congruence over 35 splits of the loci into 4 + 4:
+   edges per half-graph: median 71 (range 60-83)
+   shared edges: median 29 (range 21-40), expected by chance median 7.0; overlap p < 0.05 in 35 of 35 splits
+   cGD congruence r (test_congruence): median 0.72 (range 0.41-0.84); p < 0.05 in 35 of 35
+   shared edges that are also in the 8-locus graph: median 27
+[1] TRUE
+
+6. Export: to_sf() nodes sfc_POINT (39 rows, 3 attributes), edges sfc_LINESTRING (71 rows, 8 attributes); GeoJSON 110 features, re-read with sf::st_read() (POINT 39, LINESTRING 71)
+   edge attributes exported: from, to, weight, support, contortion, contortion_low, contortion_high, stretch 
+R version 4.6.0 (2026-04-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS 27.3
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] sf_1.1-3       ggplot2_4.0.4  igraph_2.3.4   dplyr_1.2.1    gstudio_1.17.0
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-6            jsonlite_2.0.0          gtable_0.3.6           
+ [4] compiler_4.6.0          tidyselect_1.2.1        Rcpp_1.1.2             
+ [7] dichromat_2.0-1         splines_4.6.0           textshaping_1.0.5      
+[10] systemfonts_1.3.2       scales_1.4.0            lattice_0.23-1         
+[13] R6_2.6.1                labeling_0.4.3          patchwork_1.3.2        
+[16] generics_0.1.4          classInt_0.4-11         MASS_7.3-66            
+[19] tibble_3.3.1            units_1.0-1             DBI_1.3.0              
+[22] pillar_1.11.1           RColorBrewer_1.1-3      rlang_1.3.0            
+[25] S7_1.0.0                rnaturalearth_1.2.0     otel_0.2.0             
+[28] cli_3.6.6               mgcv_1.9-4              withr_3.0.3            
+[31] magrittr_2.0.5          class_7.3-24            grid_4.6.0             
+[34] nlme_3.1-171            lifecycle_1.0.5         vctrs_0.7.3            
+[37] KernSmooth_2.23-27      proxy_0.4-29            glue_1.8.1             
+[40] farver_2.1.2            ragg_1.5.2              rnaturalearthdata_1.0.0
+[43] e1071_1.7-17            tools_4.6.0             pkgconfig_2.0.3        

@@ -1,4 +1,4 @@
-#' Computer Note (Heredity, gstudio 1.17): checks of the forward-time,
+#' gstudio 1.17 software paper (Molecular Ecology Resources): checks of the forward-time,
 #' individual-based simulator against population-genetic expectations.
 #'
 #' The simulator (make_populations(), migration_matrix(), migration_event(),

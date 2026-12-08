@@ -36,7 +36,7 @@ component_stats <- function(g, sites, with_p) {
   dk  <- d[V(sub)$name]; sep <- abs(outer(dk, dk, "-")); fwd <- outer(dk, dk, function(di, dj) dj > di)
   fp  <- tryCatch(ibgd(sub, mode = "dcGD", distance = sep, forward = fwd, gamma = 0.5), error = function(e) NULL)
   sc  <- tryCatch(source_sink_scores(sub, 0.5), error = function(e) NULL)
-  ga  <- tryCatch(graph_asymmetries(sub, gamma = 0.5), error = function(e) NULL)
+  ga  <- tryCatch(gravity_edges(sub, gamma = 0.5), error = function(e) NULL)
   st  <- tryCatch(source_sink_test(sub, x = dk, gamma = 0.5, nperm = if (with_p) 999L else 0L), error = function(e) NULL)
   rS  <- if (is.null(st)) NA else unname(st$statistic)
   pS  <- if (is.null(st)) NA else st$p.value
@@ -46,7 +46,7 @@ component_stats <- function(g, sites, with_p) {
              ratio = if (is.null(fp)) NA else unname(fp$estimate[["forward slope"]] / fp$estimate[["reverse slope"]]),
              r_S = rS, p_S = pS,
              degree_share = if (is.null(sc)) NA else attr(sc, "degree_share"),
-             mean_abs_delta = if (is.null(ga)) NA else mean(abs(E(ga)$delta)),
+             mean_abs_delta = if (is.null(ga)) NA else mean(abs(ga$Delta)),
              sources = if (is.null(o)) NA else paste(head(o$Stratum, 3), collapse = ", "),
              sinks   = if (is.null(o)) NA else paste(rev(tail(o$Stratum, 3)), collapse = ", "))
 }

@@ -1,0 +1,131 @@
+gstudio 1.17.0 | R version 4.6.0 (2026-04-24) 
+machine: Apple M4 Max | 36 GB RAM | Darwin 27.3.0 
+BLAS: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib | VECLIB_MAXIMUM_THREADS = 1 | OPENBLAS_NUM_THREADS = 1 
+
+K = 10  L =   20  population_graph      0.044 s  (3 runs; edges 15)
+K = 10  L =   20  gravity_field         0.004 s  (3 runs; edges 15)
+K = 10  L =   20  source_sink_test      0.024 s  (3 runs; edges 15)
+K = 10  L =   20  ibgd_dcGD             0.003 s  (3 runs; edges 15)
+K = 10  L =   20  popgraph_null         8.672 s  (3 runs; edges 15)
+K = 10  L =  100  population_graph      0.217 s  (3 runs; edges 11)
+K = 10  L =  100  gravity_field         0.004 s  (3 runs; edges 11)
+K = 10  L =  100  source_sink_test      0.024 s  (3 runs; edges 11)
+K = 10  L =  100  ibgd_dcGD             0.002 s  (3 runs; edges 11)
+K = 10  L =  100  popgraph_null        46.858 s  (3 runs; edges 11)
+K = 10  L =  500  population_graph      1.127 s  (3 runs; edges 9)
+K = 10  L =  500  gravity_field         0.004 s  (3 runs; edges 9)
+K = 10  L =  500  source_sink_test      0.025 s  (3 runs; edges 9)
+K = 10  L =  500  ibgd_dcGD             0.002 s  (3 runs; edges 9)
+K = 10  L =  500  popgraph_null       240.617 s  (1 run; edges 9)
+K = 10  L = 1000  population_graph      2.270 s  (3 runs; edges 9)
+K = 10  L = 1000  gravity_field         0.004 s  (3 runs; edges 9)
+K = 10  L = 1000  source_sink_test      0.024 s  (3 runs; edges 9)
+K = 10  L = 1000  ibgd_dcGD             0.002 s  (3 runs; edges 9)
+K = 10  L = 1000  popgraph_null       474.358 s  (1 run; edges 9)
+K = 10  L = 5000  population_graph     15.596 s  (3 runs; edges 9)
+K = 10  L = 5000  gravity_field         0.004 s  (3 runs; edges 9)
+K = 10  L = 5000  source_sink_test      0.024 s  (3 runs; edges 9)
+K = 10  L = 5000  ibgd_dcGD             0.003 s  (3 runs; edges 9)
+K = 10  L = 5000  popgraph_null      2395.077 s  (1 run; edges 9)
+K = 25  L =   20  population_graph      0.107 s  (3 runs; edges 60)
+K = 25  L =   20  gravity_field         0.004 s  (3 runs; edges 60)
+K = 25  L =   20  source_sink_test      0.054 s  (3 runs; edges 60)
+K = 25  L =   20  ibgd_dcGD             0.003 s  (3 runs; edges 60)
+K = 25  L =   20  popgraph_null        12.181 s  (3 runs; edges 60)
+K = 25  L =  100  population_graph      0.564 s  (3 runs; edges 42)
+K = 25  L =  100  gravity_field         0.004 s  (3 runs; edges 42)
+K = 25  L =  100  source_sink_test      0.054 s  (3 runs; edges 42)
+K = 25  L =  100  ibgd_dcGD             0.003 s  (3 runs; edges 42)
+K = 25  L =  100  popgraph_null        60.296 s  (1 run; edges 42)
+K = 25  L =  500  population_graph      3.283 s  (3 runs; edges 25)
+K = 25  L =  500  gravity_field         0.004 s  (3 runs; edges 25)
+K = 25  L =  500  source_sink_test      0.054 s  (3 runs; edges 25)
+K = 25  L =  500  ibgd_dcGD             0.003 s  (3 runs; edges 25)
+K = 25  L =  500  popgraph_null       311.009 s  (1 run; edges 25)
+K = 25  L = 1000  population_graph      6.407 s  (3 runs; edges 25)
+K = 25  L = 1000  gravity_field         0.004 s  (3 runs; edges 25)
+K = 25  L = 1000  source_sink_test      0.053 s  (3 runs; edges 25)
+K = 25  L = 1000  ibgd_dcGD             0.002 s  (3 runs; edges 25)
+K = 25  L = 1000  popgraph_null       614.509 s  (1 run; edges 25)
+K = 25  L = 5000  population_graph     41.879 s  (3 runs; edges 24)
+K = 25  L = 5000  gravity_field         0.004 s  (3 runs; edges 24)
+K = 25  L = 5000  source_sink_test      0.052 s  (3 runs; edges 24)
+K = 25  L = 5000  ibgd_dcGD             0.003 s  (3 runs; edges 24)
+K = 25  L = 5000  popgraph_null     skipped (over 600 s at smaller L)
+K = 50  L =   20  population_graph      0.220 s  (3 runs; edges 201)
+K = 50  L =   20  gravity_field         0.005 s  (3 runs; edges 201)
+K = 50  L =   20  source_sink_test      0.102 s  (3 runs; edges 201)
+K = 50  L =   20  ibgd_dcGD             0.004 s  (3 runs; edges 201)
+K = 50  L =   20  popgraph_null        15.896 s  (3 runs; edges 201)
+K = 50  L =  100  population_graph      1.104 s  (3 runs; edges 120)
+K = 50  L =  100  gravity_field         0.004 s  (3 runs; edges 120)
+K = 50  L =  100  source_sink_test      0.100 s  (3 runs; edges 120)
+K = 50  L =  100  ibgd_dcGD             0.003 s  (3 runs; edges 120)
+K = 50  L =  100  popgraph_null        79.223 s  (1 run; edges 120)
+K = 50  L =  500  population_graph      7.431 s  (3 runs; edges 103)
+K = 50  L =  500  gravity_field         0.005 s  (3 runs; edges 103)
+K = 50  L =  500  source_sink_test      0.101 s  (3 runs; edges 103)
+K = 50  L =  500  ibgd_dcGD             0.003 s  (3 runs; edges 103)
+K = 50  L =  500  popgraph_null       425.521 s  (1 run; edges 103)
+K = 50  L = 1000  population_graph     16.435 s  (3 runs; edges 52)
+K = 50  L = 1000  gravity_field         0.004 s  (3 runs; edges 52)
+K = 50  L = 1000  source_sink_test      0.099 s  (3 runs; edges 52)
+K = 50  L = 1000  ibgd_dcGD             0.003 s  (3 runs; edges 52)
+K = 50  L = 1000  popgraph_null       874.089 s  (1 run; edges 52)
+K = 50  L = 5000  population_graph     98.717 s  (1 run; edges 51)
+K = 50  L = 5000  gravity_field         0.005 s  (3 runs; edges 51)
+K = 50  L = 5000  source_sink_test      0.100 s  (3 runs; edges 51)
+K = 50  L = 5000  ibgd_dcGD             0.003 s  (3 runs; edges 51)
+K = 50  L = 5000  popgraph_null     skipped (over 600 s at smaller L)
+
+Median seconds (popgraph_null: total for 19 null data sets)
+         Function  K   L=20  L=100   L=500  L=1000   L=5000
+ population_graph 10  0.044  0.217   1.127   2.270   15.596
+    gravity_field 10  0.004  0.004   0.004   0.004    0.004
+ source_sink_test 10  0.024  0.024   0.025   0.024    0.024
+        ibgd_dcGD 10  0.003  0.002   0.002   0.002    0.003
+    popgraph_null 10  8.672 46.858 240.617 474.358 2395.077
+ population_graph 25  0.107  0.564   3.283   6.407   41.879
+    gravity_field 25  0.004  0.004   0.004   0.004    0.004
+ source_sink_test 25  0.054  0.054   0.054   0.053    0.052
+        ibgd_dcGD 25  0.003  0.003   0.003   0.002    0.003
+    popgraph_null 25 12.181 60.296 311.009 614.509       NA
+ population_graph 50  0.220  1.104   7.431  16.435   98.717
+    gravity_field 50  0.005  0.004   0.005   0.004    0.005
+ source_sink_test 50  0.102  0.100   0.101   0.099    0.100
+        ibgd_dcGD 50  0.004  0.003   0.003   0.003    0.003
+    popgraph_null 50 15.896 79.223 425.521 874.089       NA
+
+Seconds per design-matched null data set (popgraph_null total / nsim)
+  K    L per_unit_s
+ 10   20      0.456
+ 10  100      2.466
+ 10  500     12.664
+ 10 1000     24.966
+ 10 5000    126.057
+ 25   20      0.641
+ 25  100      3.173
+ 25  500     16.369
+ 25 1000     32.343
+ 50   20      0.837
+ 50  100      4.170
+ 50  500     22.396
+ 50 1000     46.005
+
+log-log slope of time on L (by function and K):
+         Function  K   slope_L
+    gravity_field 10  9.15e-13
+    gravity_field 25 -1.83e-16
+    gravity_field 50  2.26e-03
+        ibgd_dcGD 10 -4.11e-03
+        ibgd_dcGD 25 -2.38e-02
+        ibgd_dcGD 50 -4.54e-02
+    popgraph_null 10  1.02e+00
+    popgraph_null 25  1.00e+00
+    popgraph_null 50  1.03e+00
+ population_graph 10  1.05e+00
+ population_graph 25  1.08e+00
+ population_graph 50  1.12e+00
+ source_sink_test 10  8.28e-04
+ source_sink_test 25 -6.67e-03
+ source_sink_test 50 -3.51e-03

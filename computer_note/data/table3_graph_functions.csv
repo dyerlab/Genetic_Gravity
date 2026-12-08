@@ -1,0 +1,55 @@
+"Function","in_1.4","in_1.6.1","in_gstudio","Status","Task"
+"-.popgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"animate_popgraphs",FALSE,FALSE,TRUE,"new in gstudio","Display"
+"as.popgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"asymmetric_popgraph",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"asymmetric_weights",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"centroid_distance",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"centroid_variance",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"congruence_topology",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"dcgd",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"decorate_graph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"edge_contortion",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"for_leaflet",FALSE,TRUE,FALSE,"not carried over",NA
+"genetic_isolation",FALSE,FALSE,TRUE,"new in gstudio","Isolation"
+"geom_edgelabels",TRUE,TRUE,FALSE,"not carried over",NA
+"geom_edgeset",TRUE,TRUE,FALSE,"not carried over",NA
+"geom_nodeset",TRUE,TRUE,FALSE,"not carried over",NA
+"gravity_congruence",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"gravity_edges",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"gravity_field",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"gravity_surface",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"ibgd",FALSE,FALSE,TRUE,"new in gstudio","Isolation"
+"locus_subsample_null",FALSE,FALSE,TRUE,"new in gstudio","Study design"
+"msr_null",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"neighbourhood_weights",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"overlay_popgraph",TRUE,TRUE,FALSE,"not carried over",NA
+"permute_popgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"plot_nodes",FALSE,FALSE,TRUE,"new in gstudio","Display"
+"plot.popgraph",FALSE,FALSE,TRUE,"new in gstudio","Display"
+"popgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"popgraph_diagnostics",FALSE,FALSE,TRUE,"new in gstudio","Study design"
+"popgraph_null",FALSE,FALSE,TRUE,"new in gstudio","Study design"
+"population_graph",FALSE,FALSE,TRUE,"new in gstudio","Construction"
+"randomize_graph",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"read_popgraph",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"read.popgraph",TRUE,FALSE,FALSE,"renamed (read_popgraph)",NA
+"shannon_entropy",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"source_sink_scores",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"source_sink_test",FALSE,FALSE,TRUE,"new in gstudio","Genetic gravity"
+"test_congruence",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"theme_empty",TRUE,FALSE,FALSE,"not carried over",NA
+"to_data.frame",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"to_df",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"to_geojson",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"to_html",TRUE,TRUE,FALSE,"not carried over",NA
+"to_jgf",FALSE,FALSE,TRUE,"new in gstudio","Export"
+"to_json",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"to_kml",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"to_matrix",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"to_pgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
+"to_sf",FALSE,TRUE,TRUE,"carried over from popgraph 1.5-1.6.1",NA
+"to_SpatialLines",TRUE,TRUE,FALSE,"not carried over",NA
+"to_SpatialPoints",TRUE,TRUE,FALSE,"not carried over",NA
+"tune_Ne",FALSE,FALSE,TRUE,"new in gstudio","Study design"
+"write_popgraph",TRUE,TRUE,TRUE,"carried over from popgraph 1.4",NA
