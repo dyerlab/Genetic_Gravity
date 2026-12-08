@@ -169,11 +169,14 @@ cat("\n3. Isolation by distance (Nei) and by graph distance (cGD), Mantel 999 pe
 print(iso, digits = 3, row.names = FALSE)
 write.csv(iso, "data/popgraph_isolation.csv", row.names = FALSE)
 
-# 4. Edge contortion: log of each edge's cGD per km relative to the graph-wide
-# ratio (positive = compressed: sites physically closer than their genetic
-# distance implies; negative = extended), with a 95% bootstrap interval from
-# 999 resamples of individuals within sites; an edge is labelled Compressed or
-# Extended only when its interval excludes zero.
+# 4. Edge contortion, mode = "spatial" (default): log of each edge's cGD over
+# the cGD expected at its great-circle length under the graph's IBGD fit
+# (positive = compressed: genetically farther apart than their distance implies,
+# suggesting a barrier; negative = extended: long-distance connection), with a
+# 95% bootstrap interval from 999 resamples of individuals within sites; an
+# edge is labelled Compressed or Extended only when its interval excludes zero.
+# mode = "graph" (each edge's cGD per km relative to the graph-wide ratio) is
+# reported alongside for comparison, without a bootstrap.
 coords <- strata_coordinates(arapat)
 geo <- as.matrix(strata_distance(coords, mode = "Circle"))
 geo <- geo[V(graph)$name, V(graph)$name]
@@ -185,6 +188,15 @@ ct <- data.frame(from = el[, 1], to = el[, 2], cGD = E(graph)$weight,
                  lineages = paste(lin_e[, 1], lin_e[, 2], sep = "-"))
 cat(sprintf("\n4. Edge contortion (999 bootstrap replicates, %.0f s): median %.2f, range %.2f to %.2f\n",
             t_ct[["elapsed"]], median(ct$contortion), min(ct$contortion), max(ct$contortion)))
+ct$contortion_graph <- E(edge_contortion(graph, mode = "graph"))$contortion
+fit <- graph_attr(graph, "contortion_ibgd")
+cat(sprintf("   IBGD reference: cGD = %.3f + %.4f km\n", fit[["intercept"]], fit[["slope"]]))
+cat(sprintf("   Spearman rho(contortion, km): spatial %.2f, graph %.2f; rho(spatial, graph) %.2f\n",
+            cor(ct$contortion, ct$km, method = "spearman"),
+            cor(ct$contortion_graph, ct$km, method = "spearman"),
+            cor(ct$contortion, ct$contortion_graph, method = "spearman")))
+cat("   median km by label:",
+    paste(names(tapply(ct$km, ct$stretch, median)), round(tapply(ct$km, ct$stretch, median)), collapse = "; "), "\n")
 cat("   labels:", paste(names(table(ct$stretch)), table(ct$stretch), collapse = "; "), "\n")
 cat("   labelled edges by lineage pair:\n")
 print(table(ct$lineages, ct$stretch))
