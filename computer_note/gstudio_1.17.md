@@ -1,10 +1,10 @@
-# ==Population Graphs, Directional Gene Flow and Forward Simulation in R: gstudio 1.17==
+# Population Graphs, Directional Gene Flow and Forward Simulation in R: gstudio 1.17
 
-**Running title:** ==gstudio 1.17: graphs, gravity, simulation==
+**Running title:** gstudio 1.17: graphs, gravity, simulation
 
 **Author:** Rodney J. Dyer, School of Life Sciences and Sustainability, Virginia Commonwealth University, Richmond, Virginia, USA. ORCID 0000-0003-4707-3453. Corresponding author: rjdyer@vcu.edu
 
-**Article type:** ==Resource Article (Computer Programs)==
+**Article type:** Resource Article (Computer Programs)
 
 # Abstract
 
