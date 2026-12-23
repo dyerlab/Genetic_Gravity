@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite the manuscript and this archive."
 title: "Genetic Gravity: Extracting the Direction of Gene Flow from Population Graphs (manuscript, analysis code and derived data)"
 type: software
-version: 1.0.0
-date-released: 2026-11-28
+version: 2.0.0
+date-released: 2026-12-23
 license: GPL-3.0-or-later
 repository-code: "https://github.com/dyerlab/Genetic_Gravity"
 url: "https://dyerlab.github.io/Genetic_Gravity/"
