@@ -1,7 +1,0 @@
-"task","engine","model","seconds"
-"Simulate one generation","data.frame","individual",0.07584
-"Simulate one generation","data.frame","parental",0.0709700000000004
-"Simulate one generation","matrix","individual",0.00181999999999903
-"Simulate one generation","matrix","parental",0.00183999999999969
-"Build one Population Graph","data.frame",NA,0.547000000000025
-"Build one Population Graph","matrix",NA,0.0190000000000055

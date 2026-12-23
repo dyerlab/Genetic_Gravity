@@ -87,4 +87,4 @@ Caches are written to `data/derived/lineages_1170/`, and git ignores them: the p
 | S14 (nulls with diversity differences) | `case_study/araptus_heteroNe_null.R`, `case_study/araptus_degree_structure.R` |
 | S15 | Summary of the case-study checks (no computation) |
 
-The gstudio Computer Note has its own scripts in `computer_note/R/`. Run them from `computer_note/`.
+The paper describing gstudio 1.17 has its own repository, [dyerlab/gstudio_1.17_note](https://github.com/dyerlab/gstudio_1.17_note).

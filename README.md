@@ -2,7 +2,7 @@
 
 **Rodney J. Dyer** · School of Life Sciences and Sustainability, Virginia Commonwealth University
 
-📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity.html)** · [bioRxiv preprint](https://doi.org/10.64898/2026.11.28.769910) · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity_supplemental.html) · [gstudio Computer Note](https://dyerlab.github.io/Genetic_Gravity/computer_note/gstudio_1.17.html)
+📄 **[Read the manuscript](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity.html)** · [bioRxiv preprint](https://doi.org/10.64898/2026.11.28.769910) · [Supplementary Materials](https://dyerlab.github.io/Genetic_Gravity/GeneticGravity_supplemental.html) · [gstudio 1.17 paper](https://dyerlab.github.io/gstudio_1.17_note/gstudio_1.17.html)
 
 The site is rebuilt on every push to `main`.
 
@@ -50,7 +50,7 @@ Winds, currents, river networks, source–sink gradients and range expansions al
 
 ## Software
 
-Every method here is implemented in the R package [**gstudio**](https://github.com/dyerlab/gstudio) (version 1.17.0, archived at [Zenodo DOI added at tagging]): Population Graph construction, neighborhood weights at a chosen bandwidth, gravity and the source–sink score, dcGD, both directional tests, gravity-field plots and source–sink surfaces (exportable as rasters in graph or geographic space), and a generator of design-matched symmetric-migration data sets with diagnostics of sampling intensity for calibrating the tests.
+Every method here is implemented in the R package [**gstudio**](https://github.com/dyerlab/gstudio) (version 1.17.0, archived at [https://doi.org/10.5281/zenodo.25572437](https://doi.org/10.5281/zenodo.25572437)): Population Graph construction, neighborhood weights at a chosen bandwidth, gravity and the source–sink score, dcGD, both directional tests, gravity-field plots and source–sink surfaces (exportable as rasters in graph or geographic space), and a generator of design-matched symmetric-migration data sets with diagnostics of sampling intensity for calibrating the tests.
 
 ```r
 library(gstudio)
@@ -60,18 +60,18 @@ plot(gravity_field(gravity))
 
 ## Building the PDFs
 
-`make` builds all three PDFs in `pdf/` with pandoc and XeLaTeX: [`pdf/GeneticGravity.pdf`](pdf/GeneticGravity.pdf) (`make manuscript`), [`pdf/GeneticGravity_supplemental.pdf`](pdf/GeneticGravity_supplemental.pdf) (`make supplement`) and the Computer Note [`pdf/gstudio_1.17.pdf`](pdf/gstudio_1.17.pdf) (`make note`). `make clean` removes them.
+`make` builds both PDFs in `pdf/` with pandoc and XeLaTeX: [`pdf/GeneticGravity.pdf`](pdf/GeneticGravity.pdf) (`make manuscript`) and [`pdf/GeneticGravity_supplemental.pdf`](pdf/GeneticGravity_supplemental.pdf) (`make supplement`). `make clean` removes them.
 
 ## Reproducing the analyses
 
-Every number in the manuscript and supplement comes from [gstudio](https://github.com/dyerlab/gstudio) 1.17.0 ([Zenodo DOI added at tagging]). The simulations are not stored: each of the 100 lineages is regenerated exactly from its seed (lineage seed 20261204 + 1000 × lineage), because the census analyses run with the random-number state preserved and never alter a run. Scripts are run from the repository root.
+Every number in the manuscript and supplement comes from [gstudio](https://github.com/dyerlab/gstudio) 1.17.0 ([https://doi.org/10.5281/zenodo.25572437](https://doi.org/10.5281/zenodo.25572437)). The simulations are not stored: each of the 100 lineages is regenerated exactly from its seed (lineage seed 20261204 + 1000 × lineage), because the census analyses run with the random-number state preserved and never alter a run. Scripts are run from the repository root.
 
 1. **Simulations.** `R/simulation/lineages_1170.R` runs the 100 lineages (2,000-generation *burn-in*, then six branches over generations 2001–4000; `simulate_pop(engine = "matrix", mating = "wright_fisher", migration_model = "parental")`), analyses every census as it goes and writes `data/derived/lineages_1170/results.rda`. `R/simulation/lineages_1170_sym050.R` adds the branch at 5 migrants per deme per generation, and `R/simulation/lineages_1170_replay_S_nm.R` replays the runs for the per-deme scores and `divMigrate` ratios. The runs are resumable and take several hours on multiple cores.
 2. **Census genotypes for the supplement.** `R/simulation/lineages_1170_snapshots.R` regenerates the genotypes every 50 generations from the seeds. The supplement analyses read them: `information_null_1170.R` (S3), `permutation_nulls_1170.R` (S5), `bandwidth_sweep_1170.R` and `bandwidth_kernels_1170.R` (S8) and `sampling_intensity_1170.R` (S10) in `R/simulation/`, and `R/case_study/araptus_design_calibration_1170.R` (S10.6).
 3. **Tables and figures.** `R/analysis/results_v2.R` and `R/figures/results_v2_figures.R` produce the main-text tables and Figures 2–5; `R/analysis/supplement_v2_results.R`, `R/analysis/s8_kernels_results.R` and `R/figures/supplement_v2_figures.R` produce the supplement tables and figures (`media/v2/`).
 4. **Case study.** The *Araptus attenuatus* analyses in `R/case_study/` run from the package data set `arapat` alone, with design-matched nulls from `gstudio::popgraph_null()`.
 
-The gstudio Computer Note is reproduced by `computer_note/R/note_arapat.R` (worked example) and `computer_note/R/note_simulator.R` (simulator checks, Figure 3), run from `computer_note/`.
+The paper describing gstudio 1.17, with its own scripts and data, is in [dyerlab/gstudio_1.17_note](https://github.com/dyerlab/gstudio_1.17_note).
 
 ## Repository layout
 
@@ -84,13 +84,12 @@ The gstudio Computer Note is reproduced by `computer_note/R/note_arapat.R` (work
 | `R/` | Analysis code: `simulation/`, `analysis/`, `case_study/` and `figures/` (see [`R/README.md`](R/README.md) for the run order and which script makes each table and figure) |
 | `data/` | Case-study results (`case_study_arapat*.rda`) |
 | `data/derived/` | Case-study checks (`araptus_*.rda`) and the 100-lineage results read by the table and figure scripts (`lineages_1170/`, with the generation-2000 populations and run logs) |
-| `computer_note/` | The gstudio Computer Note: manuscript, script, data and figures |
 | `Makefile`, `pdf/` | PDF build (pandoc filters and preambles) and built PDFs |
 | `.github/workflows/publish.yml` | Builds and deploys the manuscript site |
 
 ## License
 
-- **Code** is licensed under the GNU General Public License, version 3 or later ([`LICENSE`](LICENSE)). This covers `R/`, `computer_note/R/`, the `Makefile`, the pandoc filters and LaTeX preambles in `pdf/`, and `.github/`.
-- **Everything else** is licensed under Creative Commons Attribution 4.0 International ([`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)). That includes the manuscript, supplement and Computer Note text, the figures in `media/` and `computer_note/media/`, the built PDFs, and the data in `data/` and `computer_note/data/`.
+- **Code** is licensed under the GNU General Public License, version 3 or later ([`LICENSE`](LICENSE)). This covers `R/`, the `Makefile`, the pandoc filters and LaTeX preambles in `pdf/`, and `.github/`.
+- **Everything else** is licensed under Creative Commons Attribution 4.0 International ([`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)). That includes the manuscript and supplement text, the figures in `media/`, the built PDFs, and the data in `data/`.
 
 The *Araptus attenuatus* genotypes come from Garrick et al. (2013) and are distributed with gstudio as `arapat`.

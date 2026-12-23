@@ -1,15 +1,13 @@
-# Build PDF versions of the manuscript, its supplement and the gstudio
-# Computer Note, formatted for submission to Molecular Ecology.
+# Build PDF versions of the manuscript and its supplement, formatted for submission to Molecular Ecology.
 #
-#   make            build all three PDFs in pdf/
+#   make            build both PDFs in pdf/
 #   make manuscript pdf/GeneticGravity.pdf
 #   make supplement pdf/GeneticGravity_supplemental.pdf
-#   make note       pdf/gstudio_1.17.pdf (from computer_note/)
 #   make clean      remove built PDFs
 #
 # Requires pandoc and a XeLaTeX install (TinyTeX works).
 #
-# Manuscript and Computer Note (review copies): 12 pt, double spaced, 1in
+# Manuscript (review copy): 12 pt, double spaced, 1in
 # margins, continuous line numbers, running title (`runningtitle` in the
 # .meta.yml) and page numbers in the header; title page, abstract and
 # main text on separate pages; references with hanging indent; each
@@ -55,19 +53,15 @@ PREP    := $(OUTDIR)/code-cells.pl
 
 MS      := GeneticGravity
 SI      := GeneticGravity_supplemental
-NOTE    := gstudio_1.17
-NOTEDIR := computer_note
 
-MEDIA      := $(wildcard media/*.png media/v2/*.png)
-NOTE_MEDIA := $(wildcard $(NOTEDIR)/media/*)
+MEDIA   := $(wildcard media/*.png media/v2/*.png)
 
-.PHONY: all manuscript supplement note clean
+.PHONY: all manuscript supplement clean
 
-all: manuscript supplement note
+all: manuscript supplement
 
 manuscript: $(OUTDIR)/$(MS).pdf
 supplement: $(OUTDIR)/$(SI).pdf
-note:       $(OUTDIR)/$(NOTE).pdf
 
 $(OUTDIR)/$(MS).pdf: $(MS).md $(MS).meta.yml $(FILTER) $(PREP) $(MS_PRE) $(MEDIA)
 	$(PERL) $(PREP) < $< | $(PANDOC) -f markdown --metadata-file=$(MS).meta.yml $(MS_OPTS) -o $@
@@ -75,10 +69,5 @@ $(OUTDIR)/$(MS).pdf: $(MS).md $(MS).meta.yml $(FILTER) $(PREP) $(MS_PRE) $(MEDIA
 $(OUTDIR)/$(SI).pdf: $(SI).md $(SI).meta.yml $(FILTER) $(PREP) $(SI_PRE) $(MEDIA)
 	$(PERL) $(PREP) < $< | $(PANDOC) -f markdown --metadata-file=$(SI).meta.yml $(SI_OPTS) -o $@
 
-# Images in the note are relative to computer_note/.
-$(OUTDIR)/$(NOTE).pdf: $(NOTEDIR)/$(NOTE).md $(NOTEDIR)/$(NOTE).meta.yml $(FILTER) $(PREP) $(MS_PRE) $(NOTE_MEDIA)
-	$(PERL) $(PREP) < $< | $(PANDOC) -f markdown --metadata-file=$(NOTEDIR)/$(NOTE).meta.yml \
-	  --resource-path=$(NOTEDIR) $(MS_OPTS) -o $@
-
 clean:
-	rm -f $(OUTDIR)/$(MS).pdf $(OUTDIR)/$(SI).pdf $(OUTDIR)/$(NOTE).pdf
+	rm -f $(OUTDIR)/$(MS).pdf $(OUTDIR)/$(SI).pdf

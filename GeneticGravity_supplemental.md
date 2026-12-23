@@ -4,7 +4,7 @@
 
 Rodney J. Dyer
 
-These Supplementary Materials hold the derivations, simulation details, and full results behind the main text. Items cited without "(main text)" are in this document. Terms follow the main text: a *lineage* is one of 50 independent *burn-in* histories, each continued under every forward scenario; a *census* is the Population Graph from one saved generation of a lineage; a *phase core* is the middle half of a lineage's *ascent*, *plateau* or *decay*; and the *informative horizon* marks the onset of *decay*. Unless stated otherwise, analyses use the degree-neutral bandwidth ($\gamma=\tfrac{1}{2}$).
+These Supplementary Materials hold the derivations, simulation details, and full results behind the main text. Items cited without "(main text)" are in this document. Terms follow the main text: a *lineage* is one of 50 independent *burn-in* histories, each continued under every forward scenario; a *census* is the Population Graph from one saved generation of a lineage; a *phase core* is the middle half of a lineage's *ascent*, *plateau* or *decay* phase; and the *informative horizon* marks the onset of *decay*. Unless stated otherwise, analyses use the degree-neutral bandwidth ($\gamma=\tfrac{1}{2}$).
 
 - S1. Notation
 - S2. The model: Markov properties, the asymmetry, the topological floor, the source–sink score, identities, source–sink surfaces

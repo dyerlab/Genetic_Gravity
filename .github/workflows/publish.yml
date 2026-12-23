@@ -1,16 +1,16 @@
 name: Build and deploy manuscript site
 
 # Builds the site in this workflow, not with
-# dyerlab/manuscript-theme/.github/workflows/render.yml, so that pages in
-# subfolders keep their path.
+# dyerlab/manuscript-theme/.github/workflows/render.yml, so that the
+# earlier page names keep working.
 #
 # Site layout (each page named after its source; <name>.meta.yml beside
 # each source supplies its metadata):
 #   GeneticGravity.html, GeneticGravity_supplemental.html, media/
-#   computer_note/gstudio_1.17.html, computer_note/media/
 #   index.html -> redirect to GeneticGravity.html (keeps the site root
 #                 working); the earlier page names (Dyer_GeneticGravity*.html,
 #                 supplemental.html) redirect to the current pages
+#   computer_note/ -> redirects to the note's own site (dyerlab/gstudio_1.17_note)
 # The template and CSS still come from manuscript-theme at the pinned ref.
 
 on:
@@ -20,9 +20,6 @@ on:
       - "*.md"
       - "*.meta.yml"
       - "media/**"
-      - "computer_note/*.md"
-      - "computer_note/*.meta.yml"
-      - "computer_note/media/**"
       - ".github/workflows/publish.yml"
   workflow_dispatch: {}
 
@@ -96,19 +93,10 @@ jobs:
 
           MS=GeneticGravity
           SI=GeneticGravity_supplemental
-          NOTE=computer_note/gstudio_1.17
 
           # Manuscript and supplement.
           render "$MS.md" "$OUT/$MS.html" ""
           render "$SI.md" "$OUT/$SI.html" ""
-
-          # Computer Note in its own folder, with its own figures; it uses
-          # the root CSS one level up.
-          mkdir -p "$OUT/computer_note/media"
-          if [ -d computer_note/media ]; then
-            cp -r computer_note/media/. "$OUT/computer_note/media/"
-          fi
-          render "$NOTE.md" "$OUT/$NOTE.html" "../"
 
           # Redirects: the site root and the old page names.
           redirect() {
@@ -119,10 +107,13 @@ jobs:
           redirect "$OUT/supplemental.html"        "$SI.html"
           redirect "$OUT/Dyer_$MS.html"            "$MS.html"
           redirect "$OUT/Dyer_$SI.html"            "$SI.html"
-          redirect "$OUT/computer_note/index.html" "gstudio_1.17.html"
+          # The gstudio 1.17 note moved to its own repository.
+          NOTE_URL="https://dyerlab.github.io/gstudio_1.17_note/gstudio_1.17.html"
+          redirect "$OUT/computer_note/index.html"        "$NOTE_URL"
+          redirect "$OUT/computer_note/gstudio_1.17.html" "$NOTE_URL"
 
           # Fail the build if a page is missing.
-          for f in "$MS.html" "$SI.html" "$NOTE.html"; do
+          for f in "$MS.html" "$SI.html"; do
             test -s "$OUT/$f" || { echo "::error::$f was not built"; exit 1; }
           done
           find "$OUT" -name '*.html' | sort
